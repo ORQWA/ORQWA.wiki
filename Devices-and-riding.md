@@ -3,7 +3,9 @@
 ## Devices
 
 Pick your trainer, heart-rate strap and Shimano Di2 shifter under **Devices & Settings**. Torqa
-remembers them and reconnects them by itself at start.
+remembers them and reconnects them by itself at start. A device that drops during a ride, say
+the strap while you are off the bike during a pause, connects again by itself once it is back
+in reach.
 
 Device not found? Pedal to wake the trainer or put on the strap, make sure no other app is
 connected to it, then press **Scan for devices**. **Fake trainer** rides a simulation without
@@ -30,8 +32,10 @@ at the bottom left.
 
 **Settings** changes the ride while it keeps going: camera, trainer difficulty, descents, time
 of day, weather, the [workout](https://github.com/bossm8/Torqa/wiki/Workouts) and your
-[HUD](https://github.com/bossm8/Torqa/wiki/Ride-HUD). **Finish & save** ends and saves the
-ride; **Abort without saving** discards it.
+[HUD](https://github.com/bossm8/Torqa/wiki/Ride-HUD). **Devices** shows whether your trainer,
+strap and shifter are connected; **Reconnect devices** looks for those that are not, for
+example a strap that was not found at start. **Finish & save** ends and saves the ride;
+**Abort without saving** discards it.
 
 ![The ride settings](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/ride-settings.jpg)
 
