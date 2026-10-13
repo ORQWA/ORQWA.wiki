@@ -1,23 +1,15 @@
 # Ghosts and pacers
 
-Pick someone to race under **Race against** on the course page. The ghost rides the course
-as a see-through orange rider next to you, shows as an orange dot on the map and the elevation
-profile, and a panel tells you how far behind or ahead you are — in seconds, comparing when
-each of you passed your current position.
+Pick someone to race under **Race against** on the course page. The ghost rides beside you as a
+see-through orange rider, and a panel shows how many seconds you are ahead or behind.
 
 | Option | The ghost is… |
 |---|---|
-| Your best on this route | your fastest finished ride on this course (offered once you have one) |
+| Your best on this route | your fastest finished ride on this course |
 | Pacer at your FTP | a rider holding your FTP all the way |
 | Pacer at a power… | a rider holding the power you set |
-| Pacer at W/kg… | a rider holding that power per kilogram of *your* weight |
-| A recorded activity… | a GPX file with times or a FIT file, e.g. a friend's ride or your outdoor ride |
+| Pacer at W/kg… | a rider holding that W/kg at *your* weight |
+| A recorded activity… | a GPX (with times) or FIT file, e.g. a friend's ride |
 
-Pacers have your weight and bike and ride descents like you (coasting or flat), so they climb
-and descend realistically — a 250 W pacer is as fast as you would be holding 250 W.
-
-Recorded activities are matched onto the course: the race starts where the activity passed the
-course start, and parts that left the course (detours, other roads) are skipped. Its GPS is
-evened out over a few seconds, so a ghost that rode steadily moves steadily rather than in the
-jerks of GPS wandering along the road. An activity that never follows the course is refused
-with a message.
+Pacers have your weight and bike, so a 250 W pacer is exactly as fast as you holding 250 W.
+Recorded activities are matched onto the course; detours off it are skipped.

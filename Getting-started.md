@@ -1,0 +1,43 @@
+# Getting started
+
+## Install
+
+There are no releases yet. Download a build from the
+[latest CI run on main](https://github.com/bossm8/Torqa/actions/workflows/ci.yml?query=branch%3Amain)
+(sign in to GitHub first) and unpack it:
+
+| System | Download | Keep together |
+|---|---|---|
+| macOS (Apple silicon) | `Torqa-macos-arm64.zip` | — |
+| Windows | `Torqa-windows-x86_64.zip` | `Torqa.exe` and `torqa_gd.dll` |
+| Linux (x86_64, arm64) | `Torqa-linux-<arch>.tar.gz` | `Torqa.<arch>` and `libtorqa_gd.so` |
+
+Linux builds need glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+, Fedora 36+).
+
+## The start page
+
+Torqa opens on six tabs:
+
+| Tab | What it is for |
+|---|---|
+| **Courses** | Your course library: import, find and [ride courses](https://github.com/bossm8/Torqa/wiki/Courses) |
+| **Workouts** | Hold a power or heart rate, structured workouts, [FTP tests](https://github.com/bossm8/Torqa/wiki/Workouts) |
+| **History** | Your [past rides](https://github.com/bossm8/Torqa/wiki/Ride-history) |
+| **Analysis** | Your [power and fitness](https://github.com/bossm8/Torqa/wiki/Analysis) across rides |
+| **Profile** | [Riders](https://github.com/bossm8/Torqa/wiki/Riders), their zones, [HUD](https://github.com/bossm8/Torqa/wiki/Ride-HUD) and accounts |
+| **Devices & Settings** | [Trainer, heart-rate strap, Di2](https://github.com/bossm8/Torqa/wiki/Devices-and-riding), graphics, full screen |
+
+![The Courses tab](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/courses.png)
+
+## A course page
+
+Click a course card to open its page: the route, elevation profile with its climbs, your best
+times, the ride options (camera, difficulty, time of day, weather) and who to
+[race](https://github.com/bossm8/Torqa/wiki/Ghosts-and-pacers). Press **Ride** to go.
+
+**Time at 75 % FTP** estimates how long the course takes you at a steady endurance pace.
+
+The pencil beside the name renames the course or adds a video; the bin deletes it (your rides
+on it are kept).
+
+![A course page](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/course.png)

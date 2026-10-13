@@ -1,47 +1,48 @@
 # Riders
 
-Each rider has a profile: name, weight, bike weight, FTP, maximum heart rate, trainer difficulty,
-units, language, the rider on the bike and the drivetrain, plus their training zones and HUD.
-The **Profile** tab lists the riders as cards, each with its key figures; the active one
-is marked, **Use** on another makes it the rider. The pencil on a card changes that rider, the
-plus at the top adds one. The bin deletes a rider together with all their rides, after asking,
-and withdraws Torqa's access to their accounts;
-the last rider cannot be deleted, and deleting the active one switches to another. The chevron
-unfolds a card to the rider's whole setup in three columns: every setting the dialog has (the
-HUD as **Default** or **Custom**), the power zones and the heart-rate zones, each zone with its
-range. Under them, **Accounts** lists the training platforms rides can be uploaded to, with
-**Connect…** or **Disconnect** for each and, once connected, **Upload automatically**
-([uploads.md](https://github.com/bossm8/Torqa/wiki/Uploading-rides)).
+Each rider has their own profile, zones, HUD, rides and accounts. Courses and workouts are
+shared by everyone.
+
+On the **Profile** tab, **Use** switches rider, the plus adds one, the pencil edits one and the
+bin deletes a rider with all their rides. The chevron unfolds a card to show its zones and
+[accounts](https://github.com/bossm8/Torqa/wiki/Uploading-rides).
 
 ![The Profile tab with a rider's card unfolded](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/profile.png)
 
-**Rider settings** (the pencil) has three tabs: **Profile**, **Zones** and **HUD**.
+## Profile
 
-- **Weight + bike weight** set how hard climbs are and how fast you roll.
-- **FTP** sets the power zones shown under the power figure, together with watts per kilogram,
-  and the HUD's **Power % FTP**.
-- **Maximum heart rate** sets the heart-rate zones and the HUD's **Heart rate % max**.
-- **Trainer difficulty** is the share of the road's gradient you feel on the trainer that every
-  ride starts with (0–100 %, 50 % unless you change it); the course page shows it, and the ride
-  settings change it for one ride ([riding.md](https://github.com/bossm8/Torqa/wiki/Devices-and-riding)).
-- **Units** switch speed, distance and elevation between km/h, km, m and mph, mi, ft.
-- **Language** of the interface: the computer's, or one you choose ([translating.md](https://github.com/bossm8/Torqa/wiki/Language)).
-- **Rider on the bike**: a female or a male rider rides for you in the 3D world.
-- **Drivetrain**: with a **cassette** you shift on the bike as outdoors. On a **single cog**
-  (e.g. the Zwift Cog) Torqa gives you 24 **virtual gears** (R9): set your chainring and the
-  cog's teeth, and shift with **↑** and **↓** while riding (see [riding.md](https://github.com/bossm8/Torqa/wiki/Devices-and-riding)).
+| Setting | What it does |
+|---|---|
+| Weight, bike weight | How hard climbs are and how fast you roll |
+| FTP | Your power zones, W/kg and workouts |
+| Maximum heart rate | Your heart-rate zones |
+| Trainer difficulty | Share of the road's gradient you feel (0–100 %, default 50 %) |
+| Units | Metric or imperial |
+| Language | The computer's, or one you choose |
+| Rider on the bike | A female or male rider in the 3D world |
+| Drivetrain | A cassette, or a single cog with [virtual gears](https://github.com/bossm8/Torqa/wiki/Devices-and-riding#virtual-gears) |
 
-**Zones**: seven power zones as shares of your FTP (Coggan's: Recovery < 55 %, Endurance
-≤ 75 %, Tempo ≤ 90 %, Threshold ≤ 105 %, VO2max ≤ 120 %, Anaerobic ≤ 150 %, Neuromuscular
-above) and five heart-rate zones as shares of your maximum heart rate (≤ 60, 70, 80, 90 % and
-above). Set the top of each zone yourself; the watts and beats it comes to show beside it, and
-**Standard zones** puts them back. The HUD, the history's time in zones and heart-rate
-workouts all follow your zones.
+## Zones
+
+Seven power zones from your FTP and five heart-rate zones from your maximum heart rate. Set the
+top of each zone yourself, or press **Standard zones** to reset them. The HUD, history and
+heart-rate workouts all follow your zones.
+
+| Power zone | Up to | Heart-rate zone | Up to |
+|---|---|---|---|
+| 1 Recovery | 55 % FTP | 1 | 60 % max |
+| 2 Endurance | 75 % | 2 | 70 % |
+| 3 Tempo | 90 % | 3 | 80 % |
+| 4 Threshold | 105 % | 4 | 90 % |
+| 5 VO2max | 120 % | 5 | above |
+| 6 Anaerobic | 150 % | | |
+| 7 Neuromuscular | above | | |
 
 ![Rider settings: the zones](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/zones.png)
 
-**HUD**: the figures you see while riding ([hud.md](https://github.com/bossm8/Torqa/wiki/Ride-HUD)).
+## Where the data lives
 
-Profiles are stored in the data directory as `profiles/<rider>/profile.toml` and can be edited by
-hand; each rider's activities are saved in `profiles/<rider>/rides/`, their accounts in
-`profiles/<rider>/accounts.toml`. Courses are shared by all riders.
+Each rider has a folder `profiles/<rider>/` in the Torqa data directory: `profile.toml`, the
+`rides/` and `accounts.toml`. The data directory may live in a synced folder.
+
+Want Torqa in your language? See [Translating Torqa](https://github.com/bossm8/Torqa/blob/main/docs/translating.md).

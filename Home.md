@@ -1,21 +1,54 @@
-# Using Torqa
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bossm8/Torqa/main/docs/brand/torqa-lockup-dark.svg">
+    <img src="https://raw.githubusercontent.com/bossm8/Torqa/main/docs/brand/torqa-lockup-light.svg" alt="Torqa" width="220">
+  </picture>
+</p>
 
-Torqa is an offline-first indoor cycling app. These guides describe the application on `main`.
+<p align="center"><strong>Make waves with watts, not payments</strong><br>
+Open-source · Offline-first · Indoor cycling</p>
 
-- [Start page](https://github.com/bossm8/Torqa/wiki/Start-page)
-- [Courses](https://github.com/bossm8/Torqa/wiki/Courses)
-- [Video courses](https://github.com/bossm8/Torqa/wiki/Video-courses)
-- [Devices and riding](https://github.com/bossm8/Torqa/wiki/Devices-and-riding)
-- [Riders](https://github.com/bossm8/Torqa/wiki/Riders)
-- [Ride HUD](https://github.com/bossm8/Torqa/wiki/Ride-HUD)
-- [Workouts](https://github.com/bossm8/Torqa/wiki/Workouts)
-- [Overlay](https://github.com/bossm8/Torqa/wiki/Overlay)
-- [Uploading rides](https://github.com/bossm8/Torqa/wiki/Uploading-rides)
-- [Ghosts and pacers](https://github.com/bossm8/Torqa/wiki/Ghosts-and-pacers)
-- [Ride history](https://github.com/bossm8/Torqa/wiki/Ride-history)
-- [Analysis](https://github.com/bossm8/Torqa/wiki/Analysis)
-- [Sound](https://github.com/bossm8/Torqa/wiki/Sound)
-- [Command line tool](https://github.com/bossm8/Torqa/wiki/Command-line-tool)
-- [Language](https://github.com/bossm8/Torqa/wiki/Language)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/ride-lake.jpg" alt="Riding along the Bielersee in Torqa's 3D world">
+</p>
 
-[Downloads and project overview](https://github.com/bossm8/Torqa/blob/main/README.md) · [Development](https://github.com/bossm8/Torqa/blob/main/docs/development.md)
+## Your first ride
+
+1. **[Get Torqa](https://github.com/bossm8/Torqa/wiki/Getting-started)** for macOS, Windows or Linux.
+2. **[Connect your trainer](https://github.com/bossm8/Torqa/wiki/Devices-and-riding#devices)** under *Devices & Settings*.
+3. **[Set up your rider](https://github.com/bossm8/Torqa/wiki/Riders)**: weight, FTP, maximum heart rate.
+4. **[Import a GPX route](https://github.com/bossm8/Torqa/wiki/Courses)** or a [ride video](https://github.com/bossm8/Torqa/wiki/Video-courses), then press **Ride**.
+
+## Guides
+
+<table>
+  <tr>
+    <th width="33%">🚴 Ride</th>
+    <th width="33%">💪 Train</th>
+    <th width="33%">📈 After the ride</th>
+  </tr>
+  <tr valign="top">
+    <td>
+      <a href="https://github.com/bossm8/Torqa/wiki/Getting-started">Getting started</a><br>
+      <a href="https://github.com/bossm8/Torqa/wiki/Courses">Courses</a><br>
+      <a href="https://github.com/bossm8/Torqa/wiki/Video-courses">Video courses</a><br>
+      <a href="https://github.com/bossm8/Torqa/wiki/Devices-and-riding">Devices and riding</a><br>
+      <a href="https://github.com/bossm8/Torqa/wiki/Ghosts-and-pacers">Ghosts and pacers</a>
+    </td>
+    <td>
+      <a href="https://github.com/bossm8/Torqa/wiki/Workouts">Workouts and FTP tests</a><br>
+      <a href="https://github.com/bossm8/Torqa/wiki/Riders">Riders and zones</a><br>
+      <a href="https://github.com/bossm8/Torqa/wiki/Ride-HUD">Ride HUD</a><br>
+      <a href="https://github.com/bossm8/Torqa/wiki/Overlay">Overlay</a>
+    </td>
+    <td>
+      <a href="https://github.com/bossm8/Torqa/wiki/Ride-history">Ride history</a><br>
+      <a href="https://github.com/bossm8/Torqa/wiki/Analysis">Analysis</a><br>
+      <a href="https://github.com/bossm8/Torqa/wiki/Uploading-rides">Uploading rides</a>
+    </td>
+  </tr>
+</table>
+
+For testers: the [command-line tool](https://github.com/bossm8/Torqa/wiki/Command-line-tool) rides a trainer without the app.
+
+[Project overview](https://github.com/bossm8/Torqa/blob/main/README.md) · [Development](https://github.com/bossm8/Torqa/blob/main/docs/development.md) · [Translating](https://github.com/bossm8/Torqa/blob/main/docs/translating.md)

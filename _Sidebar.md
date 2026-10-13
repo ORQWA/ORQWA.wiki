@@ -1,17 +1,22 @@
-[Home](https://github.com/bossm8/Torqa/wiki/Home)
+**[🏠 Home](https://github.com/bossm8/Torqa/wiki/Home)**
 
-- [Start page](https://github.com/bossm8/Torqa/wiki/Start-page)
+**🚴 Ride**
+- [Getting started](https://github.com/bossm8/Torqa/wiki/Getting-started)
 - [Courses](https://github.com/bossm8/Torqa/wiki/Courses)
 - [Video courses](https://github.com/bossm8/Torqa/wiki/Video-courses)
 - [Devices and riding](https://github.com/bossm8/Torqa/wiki/Devices-and-riding)
-- [Riders](https://github.com/bossm8/Torqa/wiki/Riders)
-- [Ride HUD](https://github.com/bossm8/Torqa/wiki/Ride-HUD)
-- [Workouts](https://github.com/bossm8/Torqa/wiki/Workouts)
-- [Overlay](https://github.com/bossm8/Torqa/wiki/Overlay)
-- [Uploading rides](https://github.com/bossm8/Torqa/wiki/Uploading-rides)
 - [Ghosts and pacers](https://github.com/bossm8/Torqa/wiki/Ghosts-and-pacers)
+
+**💪 Train**
+- [Workouts](https://github.com/bossm8/Torqa/wiki/Workouts)
+- [Riders and zones](https://github.com/bossm8/Torqa/wiki/Riders)
+- [Ride HUD](https://github.com/bossm8/Torqa/wiki/Ride-HUD)
+- [Overlay](https://github.com/bossm8/Torqa/wiki/Overlay)
+
+**📈 After the ride**
 - [Ride history](https://github.com/bossm8/Torqa/wiki/Ride-history)
 - [Analysis](https://github.com/bossm8/Torqa/wiki/Analysis)
-- [Sound](https://github.com/bossm8/Torqa/wiki/Sound)
-- [Command line tool](https://github.com/bossm8/Torqa/wiki/Command-line-tool)
-- [Language](https://github.com/bossm8/Torqa/wiki/Language)
+- [Uploading rides](https://github.com/bossm8/Torqa/wiki/Uploading-rides)
+
+**🛠 More**
+- [Command-line tool](https://github.com/bossm8/Torqa/wiki/Command-line-tool)
