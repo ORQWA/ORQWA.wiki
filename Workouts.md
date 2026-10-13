@@ -39,6 +39,14 @@ optional cadence and message. **Intervals** adds a repeated block at once, e.g.
 
 ![The workout editor on a copy of Threshold 2 × 15](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/workouts/editor.png)
 
+### Harder, easier, or on to the next step
+
+With a [Shimano Di2](https://github.com/bossm8/Torqa/wiki/Devices-and-riding#virtual-gears)
+shifter, give its buttons **Workout intensity +5 %** / **−5 %** and **Workout: skip step**.
+Intensity scales every power of a structured or constant-power workout, from 50 to 150 %.
+Skipping goes straight to the next step; skipping the last one ends the workout. FTP tests and
+heart-rate holds keep their powers and steps.
+
 ## FTP test
 
 | Test | How it goes | Your FTP | Takes |

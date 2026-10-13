@@ -61,7 +61,9 @@ With **Shimano Di2**, the hood buttons can shift too:
 1. In E-TUBE, assign the buttons to D-Fly channels.
 2. Choose the shifter under **Devices & Settings**.
 3. Choose what each channel does when pressed, held or double-pressed: shift, change camera,
-   overlay or music.
+   overlay or music, pause and resume the ride, make the trainer difficulty 10 % harder or
+   easier, or, in a [workout](https://github.com/bossm8/Torqa/wiki/Workouts), make it 5 %
+   harder or easier or skip to its next step.
 
 Workouts in ERG mode hold their power in any gear.
 
