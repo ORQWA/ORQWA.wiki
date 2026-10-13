@@ -27,6 +27,9 @@ at the bottom left.
 | **S** | Ride settings |
 | **O** | [Overlay](https://github.com/bossm8/Torqa/wiki/Overlay) on top of other windows |
 | **↑** / **↓** | Shift virtual gears |
+| **H** / **E** | Trainer difficulty 10 % harder / easier |
+| **I** / **L** | [Workout](https://github.com/bossm8/Torqa/wiki/Workouts) intensity 5 % more / less |
+| **N** | Next step of a structured workout |
 | **M** / **.** / **,** | Music: play/pause, next, previous |
 | **F11** or **Alt** + **Enter** | Full screen |
 
