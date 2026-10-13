@@ -5,7 +5,8 @@ After that it rides **fully offline**, on any computer.
 
 ## Import a course
 
-1. On the **Courses** tab, press **Import** (you need to be online).
+1. On the **Courses** tab, press **Import**, ideally online
+   ([why](https://github.com/bossm8/Torqa/wiki/Getting-started#when-torqa-needs-the-internet)).
 2. Choose a GPX file, or a `.tqc` file someone sent you.
 3. Name the course. Torqa downloads terrain and map data and adds it to your library.
 

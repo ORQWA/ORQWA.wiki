@@ -14,6 +14,21 @@ There are no releases yet. Download a build from the
 
 Linux builds need glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+, Fedora 36+).
 
+## When Torqa needs the internet
+
+Riding never does. Courses, workouts, devices (Bluetooth), history and analysis all work
+offline. Torqa goes online only for:
+
+| When | Why | Offline |
+|---|---|---|
+| Importing a GPX route or a video with GPS | Downloads the area's map (OpenFreeMap) and terrain (Mapterhorn, AWS Terrain Tiles); a course file then keeps them | It still imports, but rougher: the track is not put onto the roads and keeps the GPX's own heights. Areas imported before come from the cache |
+| A course card's map and countries | Downloads map tiles of the land around the route | Filled in by itself the next time Torqa is online |
+| Riding a video course in 3D for the first time | Its file holds only the route's data, not the world around it | Ride it along the video |
+| Connecting to and uploading to intervals.icu or Strava | They are online services | Upload later from the history |
+
+Importing a `.tqc` course file or a workout file needs no internet. Map and terrain requests
+reveal only the area of the route; Torqa has no account, server or tracking of its own.
+
 ## The start page
 
 Torqa opens on six tabs:
