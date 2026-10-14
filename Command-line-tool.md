@@ -16,7 +16,7 @@ Download it from a [CI run on main](https://github.com/bossm8/Torqa/actions/work
 ## Find devices
 
 ```sh
-./torqa-cli scan               # 5 s scan for trainers, power meters, straps and shifters
+./torqa-cli scan               # 5 s scan for trainers, sensors and shifters
 ./torqa-cli scan --seconds 10
 ```
 

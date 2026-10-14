@@ -17,7 +17,7 @@ The figures on the left of the ride screen are yours to choose, per rider. Edit 
 | Avg power, Normalized power | Over the ride so far |
 | W/kg, Power % FTP, Power zone | Power relative to your weight and FTP |
 | Heart rate, Heart rate % max, Heart-rate zone | From your heart-rate strap |
-| Cadence | Pedal revolutions per minute |
+| Cadence | Pedal revolutions per minute, from the [source you chose](https://github.com/bossm8/Torqa/wiki/Devices-and-riding#cadence) |
 | Gear | The [virtual gear](https://github.com/bossm8/Torqa/wiki/Devices-and-riding#virtual-gears) (1–24) |
 | Speed, Avg speed | Virtual speed |
 | Distance, To go | Ridden so far, and left to the finish |
