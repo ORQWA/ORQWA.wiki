@@ -18,6 +18,11 @@ hardware.
 Your figures are on the left; map, elevation profile, climbs and ghosts on the right; controls
 at the bottom left.
 
+The map shows the land around the whole route, also on video courses and offline. **Close**
+follows you, heading up, with the roads and buildings along the route; click it for the whole
+**Route**, north up. Each rider draws it in colour or black (see
+[Riders](https://github.com/bossm8/Torqa/wiki/Riders#profile)).
+
 ![Riding up the Gurten in the chase camera](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/ride.jpg)
 
 | Key | Action |

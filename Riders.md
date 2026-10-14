@@ -20,6 +20,7 @@ bin deletes a rider with all their rides. The chevron unfolds a card to show its
 | Units | Metric or imperial |
 | Language | The computer's, or one you choose |
 | Rider on the bike | A female or male rider in the 3D world |
+| Ride map | The minimap during rides in colour, or black like the course cards |
 | Drivetrain | A cassette, or a single cog with [virtual gears](https://github.com/bossm8/Torqa/wiki/Devices-and-riding#virtual-gears) |
 
 ## Zones
