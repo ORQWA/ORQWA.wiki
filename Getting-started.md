@@ -29,6 +29,19 @@ offline. Torqa goes online only for:
 Importing a `.tqc` course file or a workout file needs no internet. Map and terrain requests
 reveal only the area of the route; Torqa has no account, server or tracking of its own.
 
+These are all the servers Torqa contacts, e.g. to allow them in a firewall:
+
+| Server | For |
+|---|---|
+| `tiles.openfreemap.org` | Map (roads, buildings, water, land use) |
+| `tiles.mapterhorn.com` | Terrain heights |
+| `s3.amazonaws.com` | Terrain heights where Mapterhorn has none (AWS Terrain Tiles) |
+| `intervals.icu` | Uploads, once connected |
+| `www.strava.com` | Uploads, once connected; logging in opens it in your browser |
+
+While you log in to Strava, Torqa briefly listens on `127.0.0.1` (your own computer only) for the
+browser to hand back the login.
+
 ## The start page
 
 Torqa opens on six tabs:
