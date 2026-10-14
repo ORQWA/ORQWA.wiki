@@ -2,8 +2,8 @@
 
 ## Devices
 
-Pick your trainer, heart-rate strap and Shimano Di2 shifter under **Devices & Settings**. Torqa
-remembers them and reconnects them by itself at start. A device that drops during a ride, say
+Pick your trainer, power meter, heart-rate strap and Shimano Di2 shifter under **Devices &
+Settings**. Torqa remembers them and reconnects them by itself at start. A device that drops during a ride, say
 the strap while you are off the bike during a pause, connects again by itself once it is back
 in reach.
 
@@ -12,6 +12,18 @@ connected to it, then press **Scan for devices**. **Fake trainer** rides a simul
 hardware.
 
 ![Devices & Settings](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/devices.png)
+
+### Power meter
+
+Power pedals (such as Favero Assioma), crank and spider power meters work over Bluetooth
+alongside the trainer. While the meter reports, **its power is yours**: for your speed, the
+HUD, the saved ride and the analysis. Its cadence too, if it measures one; otherwise the
+trainer's. If the meter drops, the trainer's power counts until it is back, and if the trainer
+drops, the meter's power keeps you moving.
+
+Torqa only picks a power meter after a scan if you used it last: pedals nearby may be on
+another bike. In ERG workouts the trainer still holds the target by its own measurement, so
+the meter may show a few watts more or less.
 
 ## During a ride
 

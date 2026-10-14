@@ -53,7 +53,7 @@ Torqa opens on six tabs:
 | **History** | Your [past rides](https://github.com/bossm8/Torqa/wiki/Ride-history) |
 | **Analysis** | Your [power and fitness](https://github.com/bossm8/Torqa/wiki/Analysis) across rides |
 | **Profile** | [Riders](https://github.com/bossm8/Torqa/wiki/Riders), their zones, [HUD](https://github.com/bossm8/Torqa/wiki/Ride-HUD) and accounts |
-| **Devices & Settings** | [Trainer, heart-rate strap, Di2](https://github.com/bossm8/Torqa/wiki/Devices-and-riding), graphics, full screen |
+| **Devices & Settings** | [Trainer, power meter, heart-rate strap, Di2](https://github.com/bossm8/Torqa/wiki/Devices-and-riding), graphics, full screen |
 
 ![The Courses tab](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/courses.png)
 

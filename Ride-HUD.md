@@ -13,7 +13,7 @@ The figures on the left of the ride screen are yours to choose, per rider. Edit 
 
 | Figure | Meaning |
 |---|---|
-| Power, Power 3 s, Power 10 s | Instant power, or averaged over 3 or 10 s |
+| Power, Power 3 s, Power 10 s | Instant power, or averaged over 3 or 10 s; from your [power meter](https://github.com/bossm8/Torqa/wiki/Devices-and-riding#power-meter) if you have one |
 | Avg power, Normalized power | Over the ride so far |
 | W/kg, Power % FTP, Power zone | Power relative to your weight and FTP |
 | Heart rate, Heart rate % max, Heart-rate zone | From your heart-rate strap |
