@@ -11,17 +11,23 @@ bin deletes a rider with all their rides. The chevron unfolds a card to show its
 
 ## Profile
 
+The pencil opens **Rider settings**, with the tabs **Profile**, **Zones** and **HUD**. The
+unfolded card lists them all.
+
 | Setting | What it does |
 |---|---|
+| Name | How the rider is listed, and the initial on their badge |
 | Weight, bike weight | How hard climbs are and how fast you roll |
 | FTP | Your power zones, W/kg and workouts |
-| Maximum heart rate | Your heart-rate zones |
+| Max heart rate | Your heart-rate zones |
 | Trainer difficulty | Share of the road's gradient you feel (0–100 %, default 50 %) |
 | Units | Metric or imperial |
 | Language | The computer's, or one you choose |
 | Rider on the bike | A female or male rider in the 3D world |
 | Ride map | The minimap during rides: colored, or dark like the course cards |
 | Drivetrain | A cassette, or a single cog with [virtual gears](https://github.com/bossm8/Torqa/wiki/Devices-and-riding#virtual-gears) |
+| Chainring, cog | With a single cog: the teeth of your chainring and of the cog on the trainer |
+| HUD | The figures on the ride screen, the default or your own (see [Ride HUD](https://github.com/bossm8/Torqa/wiki/Ride-HUD)) |
 
 ## Zones
 
