@@ -9,7 +9,8 @@ Each ride shows:
 
 - **Figures**: time, distance, climbing, speed, power (average, normalized, maximum),
   intensity, TSS, work, heart rate and cadence.
-- **Chart** of power and heart rate over the elevation.
+- **Chart** of power, heart rate and cadence over the elevation. Click a name in its legend,
+  such as **POWER**, to hide that line; click it again to bring it back.
 - **Time in zones** for power and heart rate.
 - **Power curve**: the ride's best power for every duration, over your all-time best. A ★ marks
   a new best over 5 s, 1, 5, 20 or 60 minutes.
