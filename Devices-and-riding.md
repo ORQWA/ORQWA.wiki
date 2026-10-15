@@ -3,13 +3,19 @@
 ## Devices
 
 Pick your trainer, power meter, cadence source, heart-rate strap and shifter (a Shimano Di2 or
-a Zwift Click) under **Devices & Settings**. Torqa remembers them and reconnects them by itself at start. A device that drops during a ride, say
-the strap while you are off the bike during a pause, connects again by itself once it is back
-in reach.
+a Zwift Click) under **Devices & Settings**. A device connects the moment you choose it, and
+its row tells you how it is doing: amber **Connecting…** while the link is made, green
+**Connected** once the device reports, red **Not found** or **Failed** when it does not.
+Choosing **None** lets a device go.
+
+Torqa remembers your devices and reconnects them by itself at start: their rows show their
+names in amber until they are back. A device that drops during a ride, say the strap while
+you are off the bike during a pause, shows **Reconnecting…** and connects again by itself
+once it is back in reach.
 
 Device not found? Pedal to wake the trainer or put on the strap, make sure no other app is
-connected to it, then press **Scan for devices**. **Fake trainer** rides a simulation without
-hardware.
+connected to it, then choose it again or press **Scan for devices**. **Fake trainer** rides a
+simulation without hardware.
 
 ![Devices & Settings](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/devices.png)
 
