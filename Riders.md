@@ -63,7 +63,11 @@ heart-rate zones are **Aufwärmen**, **Leicht**, **Aerob**, **Schwelle** and **M
 When something fails, the explanation appears in your language. Expand **Technical details**
 (**Technische Details**) at the bottom right to see the original diagnostic separately.
 The latest 20 errors remain available during the session, even after a ride notification
-disappears; opening details does not pause or end the ride. Account connection dialogs also
+disappears; opening details does not pause or end the ride. **Dismiss** (**Ausblenden**)
+clears the list and hides the control until the next error. Account connection dialogs also
 show this control. Filenames, device names and external technical messages stay unchanged.
+When Strava or intervals.icu turns an upload or a connection down, its own reason follows the
+translated explanation, e.g. that it takes no more uploads for a while; the platforms answer
+in English.
 
 ![German error explanation and original diagnostic](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/error-details-de.png)
