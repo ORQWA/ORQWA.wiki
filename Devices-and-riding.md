@@ -116,7 +116,7 @@ Every model is shown in the [art gallery](https://github.com/bossm8/Torqa/blob/m
 | Preset | For |
 |---|---|
 | Low | weaker computers |
-| Medium | a MacBook with M1 at 60 fps |
+| Medium | a balance of visual quality and performance |
 | High | stronger GPUs |
 | Ultra | fast GPUs |
 

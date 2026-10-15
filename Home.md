@@ -51,4 +51,7 @@ Open-source · <a href="https://github.com/bossm8/Torqa/wiki/Getting-started#whe
 
 For testers: the [command-line tool](https://github.com/bossm8/Torqa/wiki/Command-line-tool) rides a trainer without the app.
 
+Choose your [language and inspect error details](https://github.com/bossm8/Torqa/wiki/Riders#language-and-error-details)
+in Torqa; technical details remain available after notifications disappear.
+
 [Project overview](https://github.com/bossm8/Torqa/blob/main/README.md) · [Development](https://github.com/bossm8/Torqa/blob/main/docs/development.md) · [Translating](https://github.com/bossm8/Torqa/blob/main/docs/translating.md)

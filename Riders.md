@@ -53,3 +53,17 @@ Each rider has a folder `profiles/<rider>/` in the Torqa data directory: `profil
 `rides/` and `accounts.toml`. The data directory may live in a synced folder.
 
 Want Torqa in your language? See [Translating Torqa](https://github.com/bossm8/Torqa/blob/main/docs/translating.md).
+
+## Language and error details
+
+The profile's **Language** applies to the interface and explanations of errors. German uses
+Swiss spelling (`ss`), informal **du**, **Routen**, **Aktivitäten** and **Trainings**. The five
+heart-rate zones are **Aufwärmen**, **Leicht**, **Aerob**, **Schwelle** and **Maximum**.
+
+When something fails, the explanation appears in your language. Expand **Technical details**
+(**Technische Details**) at the bottom right to see the original diagnostic separately.
+The latest 20 errors remain available during the session, even after a ride notification
+disappears; opening details does not pause or end the ride. Account connection dialogs also
+show this control. Filenames, device names and external technical messages stay unchanged.
+
+![German error explanation and original diagnostic](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/error-details-de.png)
