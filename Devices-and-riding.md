@@ -3,7 +3,7 @@
 ## Devices
 
 Your trainer, power meter, cadence source, heart-rate strap and shifter (a Shimano Di2 or a
-Zwift Click) each have a row under **Devices & Settings**. Press **Search** beside a row and
+Zwift Click, original or v2) each have a row under **Devices & Settings**. Press **Search** beside a row and
 Torqa looks for that kind of device alone, picks the nearest one it finds and connects it. A
 device connects the moment it is chosen, and its row tells you how it is doing: amber
 **Searching…** and **Connecting…** while it works, green **Connected** once the device
@@ -113,7 +113,22 @@ Click has no double press, so a tap shifts the moment you let go. Torqa talks to
 directly, so close Zwift and the Zwift Companion app first: the Click takes one connection
 at a time.
 
-The two-pod Click v2, the Zwift Play and the Zwift Ride are not supported.
+With a **Zwift Click v2** (the two pods: a right one with **+**, **Y**, **Z**, **A** and
+**B**, a left one with **−** and four arrows), press a button on each pod to wake them, scan
+and choose **Zwift Click v2**: Torqa connects both pods as one shifter. **+** shifts up and
+**−** down out of the box; each of the ten buttons can be given an action for a press and a
+hold. Two things to know:
+
+- Zwift locks the **left pod** to its own app. It only sends its buttons within about a day
+  of a Zwift session: log in to Zwift (a free account will do), connect the Click there, wait
+  a few seconds, close Zwift fully, then ride in Torqa. If **−** and the arrows do nothing,
+  that is why. The **right pod** is never locked: give **B** (or any lettered button) "shift
+  down" and you can ride without Zwift at all.
+- The Click v2 driver was written from what other open-source projects found out, not yet
+  checked on the pods themselves. If yours behaves differently, please open an issue with the
+  log (`RUST_LOG=torqa_devices=debug`).
+
+The Zwift Play and the Zwift Ride are not supported.
 
 Workouts in ERG mode hold their power in any gear.
 
