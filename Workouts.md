@@ -30,6 +30,16 @@ VO2max 5 × 3. **Import…** adds workout files:
 
 ![A structured workout on the Workouts tab](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/workouts/structured-tab.png)
 
+### Planned for today on intervals.icu
+
+With an intervals.icu account connected
+([Uploading rides](https://github.com/bossm8/Torqa/wiki/Uploading-rides#connecting-intervalsicu)),
+the tab shows **Planned for today**: the workouts on your intervals.icu calendar for the day,
+read each time the tab opens. **Choose** puts one into the structured-workout chooser; **Start**
+rides it like any other. The plan stays on intervals.icu: Torqa keeps nothing of it and plans
+nothing itself. A planned ride without steps is not listed, and without internet the section
+says so while the library stays.
+
 ### Make your own
 
 **New workout…** opens the editor (**Edit a copy…** for a built-in one). Each step is
