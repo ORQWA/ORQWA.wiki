@@ -9,6 +9,12 @@ device connects the moment it is chosen, and its row tells you how it is doing: 
 **Searching…** and **Connecting…** while it works, green **Connected** once the device
 reports, red **Not found** or **Failed** when it does not. Choosing **None** lets a device go.
 
+Beside **Connected** you see what the device reports right now, so you can check it before
+the ride: the trainer's and a power meter's watts and cadence, a cadence sensor's cadence, the
+strap's heart rate. Beside **Failed** you see why the last attempt failed, say *connecting
+timed out* or *device not found*, while Torqa keeps trying: wake the device or close the
+other app that holds it, and the row turns green by itself.
+
 Torqa remembers your devices and reconnects them by itself at start: their rows show their
 names in amber until they are back. A device that drops during a ride, say the strap while
 you are off the bike during a pause, shows **Reconnecting…** and connects again by itself
