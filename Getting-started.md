@@ -2,9 +2,12 @@
 
 ## Install
 
-There are no releases yet. Download a build from the
-[latest CI run on main](https://github.com/bossm8/Torqa/actions/workflows/ci.yml?query=branch%3Amain)
-(sign in to GitHub first) and unpack it:
+Download the archive for your system from the
+[Releases page](https://github.com/Torqa-Indoor-Cycling/Torqa/releases) and unpack it.
+Tagged releases include the app and the command-line tool; you do not need a GitHub account
+to download them. Between releases, builds are also available from the
+[latest successful CI run on main](https://github.com/Torqa-Indoor-Cycling/Torqa/actions/workflows/ci.yml?query=branch%3Amain)
+(sign in to GitHub to download its artifacts):
 
 | System | Download | Keep together |
 |---|---|---|
