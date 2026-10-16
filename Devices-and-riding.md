@@ -2,8 +2,8 @@
 
 ## Devices
 
-Pick your trainer, power meter, cadence source, heart-rate strap and Shimano Di2 shifter under
-**Devices & Settings**. Torqa remembers them and reconnects them by itself at start. A device that drops during a ride, say
+Pick your trainer, power meter, cadence source, heart-rate strap and shifter (a Shimano Di2 or
+a Zwift Click) under **Devices & Settings**. Torqa remembers them and reconnects them by itself at start. A device that drops during a ride, say
 the strap while you are off the bike during a pause, connects again by itself once it is back
 in reach.
 
@@ -97,6 +97,16 @@ With **Shimano Di2**, the hood buttons can shift too:
    overlay or music, pause and resume the ride, make the trainer difficulty 10 % harder or
    easier, or, in a [workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts), make it 5 %
    harder or easier or skip to its next step.
+
+With a **Zwift Click** (the original single unit with **+** and **−**, sold with the Zwift
+Cog), switch it on, scan and choose it under **Devices & Settings**; no Zwift account or app
+is needed, and nothing has to be unlocked. Out of the box **+** shifts up and **−** down. As
+with a Di2, a press and a hold of each button can be given any of the actions above; the
+Click has no double press, so a tap shifts the moment you let go. Torqa talks to the unit
+directly, so close Zwift and the Zwift Companion app first: the Click takes one connection
+at a time.
+
+The two-pod Click v2, the Zwift Play and the Zwift Ride are not supported.
 
 Workouts in ERG mode hold their power in any gear.
 
