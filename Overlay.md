@@ -13,7 +13,8 @@ a video or stream while you ride. The ride carries on and is saved as usual.
 | Move it | Drag the top bar |
 | Resize it | **A+** / **A−**, **+** / **−**, or drag the bottom-right corner |
 
-It reopens where and as large as you left it. Clicks beside the HUD go to the window below.
+It reopens where and as large as you left it, for each rider. Clicks beside the HUD go to the
+window below.
 
 **Limits:** it stays on top of normal windows, but not of full-screen apps — use a maximised
 browser window rather than full-screen video. The 3D world is paused while the overlay shows.
