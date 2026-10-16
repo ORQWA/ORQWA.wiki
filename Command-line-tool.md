@@ -131,7 +131,7 @@ only work on gradients.
 ./torqa-cli video my-ride.mp4
 ```
 
-Tells you whether a [video course](https://github.com/bossm8/Torqa/wiki/Video-courses) keeps up
+Tells you whether a [video course](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Video-courses) keeps up
 on this computer.
 
 ## Sample rides
@@ -141,7 +141,7 @@ on this computer.
 ```
 
 Fills the active rider's history with made-up rides, e.g. to try the
-[Analysis](https://github.com/bossm8/Torqa/wiki/Analysis) tab. Delete them afterwards.
+[Analysis](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Analysis) tab. Delete them afterwards.
 
 Set `RUST_LOG=debug` for protocol details. If the trainer drops out, the CLI reconnects by
 itself.

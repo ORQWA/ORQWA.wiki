@@ -11,7 +11,7 @@ Device not found? Pedal to wake the trainer or put on the strap, make sure no ot
 connected to it, then press **Scan for devices**. **Fake trainer** rides a simulation without
 hardware.
 
-![Devices & Settings](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/devices.png)
+![Devices & Settings](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/devices.png)
 
 ### Power meter
 
@@ -46,34 +46,34 @@ at the bottom left.
 The map shows the land around the whole route, also on video courses and offline. **Close**
 follows you, heading up, with the roads and buildings along the route; click it for the whole
 **Route**, north up. Each rider draws it colored or dark (see
-[Riders](https://github.com/bossm8/Torqa/wiki/Riders#profile)).
+[Riders](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders#profile)).
 
-![Riding up the Gurten in the chase camera](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/ride.jpg)
+![Riding up the Gurten in the chase camera](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/ride.jpg)
 
 | Key | Action |
 |---|---|
 | **P** or space | Pause and resume (the trainer lets go; paused time is not recorded) |
 | **C** | Switch camera: chase, first person, drone |
 | **S** | Ride settings |
-| **O** | [Overlay](https://github.com/bossm8/Torqa/wiki/Overlay) on top of other windows |
+| **O** | [Overlay](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Overlay) on top of other windows |
 | **↑** / **↓** | Shift virtual gears |
 | **H** / **E** | Trainer difficulty 10 % harder / easier |
-| **I** / **L** | [Workout](https://github.com/bossm8/Torqa/wiki/Workouts) intensity 5 % more / less |
+| **I** / **L** | [Workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts) intensity 5 % more / less |
 | **N** | Next step of a structured workout |
 | **M** / **.** / **,** | Music: play/pause, next, previous |
 | **F11** or **Alt** + **Enter** | Full screen |
 
 **Settings** changes the ride while it keeps going: camera, trainer difficulty, descents, time
-of day, weather, the [workout](https://github.com/bossm8/Torqa/wiki/Workouts) and your
-[HUD](https://github.com/bossm8/Torqa/wiki/Ride-HUD). **Devices** shows whether your trainer,
+of day, weather, the [workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts) and your
+[HUD](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ride-HUD). **Devices** shows whether your trainer,
 strap and shifter are connected; **Reconnect devices** looks for those that are not, for
 example a strap that was not found at start. **Finish & save** ends and saves the ride;
 **Abort without saving** discards it.
 
-![The ride settings](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/ride-settings.jpg)
+![The ride settings](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/ride-settings.jpg)
 
 **Trainer difficulty** is the share of the road's gradient you feel (50 % by default, set per
-[rider](https://github.com/bossm8/Torqa/wiki/Riders)). Speed always uses the real gradient.
+[rider](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders)). Speed always uses the real gradient.
 
 ### Music
 
@@ -86,7 +86,7 @@ example a strap that was not found at start. **Finish & save** ends and saves th
 ## Virtual gears
 
 On a single-cog drivetrain (such as the Zwift Cog), Torqa gives you **24 virtual gears**: set
-your chainring and cog under [Riders](https://github.com/bossm8/Torqa/wiki/Riders), then shift
+your chainring and cog under [Riders](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders), then shift
 with **↑** and **↓**.
 
 With **Shimano Di2**, the hood buttons can shift too:
@@ -95,7 +95,7 @@ With **Shimano Di2**, the hood buttons can shift too:
 2. Choose the shifter under **Devices & Settings**.
 3. Choose what each channel does when pressed, held or double-pressed: shift, change camera,
    overlay or music, pause and resume the ride, make the trainer difficulty 10 % harder or
-   easier, or, in a [workout](https://github.com/bossm8/Torqa/wiki/Workouts), make it 5 %
+   easier, or, in a [workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts), make it 5 %
    harder or easier or skip to its next step.
 
 Workouts in ERG mode hold their power in any gear.
@@ -107,7 +107,7 @@ bridges, tunnels, rivers, forests and buildings. Buildings get a style from wher
 churches, chalets, farmhouses, apartment blocks, shops with awnings — and palms grow in the
 subtropics. Mornings bring valley fog; rain darkens the roads and leaves puddles.
 
-Every model is shown in the [art gallery](https://github.com/bossm8/Torqa/blob/main/art/README.md#gallery).
+Every model is shown in the [art gallery](https://github.com/Torqa-Indoor-Cycling/Torqa/blob/main/art/README.md#gallery).
 
 ## Graphics and full screen
 

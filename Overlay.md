@@ -3,7 +3,7 @@
 The overlay shrinks Torqa to just your HUD, small and on top of other windows, so you can watch
 a video or stream while you ride. The ride carries on and is saved as usual.
 
-![The overlay: the HUD and the workout's targets on a see-through window](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/overlay/overlay.png)
+![The overlay: the HUD and the workout's targets on a see-through window](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/overlay/overlay.png)
 
 | To… | Do this |
 |---|---|

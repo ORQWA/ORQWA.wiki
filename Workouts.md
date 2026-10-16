@@ -10,11 +10,11 @@ road.
 | **Structured workout** | follows steps of set power, built in or imported |
 | **FTP test** | finds your FTP |
 
-![The Workouts tab](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/workouts/tab.png)
+![The Workouts tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/workouts/tab.png)
 
 Ride it **on its own** (a flat road with a live chart) or **on a course** in its 3D world.
 Tick **Start as overlay** to ride with just your HUD on top of a video
-([Overlay](https://github.com/bossm8/Torqa/wiki/Overlay)). Change the workout during the ride
+([Overlay](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Overlay)). Change the workout during the ride
 under **Settings → Workout**.
 
 ## Structured workouts
@@ -28,7 +28,7 @@ VO2max 5 × 3. **Import…** adds workout files:
 | `.erg`, `.mrc` | TrainerRoad, Golden Cheetah |
 | `.fit` | Garmin Connect, TrainingPeaks, intervals.icu |
 
-![A structured workout on the Workouts tab](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/workouts/structured-tab.png)
+![A structured workout on the Workouts tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/workouts/structured-tab.png)
 
 ### Planned for today on intervals.icu
 
@@ -47,12 +47,12 @@ says so while the library stays.
 optional cadence and message. **Intervals** adds a repeated block at once, e.g.
 5 × 1:00 at 120 % / 1:00 at 50 %.
 
-![The workout editor on a copy of Threshold 2 × 15](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/workouts/editor.png)
+![The workout editor on a copy of Threshold 2 × 15](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/workouts/editor.png)
 
 ### Harder, easier, or on to the next step
 
 Press **I** / **L** for 5 % more or less intensity and **N** for the next step. With a
-[Shimano Di2](https://github.com/bossm8/Torqa/wiki/Devices-and-riding#virtual-gears) shifter,
+[Shimano Di2](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#virtual-gears) shifter,
 its buttons can do the same: **Workout intensity +5 %** / **−5 %** and **Workout: skip step**.
 Intensity scales every power of a structured or constant-power workout, from 50 to 150 %.
 Skipping goes straight to the next step; skipping the last one ends the workout. FTP tests and
@@ -70,7 +70,7 @@ The summary shows the FTP found, with a button to use it. During the all-out par
 20-minute and 2 × 8 tests the trainer rides like a flat road: you set the pace with your gears.
 The ramp test ends by itself when your cadence stays below 50 rpm for 10 s. It suits beginners.
 
-![The ramp test on the Workouts tab](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/workouts/ftp-test.png)
+![The ramp test on the Workouts tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/workouts/ftp-test.png)
 
 ## Holding a heart rate
 
@@ -78,6 +78,6 @@ Heart rate lags power by 30–60 s, so Torqa changes the power gently: it starts
 power** (your warm-up), rises by at most 30 W a minute and never exceeds your **highest
 power**. Expect to reach the target after 5–10 minutes.
 
-![Holding zone 3 on its own: the heart rate settles on the dashed target line](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/workouts/heart-rate-hold.png)
+![Holding zone 3 on its own: the heart rate settles on the dashed target line](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/workouts/heart-rate-hold.png)
 
 A heart-rate workout needs a strap, or the fake trainer's simulated heart rate.
