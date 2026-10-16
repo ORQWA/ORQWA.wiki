@@ -5,9 +5,9 @@ shared by everyone.
 
 On the **Profile** tab, **Use** switches rider, the plus adds one, the pencil edits one and the
 bin deletes a rider with all their rides. The chevron unfolds a card to show its zones and
-[accounts](https://github.com/bossm8/Torqa/wiki/Uploading-rides).
+[accounts](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Uploading-rides).
 
-![The Profile tab with a rider's card unfolded](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/profile.png)
+![The Profile tab with a rider's card unfolded](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/profile.png)
 
 ## Profile
 
@@ -25,9 +25,9 @@ unfolded card lists them all.
 | Language | The computer's, or one you choose |
 | Rider on the bike | A female or male rider in the 3D world |
 | Ride map | The minimap during rides: colored, or dark like the course cards |
-| Drivetrain | A cassette, or a single cog with [virtual gears](https://github.com/bossm8/Torqa/wiki/Devices-and-riding#virtual-gears) |
+| Drivetrain | A cassette, or a single cog with [virtual gears](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#virtual-gears) |
 | Chainring, cog | With a single cog: the teeth of your chainring and of the cog on the trainer |
-| HUD | The figures on the ride screen, the default or your own (see [Ride HUD](https://github.com/bossm8/Torqa/wiki/Ride-HUD)) |
+| HUD | The figures on the ride screen, the default or your own (see [Ride HUD](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ride-HUD)) |
 
 ## Zones
 
@@ -45,7 +45,7 @@ heart-rate workouts all follow your zones.
 | 6 Anaerobic | 150 % | | |
 | 7 Neuromuscular | above | | |
 
-![Rider settings: the zones](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/zones.png)
+![Rider settings: the zones](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/zones.png)
 
 ## Where the data lives
 
@@ -54,7 +54,7 @@ Each rider has a folder `profiles/<rider>/` in the Torqa data directory: `profil
 in a synced folder: riders and rides then follow you from computer to computer. What belongs to
 one computer — the graphics quality and full screen — stays with it, in Torqa's cache folder.
 
-Want Torqa in your language? See [Translating Torqa](https://github.com/bossm8/Torqa/blob/main/docs/translating.md).
+Want Torqa in your language? See [Translating Torqa](https://github.com/Torqa-Indoor-Cycling/Torqa/blob/main/docs/translating.md).
 
 ## Language and error details
 
@@ -72,4 +72,4 @@ When Strava or intervals.icu turns an upload or a connection down, its own reaso
 translated explanation, e.g. that it takes no more uploads for a while; the platforms answer
 in English.
 
-![German error explanation and original diagnostic](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/error-details-de.png)
+![German error explanation and original diagnostic](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/error-details-de.png)
