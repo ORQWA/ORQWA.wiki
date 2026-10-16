@@ -45,3 +45,10 @@ Torqa finds the climbs on every route and rates them by length × gradient:
 While riding, a panel shows the climb's category, distance to the top and your time against
 your best. At each summit and at the finish you see whether it is a **personal record** (★).
 Records count per rider and per course.
+
+## Where the rides live
+
+Each ride is a FIT file with a small JSON file beside it, under `profiles/<rider>/rides/` in
+the data directory. To list hundreds of rides without opening each file, Torqa keeps an index
+of them in its cache folder; it follows the files by itself and can be deleted at any time.
+
