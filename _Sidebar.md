@@ -19,5 +19,6 @@
 - [Uploading rides](https://github.com/bossm8/Torqa/wiki/Uploading-rides)
 
 **🛠 More**
+- [Download Torqa](https://github.com/Torqa-Indoor-Cycling/Torqa/releases)
 - [Language and error details](https://github.com/bossm8/Torqa/wiki/Riders#language-and-error-details)
 - [Command-line tool](https://github.com/bossm8/Torqa/wiki/Command-line-tool)
