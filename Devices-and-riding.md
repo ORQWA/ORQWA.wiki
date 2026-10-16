@@ -100,7 +100,8 @@ With **Shimano Di2**, the hood buttons can shift too:
 
 1. In E-TUBE, assign the buttons to D-Fly channels.
 2. Choose the shifter under **Devices & Settings**.
-3. Choose what each channel does when pressed, held or double-pressed: shift, change camera,
+3. Press the pen (✎) beside the shifter's row and choose what each channel does when pressed,
+   held or double-pressed: shift, change camera,
    overlay or music, pause and resume the ride, make the trainer difficulty 10 % harder or
    easier, or, in a [workout](https://github.com/bossm8/Torqa/wiki/Workouts), make it 5 %
    harder or easier or skip to its next step.
@@ -108,8 +109,9 @@ With **Shimano Di2**, the hood buttons can shift too:
 With a **Zwift Click** (the original single unit with **+** and **−**, sold with the Zwift
 Cog), switch it on, scan and choose it under **Devices & Settings**; no Zwift account or app
 is needed, and nothing has to be unlocked. Out of the box **+** shifts up and **−** down. As
-with a Di2, a press and a hold of each button can be given any of the actions above; the
-Click has no double press, so a tap shifts the moment you let go. Torqa talks to the unit
+with a Di2, a press and a hold of each button can be given any of the actions above, behind
+the pen beside the shifter's row; the Click has no double press, so a tap shifts the moment
+you let go. Torqa talks to the unit
 directly, so close Zwift and the Zwift Companion app first: the Click takes one connection
 at a time.
 
