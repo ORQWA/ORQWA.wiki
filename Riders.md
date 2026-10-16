@@ -50,7 +50,9 @@ heart-rate workouts all follow your zones.
 ## Where the data lives
 
 Each rider has a folder `profiles/<rider>/` in the Torqa data directory: `profile.toml`, the
-`rides/` and `accounts.toml`. The data directory may live in a synced folder.
+`rides/`, `accounts.toml`, the HUD layout and the overlay's place. The data directory may live
+in a synced folder: riders and rides then follow you from computer to computer. What belongs to
+one computer — the graphics quality and full screen — stays with it, in Torqa's cache folder.
 
 Want Torqa in your language? See [Translating Torqa](https://github.com/bossm8/Torqa/blob/main/docs/translating.md).
 

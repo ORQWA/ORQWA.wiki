@@ -145,7 +145,7 @@ Every model is shown in the [art gallery](https://github.com/bossm8/Torqa/blob/m
 
 ## Graphics and full screen
 
-**Devices & Settings → Graphics** sets the detail, from the next ride on:
+**Devices & Settings → Graphics** sets the detail for this computer, from the next ride on:
 
 | Preset | For |
 |---|---|
