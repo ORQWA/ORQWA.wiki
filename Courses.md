@@ -6,7 +6,7 @@ After that it rides **fully offline**, on any computer.
 ## Import a course
 
 1. On the **Courses** tab, press **Import**, ideally online
-   ([why](https://github.com/bossm8/Torqa/wiki/Getting-started#when-torqa-needs-the-internet)).
+   ([why](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Getting-started#when-torqa-needs-the-internet)).
 2. Choose a GPX file, or a `.tqc` file someone sent you.
 3. Name the course. Torqa downloads terrain and map data and adds it to your library.
 
@@ -14,7 +14,7 @@ Torqa snaps the track onto the real roads (OpenStreetMap) and takes heights from
 model, so GPS noise and shortcuts through tunnels disappear. **Cancel** stops a slow import;
 importing again later resumes where it stopped.
 
-For videos, see [Video courses](https://github.com/bossm8/Torqa/wiki/Video-courses).
+For videos, see [Video courses](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Video-courses).
 
 ## Find a course
 

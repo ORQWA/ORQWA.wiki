@@ -4,7 +4,7 @@ Torqa uploads rides to **intervals.icu** and **Strava**: from the summary, from 
 automatically.
 
 Connect accounts per rider under **Accounts** on the rider's unfolded card in the **Profile**
-tab ([Riders](https://github.com/bossm8/Torqa/wiki/Riders)).
+tab ([Riders](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders)).
 
 ## Connecting intervals.icu
 
@@ -12,7 +12,7 @@ tab ([Riders](https://github.com/bossm8/Torqa/wiki/Riders)).
    one if needed).
 2. In Torqa, press **Connect…** beside intervals.icu and paste the key.
 
-![Connecting intervals.icu](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/account-dialog.png)
+![Connecting intervals.icu](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/account-dialog.png)
 
 ## Connecting Strava
 
@@ -24,20 +24,20 @@ It takes a few minutes, once, and Strava requires a subscription for it.
 2. In Torqa, press **Connect…** beside Strava and paste the **Client ID** and **Client Secret**.
 3. Log in to Strava in the browser that opens and allow uploads.
 
-![Connecting Strava](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/account-dialog-strava.png)
+![Connecting Strava](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/account-dialog-strava.png)
 
 ## Uploading
 
 Press the up arrow (**Upload**) beside a ride's title and choose the platform. Afterwards, the
 same menu opens the ride there.
 
-![The upload menu on a ride's summary](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/upload.png)
+![The upload menu on a ride's summary](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/upload.png)
 
 Tick **Upload automatically** beside an account to upload every ride you keep when you press
 **Done** on its summary. If an upload fails (e.g. offline), upload it later from the history.
 
 **Garmin Connect, TrainingPeaks, Komoot** only allow approved partners. Use **Export FIT file**
-in the [history](https://github.com/bossm8/Torqa/wiki/Ride-history) and import the file there.
+in the [history](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ride-history) and import the file there.
 
 ## Privacy
 
