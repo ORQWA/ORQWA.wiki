@@ -3,7 +3,7 @@
 Ride along a real video that plays as fast as you ride: climb slowly and it slows down, sprint
 and it speeds up.
 
-![Riding along a route video](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/readme/video-course.jpg)
+![Riding along a route video](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/readme/video-course.jpg)
 <sub>“Le petit Menglonnais” by Fred Van Gestel, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
 
 ## What you can import
@@ -29,7 +29,7 @@ The course is marked **Video** on its card.
    align it the same way.
 5. **Save**.
 
-![Edit course: the name, and the video to ride along](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/course-edit.png)
+![Edit course: the name, and the video to ride along](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/course-edit.png)
 
 **Align video…** changes the points later; **Remove video** turns it back into a 3D course.
 
@@ -40,7 +40,7 @@ your speed without changing pitch; switch it off under **Sound** in the ride opt
 
 Videos are decoded on the processor. 1080p is the target; larger videos may not keep up on a
 small machine. Check one with `torqa-cli video` (see the
-[command-line tool](https://github.com/bossm8/Torqa/wiki/Command-line-tool#check-a-video)).
+[command-line tool](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Command-line-tool#check-a-video)).
 
 ## Keep the video beside the course
 
