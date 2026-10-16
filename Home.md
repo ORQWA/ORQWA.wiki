@@ -14,7 +14,7 @@ Open-source · <a href="https://github.com/bossm8/Torqa/wiki/Getting-started#whe
 
 ## Your first ride
 
-1. **[Get Torqa](https://github.com/bossm8/Torqa/wiki/Getting-started)** for macOS, Windows or Linux.
+1. **[Download Torqa](https://github.com/Torqa-Indoor-Cycling/Torqa/releases)** for macOS, Windows or Linux, then follow the [installation guide](https://github.com/bossm8/Torqa/wiki/Getting-started#install).
 2. **[Connect your trainer](https://github.com/bossm8/Torqa/wiki/Devices-and-riding#devices)** under *Devices & Settings*.
 3. **[Set up your rider](https://github.com/bossm8/Torqa/wiki/Riders)**: weight, FTP, maximum heart rate.
 4. **[Import a GPX route](https://github.com/bossm8/Torqa/wiki/Courses)** or a [ride video](https://github.com/bossm8/Torqa/wiki/Video-courses), then press **Ride**.

@@ -5,7 +5,10 @@ sensors.
 
 ## Install
 
-Download it from a [CI run on main](https://github.com/bossm8/Torqa/actions/workflows/ci.yml?query=branch%3Amain):
+Download the `torqa-cli` archive for your system from
+[Releases](https://github.com/Torqa-Indoor-Cycling/Torqa/releases) and unpack it. Between
+releases, use a successful [CI run on main](https://github.com/Torqa-Indoor-Cycling/Torqa/actions/workflows/ci.yml?query=branch%3Amain)
+(sign in to download workflow artifacts):
 
 | System | Download | Notes |
 |---|---|---|
