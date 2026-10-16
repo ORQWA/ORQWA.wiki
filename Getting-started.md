@@ -2,9 +2,12 @@
 
 ## Install
 
-There are no releases yet. Download a build from the
-[latest CI run on main](https://github.com/bossm8/Torqa/actions/workflows/ci.yml?query=branch%3Amain)
-(sign in to GitHub first) and unpack it:
+Download the archive for your system from the
+[Releases page](https://github.com/Torqa-Indoor-Cycling/Torqa/releases) and unpack it.
+Tagged releases include the app and the command-line tool; you do not need a GitHub account
+to download them. Between releases, builds are also available from the
+[latest successful CI run on main](https://github.com/Torqa-Indoor-Cycling/Torqa/actions/workflows/ci.yml?query=branch%3Amain)
+(sign in to GitHub to download its artifacts):
 
 | System | Download | Keep together |
 |---|---|---|
@@ -48,24 +51,24 @@ Torqa opens on six tabs:
 
 | Tab | What it is for |
 |---|---|
-| **Courses** | Your course library: import, find and [ride courses](https://github.com/bossm8/Torqa/wiki/Courses) |
-| **Workouts** | Hold a power or heart rate, structured workouts, [FTP tests](https://github.com/bossm8/Torqa/wiki/Workouts) |
-| **History** | Your [past rides](https://github.com/bossm8/Torqa/wiki/Ride-history) |
-| **Analysis** | Your [power and fitness](https://github.com/bossm8/Torqa/wiki/Analysis) across rides |
-| **Profile** | [Riders](https://github.com/bossm8/Torqa/wiki/Riders), their zones, [HUD](https://github.com/bossm8/Torqa/wiki/Ride-HUD) and accounts |
-| **Devices & Settings** | [Trainer, power meter, cadence, heart-rate strap, Di2 or Zwift Click](https://github.com/bossm8/Torqa/wiki/Devices-and-riding), graphics, full screen |
+| **Courses** | Your course library: import, find and [ride courses](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Courses) |
+| **Workouts** | Hold a power or heart rate, structured workouts, [FTP tests](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts) |
+| **History** | Your [past rides](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ride-history) |
+| **Analysis** | Your [power and fitness](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Analysis) across rides |
+| **Profile** | [Riders](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders), their zones, [HUD](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ride-HUD) and accounts |
+| **Devices & Settings** | [Trainer, power meter, cadence, heart-rate strap, Di2 or Zwift Click](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding), graphics, full screen |
 
-![The Courses tab](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/courses.png)
+![The Courses tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/courses.png)
 
 ## A course page
 
 Click a course card to open its page: the route, elevation profile with its climbs, your best
 times, the ride options (camera, difficulty, time of day, weather) and who to
-[race](https://github.com/bossm8/Torqa/wiki/Ghosts-and-pacers). Press **Ride** to go.
+[race](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ghosts-and-pacers). Press **Ride** to go.
 
 **Time at 75 % FTP** estimates how long the course takes you at a steady endurance pace.
 
 The pencil beside the name renames the course or adds a video; the bin deletes it (your rides
 on it are kept).
 
-![A course page](https://raw.githubusercontent.com/bossm8/Torqa/main/docs/images/app/course.png)
+![A course page](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/course.png)
