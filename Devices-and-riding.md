@@ -2,16 +2,30 @@
 
 ## Devices
 
-Pick your trainer, power meter, cadence source, heart-rate strap and shifter (a Shimano Di2 or
-a Zwift Click) under **Devices & Settings**. Torqa remembers them and reconnects them by itself at start. A device that drops during a ride, say
-the strap while you are off the bike during a pause, connects again by itself once it is back
-in reach.
+Your trainer, power meter, cadence source, heart-rate strap and shifter (a Shimano Di2 or a
+Zwift Click, original or v2) each have a row under **Devices**. Press **Search** beside a row and
+Torqa looks for that kind of device alone, picks the nearest one it finds and connects it. A
+device connects the moment it is chosen, and its row tells you how it is doing: amber
+**Searching…** and **Connecting…** while it works, green **Connected** once the device
+reports, red **Not found** or **Failed** when it does not. Choosing **None** lets a device go.
+
+Torqa remembers your devices and reconnects them by itself at start: their rows show their
+names in amber until they are back. One that is not found stays chosen and shows **Not found**,
+so it is looked for again next time. A device that drops during a ride, say the strap while
+you are off the bike during a pause, shows **Reconnecting…** and connects again by itself
+once it is back in reach.
+
+The devices are each [rider's](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders) own, and
+so are the cadence choice and what the shifter's buttons do. When you switch rider, Torqa lets
+go of the devices that are not the new rider's and reconnects theirs. A device you share,
+such as the trainer, stays connected. A new rider starts with the devices in use, so adding
+one disconnects nothing.
 
 Device not found? Pedal to wake the trainer or put on the strap, make sure no other app is
-connected to it, then press **Scan for devices**. **Fake trainer** rides a simulation without
-hardware.
+connected to it, then search again. **Scan for all devices** below the rows looks for every
+kind at once. **Fake trainer** rides a simulation without hardware.
 
-![Devices & Settings](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/devices.png)
+![The Devices tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/devices.png)
 
 ### Power meter
 
@@ -20,8 +34,8 @@ alongside the trainer. While the meter reports, **its power is yours**: for your
 HUD, the saved ride and the analysis. If the meter drops, the trainer's power counts until it is back, and if the trainer
 drops, the meter's power keeps you moving.
 
-Torqa only picks a power meter after a scan if you used it last: pedals nearby may be on
-another bike. In ERG workouts the trainer still holds the target by its own measurement, so
+Torqa only picks a power meter or a heart-rate strap after a scan if you used it last:
+pedals nearby may be on another bike, a strap on another rider. In ERG workouts the trainer still holds the target by its own measurement, so
 the meter may show a few watts more or less.
 
 ### Cadence
@@ -92,21 +106,42 @@ with **↑** and **↓**.
 With **Shimano Di2**, the hood buttons can shift too:
 
 1. In E-TUBE, assign the buttons to D-Fly channels.
-2. Choose the shifter under **Devices & Settings**.
-3. Choose what each channel does when pressed, held or double-pressed: shift, change camera,
+2. Choose the shifter under **Devices**.
+3. Press the pen (✎) beside the shifter's row and choose what each channel does when pressed,
+   held or double-pressed: shift, change camera,
    overlay or music, pause and resume the ride, make the trainer difficulty 10 % harder or
    easier, or, in a [workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts), make it 5 %
    harder or easier or skip to its next step.
 
 With a **Zwift Click** (the original single unit with **+** and **−**, sold with the Zwift
-Cog), switch it on, scan and choose it under **Devices & Settings**; no Zwift account or app
+Cog), switch it on, scan and choose it under **Devices**; no Zwift account or app
 is needed, and nothing has to be unlocked. Out of the box **+** shifts up and **−** down. As
-with a Di2, a press and a hold of each button can be given any of the actions above; the
-Click has no double press, so a tap shifts the moment you let go. Torqa talks to the unit
+with a Di2, a press and a hold of each button can be given any of the actions above, behind
+the pen beside the shifter's row; the Click has no double press, so a tap shifts the moment
+you let go. Torqa talks to the unit
 directly, so close Zwift and the Zwift Companion app first: the Click takes one connection
 at a time.
 
-The two-pod Click v2, the Zwift Play and the Zwift Ride are not supported.
+With a **Zwift Click v2** (the two pods: a right one with **+**, **Y**, **Z**, **A** and
+**B**, a left one with **−** and four arrows), press a button on each pod to wake them, scan
+and choose **Zwift Click v2**: Torqa connects both pods as one shifter. **+** shifts up and
+**−** down out of the box; each of the ten buttons can be given an action for a press and a
+hold. Two things to know:
+
+- Zwift locks the **left pod** to its own app. It only sends its buttons within about a day
+  of a Zwift session: log in to Zwift (a free account will do), connect the Click there, wait
+  a few seconds, close Zwift fully, then ride in Torqa. If **−** and the arrows do nothing,
+  that is why. The **right pod** is never locked: give **B** (or any lettered button) "shift
+  down" and you can ride without Zwift at all.
+- The Click v2 driver was written from what other open-source projects found out, not yet
+  checked on the pods themselves. If yours behaves differently, please open an issue with the
+  log (`RUST_LOG=torqa_devices=debug`).
+
+The Zwift Play and the Zwift Ride are not supported.
+
+Each kind of shifter keeps its own buttons: what you give a Di2's channels leaves a Click's
+**+** and **−** as they were, and the other way round, so you can switch between them without
+setting them up again.
 
 Workouts in ERG mode hold their power in any gear.
 
@@ -119,19 +154,8 @@ subtropics. Mornings bring valley fog; rain darkens the roads and leaves puddles
 
 Every model is shown in the [art gallery](https://github.com/Torqa-Indoor-Cycling/Torqa/blob/main/art/README.md#gallery).
 
-## Graphics and full screen
-
-**Devices & Settings → Graphics** sets the detail for this computer, from the next ride on:
-
-| Preset | For |
-|---|---|
-| Low | weaker computers |
-| Medium | a balance of visual quality and performance |
-| High | stronger GPUs |
-| Ultra | fast GPUs |
-
-If a ride stays well below 60 fps, Torqa suggests a lower preset. **Full screen** in the same
-place (or **F11**) is remembered for next time.
+How much of it is drawn, and in how much detail, is set for each computer in the
+[settings](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings#graphics-and-full-screen).
 
 ## Trying courses with the fake trainer
 
