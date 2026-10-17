@@ -10,9 +10,16 @@ device connects the moment it is chosen, and its row tells you how it is doing: 
 reports, red **Not found** or **Failed** when it does not. Choosing **None** lets a device go.
 
 Torqa remembers your devices and reconnects them by itself at start: their rows show their
-names in amber until they are back. A device that drops during a ride, say the strap while
+names in amber until they are back. One that is not found stays chosen and shows **Not found**,
+so it is looked for again next time. A device that drops during a ride, say the strap while
 you are off the bike during a pause, shows **Reconnecting…** and connects again by itself
 once it is back in reach.
+
+The devices are each [rider's](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders) own, and
+so are the cadence choice and what the shifter's buttons do. When you switch rider, Torqa lets
+go of the devices that are not the new rider's and reconnects theirs. A device you share,
+such as the trainer, stays connected. A new rider starts with the devices in use, so adding
+one disconnects nothing.
 
 Device not found? Pedal to wake the trainer or put on the strap, make sure no other app is
 connected to it, then search again. **Scan for all devices** below the rows looks for every
@@ -27,8 +34,8 @@ alongside the trainer. While the meter reports, **its power is yours**: for your
 HUD, the saved ride and the analysis. If the meter drops, the trainer's power counts until it is back, and if the trainer
 drops, the meter's power keeps you moving.
 
-Torqa only picks a power meter after a scan if you used it last: pedals nearby may be on
-another bike. In ERG workouts the trainer still holds the target by its own measurement, so
+Torqa only picks a power meter or a heart-rate strap after a scan if you used it last:
+pedals nearby may be on another bike, a strap on another rider. In ERG workouts the trainer still holds the target by its own measurement, so
 the meter may show a few watts more or less.
 
 ### Cadence
