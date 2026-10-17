@@ -66,6 +66,11 @@ Click a course card to open its page: the route, elevation profile with its clim
 times, the ride options (camera, difficulty, time of day, weather) and who to
 [race](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ghosts-and-pacers). Press **Ride** to go.
 
+While a spinner turns above **Ride**, Torqa is reading the course and working out its climbs,
+your best times and the estimate below; **Ride** is ready once it stops. If the course cannot
+be opened, e.g. its video is missing, the reason shows there instead: open it again once it is
+fixed.
+
 **Time at 75 % FTP** estimates how long the course takes you at a steady endurance pace.
 
 The pencil beside the name renames the course or adds a video; the bin deletes it (your rides
