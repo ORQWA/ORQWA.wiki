@@ -19,6 +19,7 @@
 - [Uploading rides](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Uploading-rides)
 
 **🛠 More**
+- [Settings and About](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings)
 - [Download Torqa](https://github.com/Torqa-Indoor-Cycling/Torqa/releases)
 - [Language and error details](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders#language-and-error-details)
 - [Command-line tool](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Command-line-tool)

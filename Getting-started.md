@@ -56,7 +56,10 @@ Torqa opens on six tabs:
 | **History** | Your [past rides](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ride-history) |
 | **Analysis** | Your [power and fitness](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Analysis) across rides |
 | **Profile** | [Riders](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders), their zones, [HUD](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ride-HUD) and accounts |
-| **Devices & Settings** | [Trainer, power meter, cadence, heart-rate strap, Di2 or Zwift Click (original or v2)](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding), graphics, full screen |
+| **Devices** | [Trainer, power meter, cadence, heart-rate strap, Di2 or Zwift Click (original or v2)](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding) |
+
+The cog at the top right opens the [settings](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings): graphics and full screen for
+this computer, and About, with Torqa's version and licences.
 
 ![The Courses tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/courses.png)
 

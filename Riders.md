@@ -54,7 +54,8 @@ Each rider has a folder `profiles/<rider>/` in the Torqa data directory: `profil
 `rides/`, `accounts.toml`, the HUD layout, the overlay's place and the devices
 (`devices.toml`). The data directory may live
 in a synced folder: riders and rides then follow you from computer to computer. What belongs to
-one computer — the graphics quality and full screen — stays with it, in Torqa's cache folder.
+one computer — the [graphics quality and full screen](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings#graphics-and-full-screen) —
+stays with it, in Torqa's cache folder.
 
 Want Torqa in your language? See [Translating Torqa](https://github.com/Torqa-Indoor-Cycling/Torqa/blob/main/docs/translating.md).
 

@@ -3,7 +3,7 @@
 ## Devices
 
 Your trainer, power meter, cadence source, heart-rate strap and shifter (a Shimano Di2 or a
-Zwift Click, original or v2) each have a row under **Devices & Settings**. Press **Search** beside a row and
+Zwift Click, original or v2) each have a row under **Devices**. Press **Search** beside a row and
 Torqa looks for that kind of device alone, picks the nearest one it finds and connects it. A
 device connects the moment it is chosen, and its row tells you how it is doing: amber
 **Searching…** and **Connecting…** while it works, green **Connected** once the device
@@ -25,7 +25,7 @@ Device not found? Pedal to wake the trainer or put on the strap, make sure no ot
 connected to it, then search again. **Scan for all devices** below the rows looks for every
 kind at once. **Fake trainer** rides a simulation without hardware.
 
-![Devices & Settings](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/devices.png)
+![The Devices tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/devices.png)
 
 ### Power meter
 
@@ -106,7 +106,7 @@ with **↑** and **↓**.
 With **Shimano Di2**, the hood buttons can shift too:
 
 1. In E-TUBE, assign the buttons to D-Fly channels.
-2. Choose the shifter under **Devices & Settings**.
+2. Choose the shifter under **Devices**.
 3. Press the pen (✎) beside the shifter's row and choose what each channel does when pressed,
    held or double-pressed: shift, change camera,
    overlay or music, pause and resume the ride, make the trainer difficulty 10 % harder or
@@ -114,7 +114,7 @@ With **Shimano Di2**, the hood buttons can shift too:
    harder or easier or skip to its next step.
 
 With a **Zwift Click** (the original single unit with **+** and **−**, sold with the Zwift
-Cog), switch it on, scan and choose it under **Devices & Settings**; no Zwift account or app
+Cog), switch it on, scan and choose it under **Devices**; no Zwift account or app
 is needed, and nothing has to be unlocked. Out of the box **+** shifts up and **−** down. As
 with a Di2, a press and a hold of each button can be given any of the actions above, behind
 the pen beside the shifter's row; the Click has no double press, so a tap shifts the moment
@@ -150,19 +150,8 @@ subtropics. Mornings bring valley fog; rain darkens the roads and leaves puddles
 
 Every model is shown in the [art gallery](https://github.com/Torqa-Indoor-Cycling/Torqa/blob/main/art/README.md#gallery).
 
-## Graphics and full screen
-
-**Devices & Settings → Graphics** sets the detail for this computer, from the next ride on:
-
-| Preset | For |
-|---|---|
-| Low | weaker computers |
-| Medium | a balance of visual quality and performance |
-| High | stronger GPUs |
-| Ultra | fast GPUs |
-
-If a ride stays well below 60 fps, Torqa suggests a lower preset. **Full screen** in the same
-place (or **F11**) is remembered for next time.
+How much of it is drawn, and in how much detail, is set for each computer in the
+[settings](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings#graphics-and-full-screen).
 
 ## Trying courses with the fake trainer
 
