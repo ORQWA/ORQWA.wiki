@@ -139,6 +139,10 @@ hold. Two things to know:
 
 The Zwift Play and the Zwift Ride are not supported.
 
+Each kind of shifter keeps its own buttons: what you give a Di2's channels leaves a Click's
+**+** and **−** as they were, and the other way round, so you can switch between them without
+setting them up again.
+
 Workouts in ERG mode hold their power in any gear.
 
 ## The 3D world
