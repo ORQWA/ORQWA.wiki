@@ -18,14 +18,19 @@ For videos, see [Video courses](https://github.com/Torqa-Indoor-Cycling/Torqa/wi
 
 ## Find a course
 
-The bar above the cards helps in a large library:
+The row beside **Your courses** helps in a large library:
 
 - **Search** by course name or country.
+- **Filters** opens a panel of chips for type (3D or video), terrain, length and country;
+  country chips appear once your courses span two or more. Chips of one kind add up,
+  different kinds narrow down. The chips that are on are listed under the row, and the button
+  is highlighted: click a listed chip to turn it off. **Clear filters** turns them all off.
+  Click outside the panel to close it.
 - **Sort** by name, length, climbing, estimated time, date added or last ridden. The arrow
   reverses the order.
 - **Group** by type, terrain, length or country.
-- **Filter chips** for type (3D or video), terrain, length and country. **Clear filters** resets
-  them.
+
+![The filters panel open with Mountainous on](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/courses-filters.png)
 
 | Terrain | Climbing per km |
 |---|---|
