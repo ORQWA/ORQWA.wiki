@@ -33,18 +33,20 @@ VO2max 5 × 3. **Import…** adds workout files:
 ### Planned for today on intervals.icu
 
 With an intervals.icu account connected
-([Uploading rides](https://github.com/bossm8/Torqa/wiki/Uploading-rides#connecting-intervalsicu)),
+([Uploading rides](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Uploading-rides#connecting-intervalsicu)),
 the tab shows **Planned for today**: the workouts on your intervals.icu calendar for the day,
 read each time the tab opens. **Choose** puts one into the structured-workout chooser; **Start**
 rides it like any other. The plan stays on intervals.icu: Torqa keeps nothing of it and plans
 nothing itself. A planned ride without steps is not listed, and without internet the section
 says so while the library stays.
 
+![Today's planned workouts from intervals.icu on the Workouts tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/workouts/planned.png)
+
 ### Make your own
 
-**New workout…** opens the editor (**Edit a copy…** for a built-in one). Each step is
-**Steady**, **Ramp** or **Free ride**, with a duration (`1:30`), power in % of FTP and an
-optional cadence and message. **Intervals** adds a repeated block at once, e.g.
+**New workout…** opens the editor (**Edit a copy…** for a built-in or planned one, which
+saves your copy in the library). Each step is **Steady**, **Ramp** or **Free ride**, with a
+duration (`1:30`), power in % of FTP and an optional cadence and message. **Intervals** adds a repeated block at once, e.g.
 5 × 1:00 at 120 % / 1:00 at 50 %.
 
 ![The workout editor on a copy of Threshold 2 × 15](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/workouts/editor.png)
