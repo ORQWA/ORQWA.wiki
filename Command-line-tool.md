@@ -52,8 +52,8 @@ Readings print every second. Type a command and press Enter:
 | `--hr [name]` | Also connect a heart-rate strap |
 | `--fake` | Simulated trainer with a simulated heart rate |
 | `--fake-power 200`, `--fake-cadence 90` | What the simulated rider pedals |
-| `--controller [name]` | Also connect a shifter: a Shimano Di2 or a Zwift Click |
-| `--up-channel 1`, `--down-channel 2` | The buttons that shift up and down: Di2 channels, or a Click's + (1) and − (2) |
+| `--controller [name]` | Also connect a shifter: a Shimano Di2 or a Zwift Click (original or v2) |
+| `--up-channel 1`, `--down-channel 2` | The buttons that shift up and down: Di2 channels, or a Click's + (1) and − (2); a Click v2's Y, Z, A, B are 3–6, its arrows 7–10 |
 | `--scan-seconds 5` | How long to scan |
 
 </details>

@@ -1,7 +1,8 @@
 # Riders
 
-Each rider has their own profile, zones, HUD, rides and accounts. Courses and workouts are
-shared by everyone.
+Each rider has their own profile, zones, HUD, rides, accounts and
+[devices](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#devices). Courses and
+workouts are shared by everyone.
 
 On the **Profile** tab, **Use** switches rider, the plus adds one, the pencil edits one and the
 bin deletes a rider with all their rides. The chevron unfolds a card to show its zones and
@@ -50,9 +51,11 @@ heart-rate workouts all follow your zones.
 ## Where the data lives
 
 Each rider has a folder `profiles/<rider>/` in the Torqa data directory: `profile.toml`, the
-`rides/`, `accounts.toml`, the HUD layout and the overlay's place. The data directory may live
+`rides/`, `accounts.toml`, the HUD layout, the overlay's place and the devices
+(`devices.toml`). The data directory may live
 in a synced folder: riders and rides then follow you from computer to computer. What belongs to
-one computer — the graphics quality and full screen — stays with it, in Torqa's cache folder.
+one computer — the [graphics quality and full screen](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings#graphics-and-full-screen) —
+stays with it, in Torqa's cache folder.
 
 Want Torqa in your language? See [Translating Torqa](https://github.com/Torqa-Indoor-Cycling/Torqa/blob/main/docs/translating.md).
 

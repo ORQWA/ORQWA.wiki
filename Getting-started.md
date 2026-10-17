@@ -56,7 +56,10 @@ Torqa opens on six tabs:
 | **History** | Your [past rides](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ride-history) |
 | **Analysis** | Your [power and fitness](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Analysis) across rides |
 | **Profile** | [Riders](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders), their zones, [HUD](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ride-HUD) and accounts |
-| **Devices & Settings** | [Trainer, power meter, cadence, heart-rate strap, Di2 or Zwift Click](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding), graphics, full screen |
+| **Devices** | [Trainer, power meter, cadence, heart-rate strap, Di2 or Zwift Click (original or v2)](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding) |
+
+The cog at the top right opens the [settings](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings): graphics and full screen for
+this computer, and About, with Torqa's version and licences.
 
 ![The Courses tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/courses.png)
 
@@ -65,6 +68,11 @@ Torqa opens on six tabs:
 Click a course card to open its page: the route, elevation profile with its climbs, your best
 times, the ride options (camera, difficulty, time of day, weather) and who to
 [race](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ghosts-and-pacers). Press **Ride** to go.
+
+While a spinner turns above **Ride**, Torqa is reading the course and working out its climbs,
+your best times and the estimate below; **Ride** is ready once it stops. If the course cannot
+be opened, e.g. its video is missing, the reason shows there instead: open it again once it is
+fixed.
 
 **Time at 75 % FTP** estimates how long the course takes you at a steady endurance pace.
 
