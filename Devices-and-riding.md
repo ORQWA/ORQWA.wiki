@@ -186,6 +186,21 @@ their shifters' buttons; the remote has presses only, no holds.
 
 ![What the remote's buttons do](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/devices-remote-buttons.png)
 
+Between rides, the page turns into a **TV remote**: arrows round **OK**, with **Back** below.
+They go through Torqa's screens as the keyboard's arrows, Enter and Escape do, and a blue ring
+on Torqa's screen shows where you are. Pick the **Courses** or **Workouts** tab, move to a
+course and press OK to open it, then OK on **Ride**; or choose a workout and **Start** it. The
+first arrow on a screen goes straight to its main button, such as **Ride**. Hold an arrow to
+keep moving. **Back** closes a dialog, or goes from a course back to the gallery and from a
+ride's summary to the start page.
+
+During a ride, **Finish & save** stands at the top right of the page: hold it for a second,
+until its red bar is full, to end and save the ride, as the ride settings' **Finish & save**
+does. A tap only tells you to hold it, so a stray touch never ends your ride. You can also give
+**Finish & save** to a Di2's or a Click's button, say a hold.
+
+![The remote's page: the pad between rides, the ride's buttons and Finish & save during one](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/remote-pages.png)
+
 The **Remote** row shows **Waiting for a phone or tablet…** while none has the page open, and
 **Connected** once one has. During a ride you see when it connects or drops.
 
