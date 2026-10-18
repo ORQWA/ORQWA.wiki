@@ -153,7 +153,7 @@ Workouts in ERG mode hold their power in any gear.
 
 ## The 3D world
 
-Torqa builds a stylized world around the route from real terrain and OpenStreetMap: roads,
+Torqa builds a realistic world around the route from real terrain and OpenStreetMap: roads,
 bridges, tunnels, rivers, forests and buildings. Buildings get a style from where they stand —
 churches, chalets, farmhouses, apartment blocks, shops with awnings — and palms grow in the
 subtropics. Mornings bring valley fog; rain darkens the roads and leaves puddles.
