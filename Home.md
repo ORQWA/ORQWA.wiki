@@ -6,7 +6,7 @@
 </p>
 
 <p align="center"><strong>Make waves with watts, not payments</strong><br>
-Open-source · <a href="https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Getting-started#when-torqa-needs-the-internet">Offline-first</a> · Indoor cycling</p>
+Open-source · Free · <a href="https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Getting-started#when-torqa-needs-the-internet">Offline-first</a> · Indoor cycling</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/ride-lake.jpg" alt="Riding along the Bielersee in Torqa's 3D world">
