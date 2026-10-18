@@ -31,6 +31,9 @@ Device not found? Pedal to wake the trainer or put on the strap, make sure no ot
 connected to it, then search again. **Scan for all devices** below the rows looks for every
 kind at once. **Fake trainer** rides a simulation without hardware.
 
+The last row, **Remote**, turns a phone or tablet into a [remote](#remote) for shifting and
+the ride's controls.
+
 ![The Devices tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/devices.png)
 
 ### Power meter
@@ -150,6 +153,82 @@ Each kind of shifter keeps its own buttons: what you give a Di2's channels leave
 setting them up again.
 
 Workouts in ERG mode hold their power in any gear.
+
+## Remote
+
+No Di2 or Click? A phone or tablet can shift, in its browser, with nothing to install:
+
+1. Under **Devices**, turn on **Shift from a phone or tablet** in the **Remote** row.
+   Torqa shows a QR code and an address.
+2. On a phone or tablet on the **same Wi-Fi** as the computer, scan the code with the camera,
+   or type the address into the browser. Bookmark the page or add it to the home screen, and
+   it keeps working: the address stays the same.
+3. The first time, macOS or Windows asks whether Torqa may accept incoming connections:
+   allow it, or the phone or tablet cannot reach it.
+
+![The remote's code and address under Devices](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/devices-remote.png)
+
+The page has ten buttons below your gear: two big ones and a grid of eight. Out of the box,
+the big ones are **Shift up** and **Shift down**. The others pause and resume the ride,
+change camera, make the trainer difficulty 10 % harder or easier on a course, make a
+[workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts) 5 % harder or easier or
+skip to its next step, and play or pause the [music](#music). A button acts the moment your
+finger lands. Every button you gave an action stays on the page at all times, so its layout
+is the same on a course and in a workout. A button that does nothing in the ride under way is
+dimmed in its place: the trainer difficulty in a workout, the workout's buttons on a course,
+and shifting with the bike's own gears, where there are no virtual gears. A button left alone
+in its row of the grid, because you gave its neighbour nothing, widens to fill the row. The
+page speaks your rider's language. On a tablet or a phone turned sideways, the big buttons
+stand beside the others.
+
+Press the pen (✎) beside the **Remote** row to give each button what you like, as with a
+shifter: any of the actions a Di2's or a Click's buttons can have, or nothing, which takes
+the button off the page. The page shows the change at once. The buttons are each
+[rider's](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders) own and are kept with
+their shifters' buttons; the remote has presses only, no holds.
+
+![What the remote's buttons do](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/devices-remote-buttons.png)
+
+Between rides, the page turns into a **TV remote**: arrows round **OK**, with **Back** below.
+They go through Torqa's screens as the keyboard's arrows, Enter and Escape do, and a blue ring
+on Torqa's screen shows where you are. Pick the **Courses** or **Workouts** tab, move to a
+course and press OK to open it, then OK on **Ride**; or choose a workout and **Start** it. The
+first arrow on a screen goes straight to its main button, such as **Ride**. Hold an arrow to
+keep moving. **Back** closes a dialog, or goes from a course back to the gallery and from a
+ride's summary to the start page.
+
+During a ride, **Finish & save** stands at the top right of the page: hold it for a second,
+until its red bar is full, to end and save the ride, as the ride settings' **Finish & save**
+does. A tap only tells you to hold it, so a stray touch never ends your ride. You can also give
+**Finish & save** to a Di2's or a Click's button, say a hold.
+
+![The remote's page: the pad between rides, the ride's buttons and Finish & save during one](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/remote-pages.png)
+
+The **Remote** row shows **Waiting for a phone or tablet…** while none has the page open, and
+**Connected** once one has. During a ride you see when it connects or drops.
+
+The page keeps the phone's or tablet's screen on while it is open, so you need not change its
+auto-lock. It does so by playing a tiny silent video you never see. On an iPhone or iPad this
+starts with your first touch on the page, and its silence mixes with any music the phone
+plays, so the music keeps going. If the page asks you to keep the screen on, or the screen
+locks anyway, turn off the auto-lock for the ride. A locked phone or tablet counts as gone
+after 25 seconds. Unlock it and it reconnects by itself.
+
+The **Code** button beside the row shows the code and address again. There you can also:
+
+- **New address**: phones and tablets with the old address can no longer control the ride,
+  and their page says so. Scan the new code on those you still want to use.
+- **Port**: 8571 unless you change it. Change it if Torqa says another program uses the port.
+
+The remote is off until you turn it on, and it is this computer's: on, off, its port and its
+address stay with the computer, whichever rider rides. Nothing of it goes to the internet. Only
+the address leads to the page, so others on the network cannot press without it. But the page
+is plain http: someone who can watch your network's traffic could read the address. Use it on
+your own network, not on a public one, and give it a new address if in doubt.
+
+A phone or tablet cannot reach the computer on a guest network that keeps devices apart, or
+while it is on mobile data. A touch screen has no feel of a button: a Di2 or a Click is still
+nicer to shift with if you have one.
 
 ## The 3D world
 

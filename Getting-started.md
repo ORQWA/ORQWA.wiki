@@ -46,6 +46,11 @@ These are all the servers Torqa contacts, e.g. to allow them in a firewall:
 While you log in to Strava, Torqa briefly listens on `127.0.0.1` (your own computer only) for the
 browser to hand back the login.
 
+The [remote](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#remote),
+once you turn it on, listens on your local network at port **8571** (or the port you chose)
+for your phone or tablet. It contacts no server; allow incoming connections to Torqa on that
+port if your firewall asks.
+
 ## The start page
 
 Torqa opens on six tabs:
@@ -61,6 +66,14 @@ Torqa opens on six tabs:
 
 The cog at the top right opens the [settings](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings): graphics and full screen for
 this computer, and About, with Torqa's version and licences.
+
+You can also go through Torqa with the keyboard: the arrow keys move between the tabs, the
+courses and the buttons, Enter presses, and Escape goes back, from a course to the gallery or
+from a ride's summary to the start page. A blue ring shows where you are. The
+[remote](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#remote)'s pad on
+a phone or tablet does the same, so you can start a ride from the bike.
+
+![A course reached with the keyboard or the remote](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/courses-focus.png)
 
 ![The Courses tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/courses.png)
 
