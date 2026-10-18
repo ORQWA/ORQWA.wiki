@@ -168,12 +168,22 @@ No Di2 or Click? Your phone can shift, in its browser, with nothing to install:
 
 ![The phone remote's code and address under Devices](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/devices-remote.png)
 
-The page has big **Shift up** and **Shift down** buttons and shows your gear. Below them you
-can pause and resume the ride, make the trainer difficulty 10 % harder or easier on a course,
-make a [workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts) 5 % harder or
-easier or skip to its next step, change camera and control the [music](#music). A button acts
-the moment your finger lands. With the bike's own gears, where there are no virtual gears to
-shift, the shift buttons are hidden. The page speaks your rider's language.
+The page has ten buttons below your gear: two big ones and a grid of eight. Out of the box,
+the big ones are **Shift up** and **Shift down**. The others pause and resume the ride,
+change camera, make the trainer difficulty 10 % harder or easier on a course, make a
+[workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts) 5 % harder or easier or
+skip to its next step, and play or pause the [music](#music). A button acts the moment your
+finger lands. Buttons that do nothing in the ride under way are hidden: the trainer
+difficulty in a workout, the workout's buttons on a course, and shifting with the bike's own
+gears, where there are no virtual gears. The page speaks your rider's language.
+
+Press the pen (✎) beside the **Phone remote** row to give each button what you like, as with
+a shifter: any of the actions a Di2's or a Click's buttons can have, or nothing, which takes
+the button off the page. Your phone shows the change at once. The buttons are each
+[rider's](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders) own and are kept with
+their shifters' buttons; the phone has presses only, no holds.
+
+![What the phone remote's buttons do](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/devices-remote-buttons.png)
 
 The **Phone remote** row shows **Waiting for a phone…** while no phone has the page open, and
 **Connected** once one has. During a ride you see when the phone connects or drops.
@@ -182,7 +192,7 @@ Keep the phone's screen on while you ride: turn off its auto-lock for the ride. 
 local address the browser cannot keep the screen on by itself, and a locked phone counts as
 gone after 25 seconds. Unlock it and it reconnects by itself.
 
-The code button (▦) beside the row shows the code and address again. There you can also:
+The **Code** button beside the row shows the code and address again. There you can also:
 
 - **New address**: phones with the old address can no longer press, and their page says so.
   Scan the new code on the phones you still want to use.
