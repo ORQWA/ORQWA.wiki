@@ -175,8 +175,9 @@ change camera, make the trainer difficulty 10 % harder or easier on a course, ma
 skip to its next step, and play or pause the [music](#music). A button acts the moment your
 finger lands. Buttons that do nothing in the ride under way are hidden: the trainer
 difficulty in a workout, the workout's buttons on a course, and shifting with the bike's own
-gears, where there are no virtual gears. The page speaks your rider's language. On a tablet
-or a phone turned sideways, the big buttons stand beside the others.
+gears, where there are no virtual gears. A button left alone in its row of the grid widens to
+fill the row, and a row with none left closes up. The page speaks your rider's language. On a
+tablet or a phone turned sideways, the big buttons stand beside the others.
 
 Press the pen (✎) beside the **Remote** row to give each button what you like, as with a
 shifter: any of the actions a Di2's or a Click's buttons can have, or nothing, which takes
