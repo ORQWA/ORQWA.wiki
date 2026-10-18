@@ -31,6 +31,9 @@ Device not found? Pedal to wake the trainer or put on the strap, make sure no ot
 connected to it, then search again. **Scan for all devices** below the rows looks for every
 kind at once. **Fake trainer** rides a simulation without hardware.
 
+The last row, **Phone remote**, turns your phone into a [remote](#phone-remote) for shifting and
+the ride's controls.
+
 ![The Devices tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/devices.png)
 
 ### Power meter
@@ -150,6 +153,50 @@ Each kind of shifter keeps its own buttons: what you give a Di2's channels leave
 setting them up again.
 
 Workouts in ERG mode hold their power in any gear.
+
+## Phone remote
+
+No Di2 or Click? Your phone can shift, in its browser, with nothing to install:
+
+1. Under **Devices**, turn on **Shift from a phone's browser** in the **Phone remote** row.
+   Torqa shows a QR code and an address.
+2. On a phone in the **same Wi-Fi** as the computer, scan the code with the camera, or type
+   the address into the browser. Bookmark the page or add it to the home screen, and it keeps
+   working: the address stays the same.
+3. The first time, macOS or Windows asks whether Torqa may accept incoming connections:
+   allow it, or the phone cannot reach it.
+
+![The phone remote's code and address under Devices](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/devices-remote.png)
+
+The page has big **Shift up** and **Shift down** buttons and shows your gear. Below them you
+can pause and resume the ride, make the trainer difficulty 10 % harder or easier on a course,
+make a [workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts) 5 % harder or
+easier or skip to its next step, change camera and control the [music](#music). A button acts
+the moment your finger lands. With the bike's own gears, where there are no virtual gears to
+shift, the shift buttons are hidden. The page speaks your rider's language.
+
+The **Phone remote** row shows **Waiting for a phone…** while no phone has the page open, and
+**Connected** once one has. During a ride you see when the phone connects or drops.
+
+Keep the phone's screen on while you ride: turn off its auto-lock for the ride. Over a plain
+local address the browser cannot keep the screen on by itself, and a locked phone counts as
+gone after 25 seconds. Unlock it and it reconnects by itself.
+
+The code button (▦) beside the row shows the code and address again. There you can also:
+
+- **New address**: phones with the old address can no longer press, and their page says so.
+  Scan the new code on the phones you still want to use.
+- **Port**: 8571 unless you change it. Change it if Torqa says another program uses the port.
+
+The remote is off until you turn it on, and it is this computer's: on, off, its port and its
+address stay with the computer, whichever rider rides. Nothing of it goes to the internet. Only
+the address leads to the page, so others on the network cannot press without it. But the page
+is plain http: someone who can watch your network's traffic could read the address. Use it on
+your own network, not on a public one, and give it a new address if in doubt.
+
+The phone cannot reach the computer on a guest network that keeps devices apart, or while it
+is on mobile data. A touch screen has no feel of a button: a Di2 or a Click is still nicer to
+shift with if you have one.
 
 ## The 3D world
 
