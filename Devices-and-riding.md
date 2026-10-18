@@ -173,11 +173,13 @@ the big ones are **Shift up** and **Shift down**. The others pause and resume th
 change camera, make the trainer difficulty 10 % harder or easier on a course, make a
 [workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts) 5 % harder or easier or
 skip to its next step, and play or pause the [music](#music). A button acts the moment your
-finger lands. Buttons that do nothing in the ride under way are hidden: the trainer
-difficulty in a workout, the workout's buttons on a course, and shifting with the bike's own
-gears, where there are no virtual gears. A button left alone in its row of the grid widens to
-fill the row, and a row with none left closes up. The page speaks your rider's language. On a
-tablet or a phone turned sideways, the big buttons stand beside the others.
+finger lands. Every button you gave an action stays on the page at all times, so its layout
+is the same on a course and in a workout. A button that does nothing in the ride under way is
+dimmed in its place: the trainer difficulty in a workout, the workout's buttons on a course,
+and shifting with the bike's own gears, where there are no virtual gears. A button left alone
+in its row of the grid, because you gave its neighbour nothing, widens to fill the row. The
+page speaks your rider's language. On a tablet or a phone turned sideways, the big buttons
+stand beside the others.
 
 Press the pen (✎) beside the **Remote** row to give each button what you like, as with a
 shifter: any of the actions a Di2's or a Click's buttons can have, or nothing, which takes
