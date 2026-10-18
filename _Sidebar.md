@@ -5,6 +5,7 @@
 - [Courses](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Courses)
 - [Video courses](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Video-courses)
 - [Devices and riding](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding)
+- [Remote for phone or tablet](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#remote)
 - [Ghosts and pacers](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ghosts-and-pacers)
 
 **💪 Train**
