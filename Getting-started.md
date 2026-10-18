@@ -46,9 +46,9 @@ These are all the servers Torqa contacts, e.g. to allow them in a firewall:
 While you log in to Strava, Torqa briefly listens on `127.0.0.1` (your own computer only) for the
 browser to hand back the login.
 
-The [phone remote](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#phone-remote),
+The [remote](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#remote),
 once you turn it on, listens on your local network at port **8571** (or the port you chose)
-for your phone. It contacts no server; allow incoming connections to Torqa on that port if your
+for your phone or tablet. It contacts no server; allow incoming connections to Torqa on that port if your
 firewall asks.
 
 ## The start page

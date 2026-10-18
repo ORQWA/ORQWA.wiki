@@ -33,7 +33,7 @@ Open-source · Free · <a href="https://github.com/Torqa-Indoor-Cycling/Torqa/wi
       <a href="https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Courses">Courses</a><br>
       <a href="https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Video-courses">Video courses</a><br>
       <a href="https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding">Devices and riding</a><br>
-      <a href="https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#phone-remote">Phone remote</a><br>
+      <a href="https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#remote">Remote for phone or tablet</a><br>
       <a href="https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ghosts-and-pacers">Ghosts and pacers</a>
     </td>
     <td>
