@@ -207,9 +207,12 @@ does. A tap only tells you to hold it, so a stray touch never ends your ride. Yo
 The **Remote** row shows **Waiting for a phone or tablet…** while none has the page open, and
 **Connected** once one has. During a ride you see when it connects or drops.
 
-Keep the screen on while you ride: turn off the phone's or tablet's auto-lock for the ride.
-Over a plain local address the browser cannot keep the screen on by itself, and a locked
-phone or tablet counts as gone after 25 seconds. Unlock it and it reconnects by itself.
+The page keeps the phone's or tablet's screen on while it is open, so you need not change its
+auto-lock. It does so by playing a tiny silent video you never see. On an iPhone or iPad this
+starts with your first touch on the page, and its silence mixes with any music the phone
+plays, so the music keeps going. If the page asks you to keep the screen on, or the screen
+locks anyway, turn off the auto-lock for the ride. A locked phone or tablet counts as gone
+after 25 seconds. Unlock it and it reconnects by itself.
 
 The **Code** button beside the row shows the code and address again. There you can also:
 
