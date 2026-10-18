@@ -10,6 +10,12 @@ After that it rides **fully offline**, on any computer.
 2. Choose a GPX file, or a `.tqc` file someone sent you.
 3. Name the course. Torqa downloads terrain and map data and adds it to your library.
 
+While a course is prepared — on import, and when you press **Ride** on a course whose 3D
+world is not built yet — the page lists each step as a build log: the step under way with
+its count (`143 / 412 tiles`) and how long it has taken, the finished ones ticked with their
+time, and at the end how long the whole took. A long course takes minutes; the log shows it
+moving.
+
 Torqa snaps the track onto the real roads (OpenStreetMap) and takes heights from a terrain
 model, so GPS noise and shortcuts through tunnels disappear. **Cancel** stops a slow import;
 importing again later resumes where it stopped.
