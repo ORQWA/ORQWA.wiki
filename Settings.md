@@ -9,7 +9,8 @@ during a ride, the ride bar's cog opens the [ride settings](https://github.com/T
 
 ## Graphics and full screen
 
-**Quality** sets the detail for this computer, from the next ride on:
+**Quality** sets the detail for this computer, from the next ride on — the presets and the
+details both:
 
 | Preset | For |
 |---|---|
@@ -18,8 +19,24 @@ during a ride, the ride bar's cog opens the [ride settings](https://github.com/T
 | High | stronger GPUs |
 | Ultra | fast GPUs |
 
+**Details** below set single things apart from the preset. Each starts at **Auto**, as the
+preset has it; **All details as the preset** sets them all back:
+
+| Detail | Choices |
+|---|---|
+| Shadows | Low, Medium, High, Ultra: how far and how sharp |
+| Ambient occlusion | Off, On: soft shade in corners and creases |
+| Reflections on water | Off, On: water mirrors the land, not only the sky |
+| Bloom | Off, On: a soft glow round bright light |
+| View distance | Low, Medium, High, Ultra |
+| Grass | Off, Near, Medium, Far |
+| Anti-aliasing | Off, FXAA, MSAA 2×, MSAA 4×: smoother edges |
+| Render scale | 50–100 %: below 100 % draws the world smaller and scales it up, for speed |
+| Frame rate limit | Unlimited, 30–144 fps |
+| V-Sync | Off, On: no tearing, at most the screen's refresh rate |
+
 If a ride stays well below 60 fps, Torqa suggests a lower preset. **Full screen** (or **F11**
-on any page) is remembered for next time. Both stay with this computer, even when your riders
+on any page) is remembered for next time. All of these stay with this computer, even when your riders
 and rides [follow you to another one](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders#where-the-data-lives).
 
 Text and buttons are as large as your system draws its own on that screen: set by the display
