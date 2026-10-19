@@ -105,6 +105,13 @@ afterwards. The ride is saved as a FIT file.
 Rides a flat road in virtual gears and shows each second whether the trainer brakes as the gear
 asks. `u` / `d` shift, a number jumps to that gear, `g 4` sets a 4 % road, `q` quits.
 
+To check a shifter without a trainer, let `--fake` stand in for it; the gear changes as you
+press the shifter's buttons:
+
+```sh
+RUST_LOG=torqa_devices=debug ./torqa-cli gear-check --fake --controller "Zwift Click v2"
+```
+
 <details>
 <summary>Reading the output</summary>
 
