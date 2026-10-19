@@ -137,14 +137,14 @@ and choose **Zwift Click v2**: Torqa connects both pods as one shifter. **+** sh
 **−** down out of the box; each of the ten buttons can be given an action for a press and a
 hold. Two things to know:
 
-- Zwift locks the **left pod** to its own app. It only sends its buttons within about a day
-  of a Zwift session: log in to Zwift (a free account will do), connect the Click there, wait
-  a few seconds, close Zwift fully, then ride in Torqa. If **−** and the arrows do nothing,
-  that is why. The **right pod** is never locked: give **B** (or any lettered button) "shift
-  down" and you can ride without Zwift at all.
-- The Click v2 driver was written from what other open-source projects found out, not yet
-  checked on the pods themselves. If yours behaves differently, please open an issue with the
-  log (`RUST_LOG=torqa_devices=debug`).
+- Zwift may lock the **left pod** to its own app: riders of other apps report that it only
+  sends its buttons within about a day of a Zwift session. The pods Torqa was checked on
+  worked without one. If **−** and the arrows do nothing, log in to Zwift (a free account will
+  do), connect the Click there, wait a few seconds, close Zwift fully, then ride in Torqa. The
+  **right pod** is never locked: give **B** (or any lettered button) "shift down" and you can
+  ride without Zwift at all.
+- The Click v2 driver was checked on one pair. If yours behaves differently, please open an
+  issue with the log (`RUST_LOG=torqa_devices=debug`).
 
 The Zwift Play and the Zwift Ride are not supported.
 
