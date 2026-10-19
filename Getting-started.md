@@ -17,8 +17,10 @@ to download them. Between releases, builds are also available from the
 
 On **Windows**, the installer is the easy way: open `Torqa-windows-x86_64.msi`, allow it to
 make changes, and Torqa is in Program Files with an entry in the Start menu. Remove it like
-any other app under **Settings → Apps → Installed apps**. To update, install the newer `.msi`
-over it. Your rides, riders and settings are kept apart from the program (in `%APPDATA%` and
+any other app under **Settings → Apps → Installed apps**. Torqa tells you when a newer
+version is out and installs it for you
+([Settings → About](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings#updates));
+installing a newer `.msi` over it by hand works too. Your rides, riders and settings are kept apart from the program (in `%APPDATA%` and
 `%LOCALAPPDATA%`), so installing, updating or uninstalling never touches them.
 
 Linux builds need glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+, Fedora 36+).
@@ -53,6 +55,7 @@ to ride before you import anything. Torqa goes online only for:
 | Riding a video course in 3D for the first time | Its file holds only the route's data, not the world around it | Ride it along the video |
 | Connecting to and uploading to intervals.icu or Strava | They are online services | Upload later from the history |
 | Opening the Workouts tab with an intervals.icu account | Reads the workouts planned for today on your calendar | The section says so; the library's workouts stay |
+| Starting Torqa, unless turned off under [Settings → About](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings#updates) | Asks GitHub whether a newer version is out; on Windows, **Update now** downloads its installer | Torqa starts as always and asks again next time |
 
 Importing a `.tqc` course file or a workout file needs no internet. Map and terrain requests
 reveal only the area of the route; Torqa has no account, server or tracking of its own.
@@ -66,6 +69,8 @@ These are all the servers Torqa contacts, e.g. to allow them in a firewall:
 | `s3.amazonaws.com` | Terrain heights where Mapterhorn has none (AWS Terrain Tiles) |
 | `intervals.icu` | Uploads and today's planned workouts, once connected |
 | `www.strava.com` | Uploads, once connected; logging in opens it in your browser |
+| `api.github.com` | Whether a newer version of Torqa is out |
+| `github.com`, `release-assets.githubusercontent.com` | The new version's installer, when you choose **Update now** (Windows) |
 
 While you log in to Strava, Torqa briefly listens on `127.0.0.1` (your own computer only) for the
 browser to hand back the login.
