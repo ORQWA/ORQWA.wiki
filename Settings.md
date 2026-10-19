@@ -39,6 +39,14 @@ If a ride stays well below 60 fps, Torqa suggests a lower preset. **Full screen*
 on any page) is remembered for next time. All of these stay with this computer, even when your riders
 and rides [follow you to another one](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders#where-the-data-lives).
 
+Text and buttons are as large as your system draws its own on that screen: set by the display
+scaling on Windows and the resolution (Larger Text … More Space) on macOS; on Linux under X11,
+which has no such setting, Torqa picks a size from the screen. Resizing the window does not
+make them larger or smaller: a smaller window rearranges the pages to fit, down to 1024 × 640,
+and a larger one or full screen shows more. Only the
+[overlay](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Overlay) grows and shrinks with its
+window.
+
 ![The settings: graphics](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/settings-graphics.png)
 
 ## About
