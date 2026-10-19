@@ -238,7 +238,8 @@ churches, chalets, farmhouses, apartment blocks, shops with awnings — and palm
 subtropics. Along the road stand guard rails where the ground falls away, white delineator
 posts along country roads and red-and-white snow poles on mountain roads above about
 1,300 m. Towns have street lamps instead, benches with bins and bus shelters; the countryside
-has pasture fences, hay bales in the fields and wayside crosses where farm lanes join. Mornings bring valley fog; rain darkens the roads and leaves
+has pasture fences, hay bales in the fields and wayside crosses where farm lanes join. Signs
+name each village where you ride into it and warn of hairpins and steep stretches ahead. Mornings bring valley fog; rain darkens the roads and leaves
 puddles.
 
 Every model is shown in the [art gallery](https://github.com/Torqa-Indoor-Cycling/Torqa/blob/main/art/README.md#gallery).
