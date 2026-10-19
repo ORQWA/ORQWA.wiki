@@ -12,8 +12,14 @@ to download them. Between releases, builds are also available from the
 | System | Download | Keep together |
 |---|---|---|
 | macOS (Apple silicon) | `Torqa-macos-arm64.zip` | — |
-| Windows | `Torqa-windows-x86_64.zip` | `Torqa.exe` and `torqa_gd.dll` |
+| Windows | `Torqa-windows-x86_64.msi` (installer) or `Torqa-windows-x86_64.zip` | `Torqa.exe` and `torqa_gd.dll`, if you use the zip |
 | Linux (x86_64, arm64) | `Torqa-linux-<arch>.tar.gz` | `Torqa.<arch>` and `libtorqa_gd.so` |
+
+On **Windows**, the installer is the easy way: open `Torqa-windows-x86_64.msi`, allow it to
+make changes, and Torqa is in Program Files with an entry in the Start menu. Remove it like
+any other app under **Settings → Apps → Installed apps**. To update, install the newer `.msi`
+over it. Your rides, riders and settings are kept apart from the program (in `%APPDATA%` and
+`%LOCALAPPDATA%`), so installing, updating or uninstalling never touches them.
 
 Linux builds need glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+, Fedora 36+).
 
@@ -28,7 +34,8 @@ both warn the first time you open a newly downloaded copy, again after each upda
   once more.
   Since macOS 15, right-click → **Open** no longer skips this. Instead, in Terminal,
   `xattr -dr com.apple.quarantine` followed by the path to `Torqa.app` does the same.
-- **Windows:** "Windows protected your PC" appears: click **More info**, then **Run anyway**.
+- **Windows:** "Windows protected your PC" appears, for the installer as well as for
+  `Torqa.exe` from the zip: click **More info**, then **Run anyway**.
   With **Smart App Control** on (Windows Security → App & browser control), Windows blocks
   Torqa without that choice; it then runs only with Smart App Control turned off.
 
