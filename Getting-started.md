@@ -17,6 +17,21 @@ to download them. Between releases, builds are also available from the
 
 Linux builds need glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+, Fedora 36+).
 
+### Opening it the first time
+
+Torqa's macOS and Windows downloads are not signed by a publisher Apple or Microsoft knows, so
+both warn the first time you open a newly downloaded copy, again after each update:
+
+- **macOS:** it says Apple could not verify Torqa and does not open it. Click **Done**, open
+  **System Settings → Privacy & Security** and, under **Security** where it says Torqa was
+  blocked, click **Open Anyway**; confirm with your password or Touch ID, then **Open Anyway**
+  once more.
+  Since macOS 15, right-click → **Open** no longer skips this. Instead, in Terminal,
+  `xattr -dr com.apple.quarantine` followed by the path to `Torqa.app` does the same.
+- **Windows:** "Windows protected your PC" appears: click **More info**, then **Run anyway**.
+  With **Smart App Control** on (Windows Security → App & browser control), Windows blocks
+  Torqa without that choice; it then runs only with Smart App Control turned off.
+
 ## When Torqa needs the internet
 
 Riding never does. Courses, workouts, devices (Bluetooth), history and analysis all work
