@@ -3,6 +3,16 @@
 A course is a GPX route prepared once into a single `.tqc` file with its terrain and map data.
 After that it rides **fully offline**, on any computer.
 
+## The sample course
+
+Your library starts with one course, **Twann – Chasseral**: 20.4 km and 1,190 m of climbing
+from Twann on Lake Biel up to the Chasseral in the Swiss Jura. It comes with Torqa, ready to
+ride offline, so you can try a ride before importing your own routes.
+
+It is a course like any other: rename or delete it on its page. Torqa adds it only when there
+is no library folder yet, as on its first start, so a deleted sample stays gone and updating
+Torqa leaves an existing library as it is.
+
 ## Import a course
 
 1. On the **Courses** tab, press **Import**, ideally online
