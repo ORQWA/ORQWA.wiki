@@ -11,7 +11,9 @@ reports, red **Not found** or **Failed** when it does not. Choosing **None** let
 
 Beside **Connected** you see what the device reports right now, so you can check it before
 the ride: the trainer's and a power meter's watts and cadence, a cadence sensor's cadence, the
-strap's heart rate. Beside **Failed** you see why the last attempt failed, say *connecting
+strap's heart rate. Where a device tells how full its battery is, you see that too, say
+*battery 80 %*; a Zwift Click v2 shows each pod's, *battery left 80 %, right 75 %*. Beside
+**Failed** you see why the last attempt failed, say *connecting
 timed out* or *device not found*, while Torqa keeps trying: wake the device or close the
 other app that holds it, and the row turns green by itself.
 

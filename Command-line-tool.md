@@ -106,7 +106,8 @@ Rides a flat road in virtual gears and shows each second whether the trainer bra
 asks. `u` / `d` shift, a number jumps to that gear, `g 4` sets a 4 % road, `q` quits.
 
 To check a shifter without a trainer, let `--fake` stand in for it; the gear changes as you
-press the shifter's buttons:
+press the shifter's buttons, and each device prints its battery level (`battery 80 %`) when
+it connects and whenever it changes:
 
 ```sh
 RUST_LOG=torqa_devices=debug ./torqa-cli gear-check --fake --controller "Zwift Click v2"
