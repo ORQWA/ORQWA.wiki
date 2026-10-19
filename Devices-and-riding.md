@@ -237,7 +237,13 @@ nicer to shift with if you have one.
 Torqa builds a realistic world around the route from real terrain and OpenStreetMap: roads,
 bridges, tunnels, rivers, forests and buildings. Buildings get a style from where they stand —
 churches, chalets, farmhouses, apartment blocks, shops with awnings — and palms grow in the
-subtropics. Mornings bring valley fog; rain darkens the roads and leaves puddles.
+subtropics. Along the road stand guard rails where the ground falls away, white delineator
+posts along country roads and red-and-white snow poles on mountain roads above about
+1,300 m. Towns have street lamps instead, benches with bins and bus shelters; the countryside
+has pasture fences, hay bales in the fields, wayside crosses where farm lanes join and power
+lines on wooden poles. Signs
+name each village where you ride into it and warn of hairpins and steep stretches ahead. Mornings bring valley fog; rain darkens the roads and leaves
+puddles.
 
 Every model is shown in the [art gallery](https://github.com/Torqa-Indoor-Cycling/Torqa/blob/main/art/README.md#gallery).
 
