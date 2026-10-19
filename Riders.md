@@ -26,7 +26,7 @@ unfolded card lists them all.
 | Language | The computer's, or one you choose |
 | Rider on the bike | A female or male rider in cycling kit in the 3D world; they stand up on the pedals on steep climbs when you push and in sprints |
 | Ride map | The minimap during rides: colored, or dark like the course cards |
-| Drivetrain | A cassette, or a single cog with [virtual gears](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#virtual-gears) |
+| Drivetrain | A single cog with [virtual gears](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#virtual-gears) (the default for new riders), or a cassette; also changeable during a ride |
 | Chainring, cog | With a single cog: the teeth of your chainring and of the cog on the trainer |
 | HUD | The figures on the ride screen, the default or your own (see [Ride HUD](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ride-HUD)) |
 

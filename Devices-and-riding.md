@@ -92,7 +92,8 @@ follows you, heading up, with the roads and buildings along the route; click it 
 of day, weather, the [workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts) and your
 [HUD](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ride-HUD). **Devices** shows whether your trainer,
 strap and shifter are connected; **Reconnect devices** looks for those that are not, for
-example a strap that was not found at start. **Finish & save** ends and saves the ride;
+example a strap that was not found at start. Below them you can switch between a cassette and
+[virtual gears](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#virtual-gears) and set the teeth. **Finish & save** ends and saves the ride;
 **Abort without saving** discards it.
 
 ![The ride settings](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/ride-settings.jpg)
@@ -110,9 +111,12 @@ example a strap that was not found at start. **Finish & save** ends and saves th
 
 ## Virtual gears
 
-On a single-cog drivetrain (such as the Zwift Cog), Torqa gives you **24 virtual gears**: set
-your chainring and cog under [Riders](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders), then shift
-with **↑** and **↓**.
+On a single-cog drivetrain (such as the Zwift Cog), Torqa gives you **24 virtual gears**,
+shifted with **↑** and **↓**. New riders start on virtual gears with a 50-tooth chainring
+over a 14-tooth cog; set your own teeth under [Riders](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders). If you ride
+a **cassette** and shift on the bike, choose it there instead: then there are no virtual gears,
+and a shifter's presses do not shift. Both can also be changed during a ride, under the ride
+settings' **Devices**: the ride takes the new drivetrain at once, and your profile keeps it.
 
 With **Shimano Di2**, the hood buttons can shift too:
 
