@@ -17,7 +17,7 @@ Open-source · Free · <a href="https://github.com/Torqa-Indoor-Cycling/Torqa/wi
 1. **[Download Torqa](https://github.com/Torqa-Indoor-Cycling/Torqa/releases)** for macOS, Windows or Linux, then follow the [installation guide](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Getting-started#install).
 2. **[Connect your trainer](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#devices)** under *Devices*.
 3. **[Set up your rider](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders)**: weight, FTP, maximum heart rate.
-4. **[Import a GPX route](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Courses)** or a [ride video](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Video-courses), then press **Ride**.
+4. **[Ride the sample course](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Courses#the-sample-course)**, or [import a GPX route](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Courses#import-a-course) or a [ride video](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Video-courses), then press **Ride**.
 
 ## Guides
 

@@ -35,7 +35,9 @@ both warn the first time you open a newly downloaded copy, again after each upda
 ## When Torqa needs the internet
 
 Riding never does. Courses, workouts, devices (Bluetooth), history and analysis all work
-offline. Torqa goes online only for:
+offline, and your library starts with a
+[sample course](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Courses#the-sample-course)
+to ride before you import anything. Torqa goes online only for:
 
 | When | Why | Offline |
 |---|---|---|
