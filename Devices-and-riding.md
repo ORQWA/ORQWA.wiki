@@ -237,7 +237,7 @@ bridges, tunnels, rivers, forests and buildings. Buildings get a style from wher
 churches, chalets, farmhouses, apartment blocks, shops with awnings — and palms grow in the
 subtropics. Along the road stand guard rails where the ground falls away, white delineator
 posts along country roads and red-and-white snow poles on mountain roads above about
-1,300 m; towns have neither. Mornings bring valley fog; rain darkens the roads and leaves
+1,300 m. Towns have street lamps instead, benches with bins and bus shelters. Mornings bring valley fog; rain darkens the roads and leaves
 puddles.
 
 Every model is shown in the [art gallery](https://github.com/Torqa-Indoor-Cycling/Torqa/blob/main/art/README.md#gallery).
