@@ -1,4 +1,5 @@
 **[🏠 Home](https://github.com/ORQWA/ORQWA/wiki/Home)**
+- [Why ORQWA?](https://github.com/ORQWA/ORQWA/wiki/Home#why-orqwa)
 
 **🚴 Ride**
 - [Getting started](https://github.com/ORQWA/ORQWA/wiki/Getting-started)

@@ -8,6 +8,12 @@
 <p align="center"><strong>Make waves with watts, not payments</strong><br>
 Open-source · Free · <a href="https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet">Offline-first</a> · Indoor cycling</p>
 
+Welcome to **ORQWA**, a free, open-source indoor cycling app. Bring your bike and smart trainer,
+pick a GPX route or ride video, and ride at your own pace. Your rides stay on your computer,
+and prepared courses work offline.
+
+This wiki helps you get set up, find your first course and make the most of your training.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/ride-lake.jpg" alt="Riding along the Bielersee in ORQWA's 3D world">
 </p>
@@ -18,6 +24,15 @@ Open-source · Free · <a href="https://github.com/ORQWA/ORQWA/wiki/Getting-star
 2. **[Connect your trainer](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#devices)** under *Devices*.
 3. **[Set up your rider](https://github.com/ORQWA/ORQWA/wiki/Riders)**: weight, FTP, maximum heart rate.
 4. **[Ride the sample course](https://github.com/ORQWA/ORQWA/wiki/Courses#the-sample-course)**, or [import a GPX route](https://github.com/ORQWA/ORQWA/wiki/Courses#import-a-course) or a [ride video](https://github.com/ORQWA/ORQWA/wiki/Video-courses), then press **Ride**.
+
+## Why ORQWA?
+
+We know it sounds a little **orqward**, but unfortunately **Torqa was already taken**.
+So we went with **orca + watt = ORQWA**. Meet our cycling orca: all flippers, no excuses.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/cycling-orca.png" alt="A sweaty orca cycling above an alpine lake, with the caption ORQWARD" width="420">
+</p>
 
 ## Guides
 
