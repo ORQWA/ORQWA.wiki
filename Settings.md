@@ -55,6 +55,20 @@ window.
 clipboard, with Godot's version and your system's, ready for a
 [bug report](https://github.com/Torqa-Indoor-Cycling/Torqa/issues).
 
+### Updates
+
+Torqa looks for a newer version each time it starts, never during a ride. If there is one, it
+tells you on the start page, or once your ride is over:
+
+- **On Windows**, **Update now** downloads the installer, closes Torqa, installs the new
+  version and starts it again. Windows asks for permission, as Torqa is installed for all users.
+  Your rides and settings stay as they are.
+- **On macOS and Linux**, **Open the release page** shows the new version to download.
+- **What's new** opens the release notes; **Later** asks again the next time Torqa starts.
+
+**Look for updates when Torqa starts** turns this off for this computer; **Check for updates**
+looks right away. Builds started from the Godot editor never look on their own.
+
 Torqa is free software under the GNU General Public License, version 3, with its source code
 on [GitHub](https://github.com/Torqa-Indoor-Cycling/Torqa). The list below shows the licence of
 each part of the app with its full text:
