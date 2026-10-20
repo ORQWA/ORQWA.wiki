@@ -39,7 +39,7 @@ Press **Ride** and choose **along the video** or **in 3D**. The video's own **so
 your speed without changing pitch; switch it off under **Sound** in the ride options.
 
 Videos are decoded on the processor. 1080p is the target; larger videos may not keep up on a
-small machine. Check one with `torqa-cli video` (see the
+small machine. Check one with `orqwa-cli video` (see the
 [command-line tool](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Command-line-tool#check-a-video)).
 
 ## Keep the video beside the course

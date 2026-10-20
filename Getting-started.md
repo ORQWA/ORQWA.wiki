@@ -12,8 +12,8 @@ to download them. Between releases, builds are also available from the
 | System | Download | Keep together |
 |---|---|---|
 | macOS (Apple silicon) | `Torqa-macos-arm64.zip` | — |
-| Windows | `Torqa-windows-x86_64.msi` (installer) or `Torqa-windows-x86_64.zip` | `Torqa.exe` and `torqa_gd.dll`, if you use the zip |
-| Linux (x86_64, arm64) | `Torqa-linux-<arch>.tar.gz` | `Torqa.<arch>` and `libtorqa_gd.so` |
+| Windows | `Torqa-windows-x86_64.msi` (installer) or `Torqa-windows-x86_64.zip` | `Torqa.exe` and `orqwa_gd.dll`, if you use the zip |
+| Linux (x86_64, arm64) | `Torqa-linux-<arch>.tar.gz` | `Torqa.<arch>` and `liborqwa_gd.so` |
 | Android tablets (64-bit, Android 7+) | `Torqa-android-arm64.apk` | — |
 
 On **Windows**, the installer is the easy way: open `Torqa-windows-x86_64.msi`, allow it to

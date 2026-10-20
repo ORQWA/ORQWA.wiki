@@ -154,7 +154,7 @@ hold. Two things to know:
   **right pod** is never locked: give **B** (or any lettered button) "shift down" and you can
   ride without Zwift at all.
 - The Click v2 driver was checked on one pair. If yours behaves differently, please open an
-  issue with the log (`RUST_LOG=torqa_devices=debug`).
+  issue with the log (`RUST_LOG=orqwa_devices=debug`).
 
 The Zwift Play and the Zwift Ride are not supported.
 

@@ -1,26 +1,26 @@
 # Command-line tool
 
-`torqa-cli` finds and rides smart trainers without the app — handy for testing trainers and
+`orqwa-cli` finds and rides smart trainers without the app — handy for testing trainers and
 sensors.
 
 ## Install
 
-Download the `torqa-cli` archive for your system from
+Download the `orqwa-cli` archive for your system from
 [Releases](https://github.com/Torqa-Indoor-Cycling/Torqa/releases) and unpack it. Between
 releases, use a successful [CI run on main](https://github.com/Torqa-Indoor-Cycling/Torqa/actions/workflows/ci.yml?query=branch%3Amain)
 (sign in to download workflow artifacts):
 
 | System | Download | Notes |
 |---|---|---|
-| macOS | `torqa-cli-macos-arm64.tar.gz` | Unsigned: run `xattr -d com.apple.quarantine torqa-cli`, and allow your terminal Bluetooth access |
-| Windows | `torqa-cli-windows-x86_64.zip` | Run `.\torqa-cli.exe` in PowerShell; Bluetooth must be on |
-| Linux | `torqa-cli-linux-<arch>.tar.gz` | glibc 2.35+; the `bluetooth` service running, adapter on (`bluetoothctl power on`) |
+| macOS | `orqwa-cli-macos-arm64.tar.gz` | Unsigned: run `xattr -d com.apple.quarantine orqwa-cli`, and allow your terminal Bluetooth access |
+| Windows | `orqwa-cli-windows-x86_64.zip` | Run `.\orqwa-cli.exe` in PowerShell; Bluetooth must be on |
+| Linux | `orqwa-cli-linux-<arch>.tar.gz` | glibc 2.35+; the `bluetooth` service running, adapter on (`bluetoothctl power on`) |
 
 ## Find devices
 
 ```sh
-./torqa-cli scan               # 5 s scan for trainers, sensors and shifters
-./torqa-cli scan --seconds 10
+./orqwa-cli scan               # 5 s scan for trainers, sensors and shifters
+./orqwa-cli scan --seconds 10
 ```
 
 Wake the trainer by pedalling and disconnect other apps (Zwift, Wahoo): only one app can control
@@ -29,9 +29,9 @@ it. Heart-rate straps usually only show up while worn.
 ## Ride
 
 ```sh
-./torqa-cli ride                       # strongest trainer found
-./torqa-cli ride --trainer kickr --hr  # trainer by name, plus a heart-rate strap
-./torqa-cli ride --fake                # simulated trainer, no hardware
+./orqwa-cli ride                       # strongest trainer found
+./orqwa-cli ride --trainer kickr --hr  # trainer by name, plus a heart-rate strap
+./orqwa-cli ride --fake                # simulated trainer, no hardware
 ```
 
 Readings print every second. Type a command and press Enter:
@@ -61,9 +61,9 @@ Readings print every second. Type a command and press Enter:
 ## Ride a route
 
 ```sh
-./torqa-cli route my-ride.gpx                  # length, climbing, map
-./torqa-cli ride --route my-ride.gpx --hr      # the trainer follows the gradient
-./torqa-cli ride --route my-ride.gpx --fake --time-scale 50   # quick test ride
+./orqwa-cli route my-ride.gpx                  # length, climbing, map
+./orqwa-cli ride --route my-ride.gpx --hr      # the trainer follows the gradient
+./orqwa-cli ride --route my-ride.gpx --fake --time-scale 50   # quick test ride
 ```
 
 The route is prepared as in the app; map and terrain data are cached, so routes work offline
@@ -88,18 +88,18 @@ afterwards. The ride is saved as a FIT file.
 ## Ride a workout
 
 ```sh
-./torqa-cli ride --power 200 --hr                         # hold 200 W
-./torqa-cli ride --hr-zone 3 --hr --max-hr 190 --ftp 250  # hold heart-rate zone 3
-./torqa-cli ride --workout my.zwo --ftp 250             # a structured workout
+./orqwa-cli ride --power 200 --hr                         # hold 200 W
+./orqwa-cli ride --hr-zone 3 --hr --max-hr 190 --ftp 250  # hold heart-rate zone 3
+./orqwa-cli ride --workout my.zwo --ftp 250             # a structured workout
 ```
 
-`./torqa-cli workout builtins` lists the built-in workouts. Other options: `--hr-target 140`,
+`./orqwa-cli workout builtins` lists the built-in workouts. Other options: `--hr-target 140`,
 `--min-power`, `--max-power` and `--workout file.zwo` (ZWO, ERG, MRC or FIT).
 
 ## Check virtual gears
 
 ```sh
-./torqa-cli gear-check --trainer kickr --gears 50x14
+./orqwa-cli gear-check --trainer kickr --gears 50x14
 ```
 
 Rides a flat road in virtual gears and shows each second whether the trainer brakes as the gear
@@ -110,7 +110,7 @@ press the shifter's buttons, and each device prints its battery level (`battery 
 it connects and whenever it changes:
 
 ```sh
-RUST_LOG=torqa_devices=debug ./torqa-cli gear-check --fake --controller "Zwift Click v2"
+RUST_LOG=orqwa_devices=debug ./orqwa-cli gear-check --fake --controller "Zwift Click v2"
 ```
 
 <details>
@@ -136,7 +136,7 @@ only work on gradients.
 ## Check a video
 
 ```sh
-./torqa-cli video my-ride.mp4
+./orqwa-cli video my-ride.mp4
 ```
 
 Tells you whether a [video course](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Video-courses) keeps up
@@ -145,7 +145,7 @@ on this computer.
 ## Sample rides
 
 ```sh
-./torqa-cli sample-rides --weeks 8
+./orqwa-cli sample-rides --weeks 8
 ```
 
 Fills the active rider's history with made-up rides, e.g. to try the
