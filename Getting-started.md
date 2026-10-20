@@ -26,18 +26,6 @@ installing a newer `.msi` over it by hand works too. Your rides, riders and sett
 
 Linux builds need glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+, Fedora 36+).
 
-### Coming from Torqa
-
-From version **0.5.1**, Torqa is named **ORQWA**. At its first start ORQWA moves Torqa's riders,
-rides, courses and settings into its own folders, so you find everything as you left it.
-
-- **Windows:** the ORQWA installer replaces Torqa, and Torqa's **Update now** installs it.
-- **macOS:** to macOS, ORQWA is a new app, so it asks for Bluetooth again. Delete Torqa from
-  Applications once ORQWA runs.
-- **Linux:** delete Torqa's unpacked folder once ORQWA runs.
-
-Do not start Torqa again afterwards: it no longer finds your data and starts empty.
-
 ### On an Android tablet
 
 ORQWA runs on Android tablets beside the trainer (phones too, with the Low graphics preset it

@@ -27,8 +27,6 @@ This wiki helps you get set up, find your first course and make the most of your
 
 ## Why ORQWA?
 
-Updating from Torqa 0.5.0? [Your riders, rides and courses move with you to ORQWA 0.5.1](https://github.com/ORQWA/ORQWA/wiki/Getting-started#coming-from-torqa).
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/cycling-orca.png" alt="A sweaty orca cycling above an alpine lake, with the caption ORQWARD" width="420">
 </p>
