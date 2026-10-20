@@ -1,14 +1,14 @@
 # Riders
 
 Each rider has their own profile, zones, HUD, rides, accounts and
-[devices](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#devices). Courses and
+[devices](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#devices). Courses and
 workouts are shared by everyone.
 
 On the **Profile** tab, **Use** switches rider, the plus adds one, the pencil edits one and the
 bin deletes a rider with all their rides. The chevron unfolds a card to show its zones and
-[accounts](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Uploading-rides).
+[accounts](https://github.com/ORQWA/ORQWA/wiki/Uploading-rides).
 
-![The Profile tab with a rider's card unfolded](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/profile.png)
+![The Profile tab with a rider's card unfolded](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/profile.png)
 
 ## Profile
 
@@ -26,9 +26,9 @@ unfolded card lists them all.
 | Language | The computer's, or one you choose |
 | Rider on the bike | A female or male rider in cycling kit in the 3D world; they stand up on the pedals on steep climbs when you push and in sprints |
 | Ride map | The minimap during rides: colored, or dark like the course cards |
-| Drivetrain | A single cog with [virtual gears](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#virtual-gears) (the default for new riders), or a cassette |
+| Drivetrain | A single cog with [virtual gears](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#virtual-gears) (the default for new riders), or a cassette |
 | Chainring, cog | With a single cog: the teeth of your chainring and of the cog on the trainer |
-| HUD | The figures on the ride screen, the default or your own (see [Ride HUD](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ride-HUD)) |
+| HUD | The figures on the ride screen, the default or your own (see [Ride HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD)) |
 
 ## Zones
 
@@ -46,7 +46,7 @@ heart-rate workouts all follow your zones.
 | 6 Anaerobic | 150 % | | |
 | 7 Neuromuscular | above | | |
 
-![Rider settings: the zones](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/zones.png)
+![Rider settings: the zones](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/zones.png)
 
 ## During a ride
 
@@ -55,25 +55,25 @@ trainer difficulty rides start with (the ride's own is on the **Ride** tab). Pau
 opens the settings. Every change is kept in your profile and the ride follows it at once:
 
 - **Weight** and **bike weight**: how fast you climb and roll from here on.
-- **Drivetrain**, **chainring** and **cog**: the [virtual gears](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#virtual-gears).
-- **FTP**: the powers of a structured [workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts),
+- **Drivetrain**, **chainring** and **cog**: the [virtual gears](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#virtual-gears).
+- **FTP**: the powers of a structured [workout](https://github.com/ORQWA/ORQWA/wiki/Workouts),
   from the step you are in; an FTP test keeps the FTP it started with.
 - **Zones**: the HUD's colors and a heart-rate zone you hold.
 - **Units**, **language**, **rider on the bike** and **ride map**: the ride screen.
 
-![The ride settings' Profile tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/ride-profile.png)
+![The ride settings' Profile tab](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride-profile.png)
 
 ## Where the data lives
 
-Each rider has a folder `profiles/<rider>/` in the Torqa data directory: `profile.toml`, the
+Each rider has a folder `profiles/<rider>/` in the ORQWA data directory: `profile.toml`, the
 `rides/`, `accounts.toml`, the HUD layout, the overlay's place and the devices
 (`devices.toml`). The data directory may live
 in a synced folder: riders and rides then follow you from computer to computer. What belongs to
-one computer — the [graphics quality and full screen](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings#graphics-and-full-screen)
-and the [courses kept ready to ride](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings#courses) —
-stays with it, in Torqa's cache folder.
+one computer — the [graphics quality and full screen](https://github.com/ORQWA/ORQWA/wiki/Settings#graphics-and-full-screen)
+and the [courses kept ready to ride](https://github.com/ORQWA/ORQWA/wiki/Settings#courses) —
+stays with it, in ORQWA's cache folder.
 
-Want Torqa in your language? See [Translating Torqa](https://github.com/Torqa-Indoor-Cycling/Torqa/blob/main/docs/translating.md).
+Want ORQWA in your language? See [Translating ORQWA](https://github.com/ORQWA/ORQWA/blob/main/docs/translating.md).
 
 ## Language and error details
 
@@ -91,4 +91,4 @@ When Strava or intervals.icu turns an upload or a connection down, its own reaso
 translated explanation, e.g. that it takes no more uploads for a while; the platforms answer
 in English.
 
-![German error explanation and original diagnostic](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/error-details-de.png)
+![German error explanation and original diagnostic](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/error-details-de.png)

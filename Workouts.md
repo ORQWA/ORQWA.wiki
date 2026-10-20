@@ -10,11 +10,11 @@ road.
 | **Structured workout** | follows steps of set power, built in or imported |
 | **FTP test** | finds your FTP |
 
-![The Workouts tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/workouts/tab.png)
+![The Workouts tab](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/workouts/tab.png)
 
 Ride it **on its own** (a flat road with a live chart) or **on a course** in its 3D world.
 Tick **Start as overlay** to ride with just your HUD on top of a video
-([Overlay](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Overlay)). Change the workout during the ride
+([Overlay](https://github.com/ORQWA/ORQWA/wiki/Overlay)). Change the workout during the ride
 under **Settings → Workout**.
 
 ## Structured workouts
@@ -28,19 +28,19 @@ VO2max 5 × 3. **Import…** adds workout files:
 | `.erg`, `.mrc` | TrainerRoad, Golden Cheetah |
 | `.fit` | Garmin Connect, TrainingPeaks, intervals.icu |
 
-![A structured workout on the Workouts tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/workouts/structured-tab.png)
+![A structured workout on the Workouts tab](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/workouts/structured-tab.png)
 
 ### Planned for today on intervals.icu
 
 With an intervals.icu account connected
-([Uploading rides](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Uploading-rides#connecting-intervalsicu)),
+([Uploading rides](https://github.com/ORQWA/ORQWA/wiki/Uploading-rides#connecting-intervalsicu)),
 the tab shows **Planned for today**: the workouts on your intervals.icu calendar for the day,
 read each time the tab opens. **Choose** puts one into the structured-workout chooser; **Start**
-rides it like any other. The plan stays on intervals.icu: Torqa keeps nothing of it and plans
+rides it like any other. The plan stays on intervals.icu: ORQWA keeps nothing of it and plans
 nothing itself. A planned ride without steps is not listed, and without internet the section
 says so while the library stays.
 
-![Today's planned workouts from intervals.icu on the Workouts tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/workouts/planned.png)
+![Today's planned workouts from intervals.icu on the Workouts tab](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/workouts/planned.png)
 
 ### Make your own
 
@@ -49,12 +49,12 @@ saves your copy in the library). Each step is **Steady**, **Ramp** or **Free rid
 duration (`1:30`), power in % of FTP and an optional cadence and message. **Intervals** adds a repeated block at once, e.g.
 5 × 1:00 at 120 % / 1:00 at 50 %.
 
-![The workout editor on a copy of Threshold 2 × 15](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/workouts/editor.png)
+![The workout editor on a copy of Threshold 2 × 15](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/workouts/editor.png)
 
 ### Harder, easier, or on to the next step
 
 Press **I** / **L** for 5 % more or less intensity and **N** for the next step. With a
-[Shimano Di2 or Zwift Click](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#virtual-gears)
+[Shimano Di2 or Zwift Click](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#virtual-gears)
 shifter, its buttons can do the same: **Workout intensity +5 %** / **−5 %** and **Workout: skip step**.
 Intensity scales every power of a structured or constant-power workout, from 50 to 150 %.
 Skipping goes straight to the next step; skipping the last one ends the workout. FTP tests and
@@ -72,14 +72,14 @@ The summary shows the FTP found, with a button to use it. During the all-out par
 20-minute and 2 × 8 tests the trainer rides like a flat road: you set the pace with your gears.
 The ramp test ends by itself when your cadence stays below 50 rpm for 10 s. It suits beginners.
 
-![The ramp test on the Workouts tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/workouts/ftp-test.png)
+![The ramp test on the Workouts tab](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/workouts/ftp-test.png)
 
 ## Holding a heart rate
 
-Heart rate lags power by 30–60 s, so Torqa changes the power gently: it starts at your **lowest
+Heart rate lags power by 30–60 s, so ORQWA changes the power gently: it starts at your **lowest
 power** (your warm-up), rises by at most 30 W a minute and never exceeds your **highest
 power**. Expect to reach the target after 5–10 minutes.
 
-![Holding zone 3 on its own: the heart rate settles on the dashed target line](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/workouts/heart-rate-hold.png)
+![Holding zone 3 on its own: the heart rate settles on the dashed target line](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/workouts/heart-rate-hold.png)
 
 A heart-rate workout needs a strap, or the fake trainer's simulated heart rate.

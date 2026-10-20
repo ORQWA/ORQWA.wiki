@@ -6,19 +6,19 @@ After that it rides **fully offline**, on any computer.
 ## The sample course
 
 Your library starts with one course, **Twann – Chasseral**: 20.4 km and 1,190 m of climbing
-from Twann on Lake Biel up to the Chasseral in the Swiss Jura. It comes with Torqa, ready to
+from Twann on Lake Biel up to the Chasseral in the Swiss Jura. It comes with ORQWA, ready to
 ride offline, so you can try a ride before importing your own routes.
 
-It is a course like any other: rename or delete it on its page. Torqa adds it only when there
+It is a course like any other: rename or delete it on its page. ORQWA adds it only when there
 is no library folder yet, as on its first start, so a deleted sample stays gone and updating
-Torqa leaves an existing library as it is.
+ORQWA leaves an existing library as it is.
 
 ## Import a course
 
 1. On the **Courses** tab, press **Import**, ideally online
-   ([why](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Getting-started#when-torqa-needs-the-internet)).
+   ([why](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet)).
 2. Choose a GPX file, or a `.tqc` file someone sent you.
-3. Name the course. Torqa downloads terrain and map data and adds it to your library.
+3. Name the course. ORQWA downloads terrain and map data and adds it to your library.
 
 While a course is prepared — on import, and when you press **Ride** on a course whose 3D
 world is not built yet — the page lists each step as a build log: the step under way with
@@ -26,11 +26,11 @@ its count (`143 / 412 tiles`) and how long it has taken, the finished ones ticke
 time, and at the end how long the whole took. A long course takes minutes; the log shows it
 moving.
 
-Torqa snaps the track onto the real roads (OpenStreetMap) and takes heights from a terrain
+ORQWA snaps the track onto the real roads (OpenStreetMap) and takes heights from a terrain
 model, so GPS noise and shortcuts through tunnels disappear. **Cancel** stops a slow import;
 importing again later resumes where it stopped.
 
-For videos, see [Video courses](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Video-courses).
+For videos, see [Video courses](https://github.com/ORQWA/ORQWA/wiki/Video-courses).
 
 ## Find a course
 
@@ -46,7 +46,7 @@ The row beside **Your courses** helps in a large library:
   reverses the order.
 - **Group** by type, terrain, length or country.
 
-![The filters panel open with Mountainous on](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/courses-filters.png)
+![The filters panel open with Mountainous on](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/courses-filters.png)
 
 | Terrain | Climbing per km |
 |---|---|
@@ -65,12 +65,12 @@ Course files are ordinary files: send them by mail, cloud or USB stick. The reci
 
 | System | Library folder |
 |---|---|
-| macOS | `~/Library/Application Support/Torqa/courses` |
-| Windows | `%APPDATA%\Torqa\courses` |
-| Linux | `~/.local/share/torqa/courses` |
+| macOS | `~/Library/Application Support/ORQWA/courses` |
+| Windows | `%APPDATA%\ORQWA\courses` |
+| Linux | `~/.local/share/orqwa/courses` |
 
 Keep a video course and its video file together in the same folder.
 
 Courses carry their map credits (© OpenFreeMap © OpenMapTiles, data © OpenStreetMap
 contributors; terrain by Mapterhorn and AWS Terrain Tiles); keep them when sharing. A course
-saved by a newer Torqa may not open in an older one.
+saved by a newer ORQWA may not open in an older one.

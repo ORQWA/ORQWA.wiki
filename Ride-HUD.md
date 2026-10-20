@@ -7,18 +7,18 @@ The figures on the left of the ride screen are yours to choose, per rider. Edit 
 - **Drag** figures within the HUD to reorder them, or back to the list to remove them.
 - The **first** figure is shown large. Up to 13 figures in total.
 
-![The HUD editor in the ride settings, a figure being dragged into the HUD](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/hud-editor.jpg)
+![The HUD editor in the ride settings, a figure being dragged into the HUD](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/hud-editor.jpg)
 
 ## Figures
 
 | Figure | Meaning |
 |---|---|
-| Power, Power 3 s, Power 10 s | Instant power, or averaged over 3 or 10 s; from your [power meter](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#power-meter) if you have one |
+| Power, Power 3 s, Power 10 s | Instant power, or averaged over 3 or 10 s; from your [power meter](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#power-meter) if you have one |
 | Avg power, Normalized power | Over the ride so far |
 | W/kg, Power % FTP, Power zone | Power relative to your weight and FTP |
 | Heart rate, Heart rate % max, Heart-rate zone | From your heart-rate strap |
-| Cadence | Pedal revolutions per minute, from the [source you chose](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#cadence) |
-| Gear | The [virtual gear](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#virtual-gears) (1–24) |
+| Cadence | Pedal revolutions per minute, from the [source you chose](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cadence) |
+| Gear | The [virtual gear](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#virtual-gears) (1–24) |
 | Speed, Avg speed | Virtual speed |
 | Distance, To go | Ridden so far, and left to the finish |
 | Time, Time to go | Since the start (without pauses), and estimated to the finish |

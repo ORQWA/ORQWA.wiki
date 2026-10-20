@@ -3,7 +3,7 @@
 After every ride its **summary** appears: name the ride, upload it, then keep it with **Done**
 or **Discard ride**. Kept rides are on the **History** tab.
 
-![A ride's summary](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/summary.png)
+![A ride's summary](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/summary.png)
 
 Each ride shows:
 
@@ -15,14 +15,14 @@ Each ride shows:
 - **Power curve**: the ride's best power for every duration, over your all-time best. A ★ marks
   a new best over 5 s, 1, 5, 20 or 60 minutes.
 
-![A ride's power curve over the rider's best, below the zones](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/summary-curve.png)
+![A ride's power curve over the rider's best, below the zones](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/summary-curve.png)
 
 Beside the title:
 
 | Button | Action |
 |---|---|
 | Pencil | Rename the ride |
-| Up arrow (**Upload**) | Send it to [intervals.icu or Strava](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Uploading-rides) |
+| Up arrow (**Upload**) | Send it to [intervals.icu or Strava](https://github.com/ORQWA/ORQWA/wiki/Uploading-rides) |
 | Down arrow (**Export FIT file**) | Save a copy, e.g. to import into Garmin Connect |
 | Bin (**Delete ride**) | Delete the ride |
 
@@ -31,7 +31,7 @@ the history too.
 
 ## Climbs and records
 
-Torqa finds the climbs on every route and rates them by length × gradient:
+ORQWA finds the climbs on every route and rates them by length × gradient:
 
 | Category | From | Example |
 |---|---|---|
@@ -49,6 +49,6 @@ Records count per rider and per course.
 ## Where the rides live
 
 Each ride is a FIT file with a small JSON file beside it, under `profiles/<rider>/rides/` in
-the data directory. To list hundreds of rides without opening each file, Torqa keeps an index
+the data directory. To list hundreds of rides without opening each file, ORQWA keeps an index
 of them in its cache folder; it follows the files by itself and can be deleted at any time.
 

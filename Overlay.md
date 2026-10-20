@@ -1,9 +1,9 @@
 # Overlay
 
-The overlay shrinks Torqa to just your HUD, small and on top of other windows, so you can watch
+The overlay shrinks ORQWA to just your HUD, small and on top of other windows, so you can watch
 a video or stream while you ride. The ride carries on and is saved as usual.
 
-![The overlay: the HUD and the workout's targets on a see-through window](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/overlay/overlay.png)
+![The overlay: the HUD and the workout's targets on a see-through window](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/overlay/overlay.png)
 
 | To… | Do this |
 |---|---|
@@ -22,7 +22,7 @@ On Wayland (Linux), staying on top depends on the compositor.
 
 ## On Android
 
-On an Android tablet the overlay is **picture-in-picture**: Torqa becomes a small window of your
+On an Android tablet the overlay is **picture-in-picture**: ORQWA becomes a small window of your
 figures on top of other apps, as a video app does. Android looks after that window:
 
 | To… | Do this |

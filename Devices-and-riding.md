@@ -4,7 +4,7 @@
 
 Your trainer, power meter, cadence source, heart-rate strap and shifter (a Shimano Di2 or a
 Zwift Click, original or v2) each have a row under **Devices**. Press **Search** beside a row and
-Torqa looks for that kind of device alone, picks the nearest one it finds and connects it. A
+ORQWA looks for that kind of device alone, picks the nearest one it finds and connects it. A
 device connects the moment it is chosen, and its row tells you how it is doing: amber
 **Searching…** and **Connecting…** while it works, green **Connected** once the device
 reports, red **Not found** or **Failed** when it does not. Choosing **None** lets a device go.
@@ -14,17 +14,17 @@ the ride: the trainer's and a power meter's watts and cadence, a cadence sensor'
 strap's heart rate. Where a device tells how full its battery is, you see that too, say
 *battery 80 %*; a Zwift Click v2 shows each pod's, *battery left 80 %, right 75 %*. Beside
 **Failed** you see why the last attempt failed, say *connecting
-timed out* or *device not found*, while Torqa keeps trying: wake the device or close the
+timed out* or *device not found*, while ORQWA keeps trying: wake the device or close the
 other app that holds it, and the row turns green by itself.
 
-Torqa remembers your devices and reconnects them by itself at start: their rows show their
+ORQWA remembers your devices and reconnects them by itself at start: their rows show their
 names in amber until they are back. One that is not found stays chosen and shows **Not found**,
 so it is looked for again next time. A device that drops during a ride, say the strap while
 you are off the bike during a pause, shows **Reconnecting…** and connects again by itself
 once it is back in reach.
 
-The devices are each [rider's](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders) own, and
-so are the cadence choice and what the shifter's buttons do. When you switch rider, Torqa lets
+The devices are each [rider's](https://github.com/ORQWA/ORQWA/wiki/Riders) own, and
+so are the cadence choice and what the shifter's buttons do. When you switch rider, ORQWA lets
 go of the devices that are not the new rider's and reconnects theirs. A device you share,
 such as the trainer, stays connected. A new rider starts with the devices in use, so adding
 one disconnects nothing.
@@ -36,7 +36,7 @@ kind at once. **Fake trainer** rides a simulation without hardware.
 The last row, **Remote**, turns a phone or tablet into a [remote](#remote) for shifting and
 the ride's controls.
 
-![The Devices tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/devices.png)
+![The Devices tab](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/devices.png)
 
 ### Power meter
 
@@ -45,7 +45,7 @@ alongside the trainer. While the meter reports, **its power is yours**: for your
 HUD, the saved ride and the analysis. If the meter drops, the trainer's power counts until it is back, and if the trainer
 drops, the meter's power keeps you moving.
 
-Torqa only picks a power meter or a heart-rate strap after a scan if you used it last:
+ORQWA only picks a power meter or a heart-rate strap after a scan if you used it last:
 pedals nearby may be on another bike, a strap on another rider. In ERG workouts the trainer still holds the target by its own measurement, so
 the meter may show a few watts more or less.
 
@@ -71,51 +71,51 @@ at the bottom left.
 The map shows the land around the whole route, also on video courses and offline. **Close**
 follows you, heading up, with the roads and buildings along the route; click it for the whole
 **Route**, north up. Each rider draws it colored or dark (see
-[Riders](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders#profile)).
+[Riders](https://github.com/ORQWA/ORQWA/wiki/Riders#profile)).
 
-![Riding up the Gurten in the chase camera](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/ride.jpg)
+![Riding up the Gurten in the chase camera](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride.jpg)
 
 | Key | Action |
 |---|---|
 | **P** or space | Pause and resume (the trainer lets go; paused time is not recorded). Pausing opens the ride settings; going on closes them |
 | **C** | Switch camera: chase, first person, drone |
 | **S** | Ride settings |
-| **O** | [Overlay](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Overlay) on top of other windows |
+| **O** | [Overlay](https://github.com/ORQWA/ORQWA/wiki/Overlay) on top of other windows |
 | **↑** / **↓** | Shift virtual gears |
 | **H** / **E** | Trainer difficulty 10 % harder / easier |
-| **I** / **L** | [Workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts) intensity 5 % more / less |
+| **I** / **L** | [Workout](https://github.com/ORQWA/ORQWA/wiki/Workouts) intensity 5 % more / less |
 | **N** | Next step of a structured workout |
 | **M** / **.** / **,** | Music: play/pause, next, previous |
 | **F11** or **Alt** + **Enter** | Full screen |
 
 **Settings** changes the ride while it keeps going: camera, trainer difficulty, descents, time
-of day, weather, the [workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts) and your
-[HUD](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ride-HUD). **Profile** changes your
-[profile](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders#during-a-ride) during the ride, for
+of day, weather, the [workout](https://github.com/ORQWA/ORQWA/wiki/Workouts) and your
+[HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD). **Profile** changes your
+[profile](https://github.com/ORQWA/ORQWA/wiki/Riders#during-a-ride) during the ride, for
 example a forgotten drivetrain, your weight or your FTP. **Devices** shows whether your trainer,
 strap and shifter are connected; **Reconnect devices** looks for those that are not, for
 example a strap that was not found at start. **Finish & save** ends and saves the ride;
 **Abort without saving** discards it. Pausing the ride opens the settings, and going on closes
 them again.
 
-![The ride settings](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/ride-settings.jpg)
+![The ride settings](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride-settings.jpg)
 
 **Trainer difficulty** is the share of the road's gradient you feel (50 % by default, set per
-[rider](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders)). Speed always uses the real gradient.
+[rider](https://github.com/ORQWA/ORQWA/wiki/Riders)). Speed always uses the real gradient.
 
 ### Music
 
 **M**, **.** and **,** control the music app you listen to:
 
-- **macOS**: Spotify if running, otherwise Apple Music. Allow Torqa when macOS asks.
+- **macOS**: Spotify if running, otherwise Apple Music. Allow ORQWA when macOS asks.
 - **Windows**: the active media player.
 - **Linux**: any MPRIS player, via `playerctl`.
 
 ## Virtual gears
 
-On a single-cog drivetrain (such as the Zwift Cog), Torqa gives you **24 virtual gears**,
+On a single-cog drivetrain (such as the Zwift Cog), ORQWA gives you **24 virtual gears**,
 shifted with **↑** and **↓**. New riders start on virtual gears with a 50-tooth chainring
-over a 14-tooth cog; set your own teeth under [Riders](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders). If you ride
+over a 14-tooth cog; set your own teeth under [Riders](https://github.com/ORQWA/ORQWA/wiki/Riders). If you ride
 a **cassette** and shift on the bike, choose it there instead: then there are no virtual gears,
 and a shifter's presses do not shift. Both can also be changed during a ride, on the ride
 settings' **Profile** tab: the ride takes the new drivetrain at once, and your profile keeps it.
@@ -129,7 +129,7 @@ With **Shimano Di2**, the hood buttons can shift too:
 3. Press the pen (✎) beside the shifter's row and choose what each channel does when pressed,
    held or double-pressed: shift, change camera,
    overlay or music, pause and resume the ride, make the trainer difficulty 10 % harder or
-   easier, or, in a [workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts), make it 5 %
+   easier, or, in a [workout](https://github.com/ORQWA/ORQWA/wiki/Workouts), make it 5 %
    harder or easier or skip to its next step.
 
 With a **Zwift Click** (the original single unit with **+** and **−**, sold with the Zwift
@@ -137,20 +137,20 @@ Cog), switch it on, scan and choose it under **Devices**; no Zwift account or ap
 is needed, and nothing has to be unlocked. Out of the box **+** shifts up and **−** down. As
 with a Di2, a press and a hold of each button can be given any of the actions above, behind
 the pen beside the shifter's row; the Click has no double press, so a tap shifts the moment
-you let go. Torqa talks to the unit
+you let go. ORQWA talks to the unit
 directly, so close Zwift and the Zwift Companion app first: the Click takes one connection
 at a time.
 
 With a **Zwift Click v2** (the two pods: a right one with **+**, **Y**, **Z**, **A** and
 **B**, a left one with **−** and four arrows), press a button on each pod to wake them, scan
-and choose **Zwift Click v2**: Torqa connects both pods as one shifter. **+** shifts up and
+and choose **Zwift Click v2**: ORQWA connects both pods as one shifter. **+** shifts up and
 **−** down out of the box; each of the ten buttons can be given an action for a press and a
 hold. Two things to know:
 
 - Zwift may lock the **left pod** to its own app: riders of other apps report that it only
-  sends its buttons within about a day of a Zwift session. The pods Torqa was checked on
+  sends its buttons within about a day of a Zwift session. The pods ORQWA was checked on
   worked without one. If **−** and the arrows do nothing, log in to Zwift (a free account will
-  do), connect the Click there, wait a few seconds, close Zwift fully, then ride in Torqa. The
+  do), connect the Click there, wait a few seconds, close Zwift fully, then ride in ORQWA. The
   **right pod** is never locked: give **B** (or any lettered button) "shift down" and you can
   ride without Zwift at all.
 - The Click v2 driver was checked on one pair. If yours behaves differently, please open an
@@ -169,19 +169,19 @@ Workouts in ERG mode hold their power in any gear.
 No Di2 or Click? A phone or tablet can shift, in its browser, with nothing to install:
 
 1. Under **Devices**, turn on **Shift from a phone or tablet** in the **Remote** row.
-   Torqa shows a QR code and an address.
+   ORQWA shows a QR code and an address.
 2. On a phone or tablet on the **same Wi-Fi** as the computer, scan the code with the camera,
    or type the address into the browser. Bookmark the page or add it to the home screen, and
    it keeps working: the address stays the same.
-3. The first time, macOS or Windows asks whether Torqa may accept incoming connections:
+3. The first time, macOS or Windows asks whether ORQWA may accept incoming connections:
    allow it, or the phone or tablet cannot reach it.
 
-![The remote's code and address under Devices](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/devices-remote.png)
+![The remote's code and address under Devices](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/devices-remote.png)
 
 The page has ten buttons below your gear: two big ones and a grid of eight. Out of the box,
 the big ones are **Shift up** and **Shift down**. The others pause and resume the ride,
 change camera, make the trainer difficulty 10 % harder or easier on a course, make a
-[workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts) 5 % harder or easier or
+[workout](https://github.com/ORQWA/ORQWA/wiki/Workouts) 5 % harder or easier or
 skip to its next step, and play or pause the [music](#music). A button acts the moment your
 finger lands. Every button you gave an action stays on the page at all times, so its layout
 is the same on a course and in a workout. A button that does nothing in the ride under way is
@@ -194,14 +194,14 @@ stand beside the others.
 Press the pen (✎) beside the **Remote** row to give each button what you like, as with a
 shifter: any of the actions a Di2's or a Click's buttons can have, or nothing, which takes
 the button off the page. The page shows the change at once. The buttons are each
-[rider's](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders) own and are kept with
+[rider's](https://github.com/ORQWA/ORQWA/wiki/Riders) own and are kept with
 their shifters' buttons; the remote has presses only, no holds.
 
-![What the remote's buttons do](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/devices-remote-buttons.png)
+![What the remote's buttons do](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/devices-remote-buttons.png)
 
 Between rides, the page turns into a **TV remote**: arrows round **OK**, with **Back** below.
-They go through Torqa's screens as the keyboard's arrows, Enter and Escape do, and a blue ring
-on Torqa's screen shows where you are. Pick the **Courses** or **Workouts** tab, move to a
+They go through ORQWA's screens as the keyboard's arrows, Enter and Escape do, and a blue ring
+on ORQWA's screen shows where you are. Pick the **Courses** or **Workouts** tab, move to a
 course and press OK to open it, then OK on **Ride**; or choose a workout and **Start** it. The
 first arrow on a screen goes straight to its main button, such as **Ride**. Hold an arrow to
 keep moving. **Back** closes a dialog, or goes from a course back to the gallery and from a
@@ -212,7 +212,7 @@ until its red bar is full, to end and save the ride, as the ride settings' **Fin
 does. A tap only tells you to hold it, so a stray touch never ends your ride. You can also give
 **Finish & save** to a Di2's or a Click's button, say a hold.
 
-![The remote's page: the pad between rides, the ride's buttons and Finish & save during one](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/remote-pages.png)
+![The remote's page: the pad between rides, the ride's buttons and Finish & save during one](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/remote-pages.png)
 
 The **Remote** row shows **Waiting for a phone or tablet…** while none has the page open, and
 **Connected** once one has. During a ride you see when it connects or drops.
@@ -228,7 +228,7 @@ The **Code** button beside the row shows the code and address again. There you c
 
 - **New address**: phones and tablets with the old address can no longer control the ride,
   and their page says so. Scan the new code on those you still want to use.
-- **Port**: 8571 unless you change it. Change it if Torqa says another program uses the port.
+- **Port**: 8571 unless you change it. Change it if ORQWA says another program uses the port.
 
 The remote is off until you turn it on, and it is this computer's: on, off, its port and its
 address stay with the computer, whichever rider rides. Nothing of it goes to the internet. Only
@@ -242,7 +242,7 @@ nicer to shift with if you have one.
 
 ## The 3D world
 
-Torqa builds a realistic world around the route from real terrain and OpenStreetMap: roads,
+ORQWA builds a realistic world around the route from real terrain and OpenStreetMap: roads,
 bridges, tunnels, rivers, forests and buildings. Buildings get a style from where they stand —
 churches, chalets, farmhouses, apartment blocks, shops with awnings — and palms grow in the
 subtropics. Along the road stand guard rails where the ground falls away, white delineator
@@ -253,10 +253,10 @@ lines on wooden poles. Signs
 name each village where you ride into it and warn of hairpins and steep stretches ahead. Mornings bring valley fog; rain darkens the roads and leaves
 puddles.
 
-Every model is shown in the [art gallery](https://github.com/Torqa-Indoor-Cycling/Torqa/blob/main/art/README.md#gallery).
+Every model is shown in the [art gallery](https://github.com/ORQWA/ORQWA/blob/main/art/README.md#gallery).
 
 How much of it is drawn, and in how much detail, is set for each computer in the
-[settings](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings#graphics-and-full-screen).
+[settings](https://github.com/ORQWA/ORQWA/wiki/Settings#graphics-and-full-screen).
 
 ## Trying courses with the fake trainer
 

@@ -1,11 +1,11 @@
 # Settings
 
-The cog at the top right of the start page opens the settings: **Graphics** for how Torqa
+The cog at the top right of the start page opens the settings: **Graphics** for how ORQWA
 looks on this computer, **Courses** for keeping them ready to ride, and **About** for which
-Torqa you have and its licences. Changes apply as you make them; **Done** closes the settings.
+ORQWA you have and its licences. Changes apply as you make them; **Done** closes the settings.
 
-Riders, zones, language and the HUD are each rider's own, in [Rider settings](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders);
-during a ride, the ride bar's cog opens the [ride settings](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#during-a-ride).
+Riders, zones, language and the HUD are each rider's own, in [Rider settings](https://github.com/ORQWA/ORQWA/wiki/Riders);
+during a ride, the ride bar's cog opens the [ride settings](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#during-a-ride).
 
 ## Graphics and full screen
 
@@ -35,34 +35,34 @@ preset has it; **All details as the preset** sets them all back:
 | Frame rate limit | Unlimited, 30–144 fps |
 | V-Sync | Off, On: no tearing, at most the screen's refresh rate |
 
-If a ride stays well below 60 fps, Torqa suggests a lower preset. **Full screen** (or **F11**
+If a ride stays well below 60 fps, ORQWA suggests a lower preset. **Full screen** (or **F11**
 on any page) is remembered for next time. All of these stay with this computer, even when your riders
-and rides [follow you to another one](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders#where-the-data-lives).
+and rides [follow you to another one](https://github.com/ORQWA/ORQWA/wiki/Riders#where-the-data-lives).
 
 Text and buttons are as large as your system draws its own on that screen: set by the display
 scaling on Windows and the resolution (Larger Text … More Space) on macOS; on Linux under X11,
-which has no such setting, Torqa picks a size from the screen. Resizing the window does not
+which has no such setting, ORQWA picks a size from the screen. Resizing the window does not
 make them larger or smaller: a smaller window rearranges the pages to fit, down to 1024 × 640,
 and a larger one or full screen shows more. Only the
-[overlay](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Overlay) grows and shrinks with its
+[overlay](https://github.com/ORQWA/ORQWA/wiki/Overlay) grows and shrinks with its
 window.
 
-![The settings: graphics](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/settings-graphics.png)
+![The settings: graphics](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/settings-graphics.png)
 
 ## Courses
 
-Before a ride, Torqa builds the course's 3D world from its file: a few seconds for a short
+Before a ride, ORQWA builds the course's 3D world from its file: a few seconds for a short
 climb, half a minute or more for a long course. **Keep courses ready to ride** keeps each
 course's world on this computer once built, when you first ride the course or prepare it from a
 GPX file. Pressing **Ride** on it again then starts within a second or two.
 
 A kept world takes about 10 MB per kilometre of route, around 1 GB for a 100 km course, so this
 is off until you turn it on; the tab tells how much room the kept worlds take. They stay in
-Torqa's cache folder, never in the course file, which stays as small to share, nor with your
+ORQWA's cache folder, never in the course file, which stays as small to share, nor with your
 riders and rides in a synced folder. Turned on with a course open, that course is kept at
 once.
 
-Kept worlds stay when you update Torqa. If an update changes how worlds look, a course with a
+Kept worlds stay when you update ORQWA. If an update changes how worlds look, a course with a
 kept world shows **Regenerate world** on its page: it builds the world with the new version and
 keeps it in place of the old one. Until you press it, the course rides at once in the world
 kept before. Now and then an update cannot use the kept worlds at all; then each course is
@@ -71,38 +71,38 @@ built again on its next ride and kept as before.
 A kept world goes when you delete its course, also on another computer sharing your courses,
 and they all go when you turn this off.
 
-![The settings: courses](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/settings-courses.png)
+![The settings: courses](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/settings-courses.png)
 
 ## About
 
-**About** shows Torqa's version and the commit it is built from. **Copy** puts both on the
+**About** shows ORQWA's version and the commit it is built from. **Copy** puts both on the
 clipboard, with Godot's version and your system's, ready for a
-[bug report](https://github.com/Torqa-Indoor-Cycling/Torqa/issues).
+[bug report](https://github.com/ORQWA/ORQWA/issues).
 
 ### Updates
 
-Torqa looks for a newer version each time it starts, never during a ride. If there is one, it
+ORQWA looks for a newer version each time it starts, never during a ride. If there is one, it
 tells you on the start page, or once your ride is over:
 
-- **On Windows**, **Update now** downloads the installer, closes Torqa, installs the new
-  version and starts it again. Windows asks for permission, as Torqa is installed for all users.
+- **On Windows**, **Update now** downloads the installer, closes ORQWA, installs the new
+  version and starts it again. Windows asks for permission, as ORQWA is installed for all users.
   Your rides and settings stay as they are.
 - **On macOS, Linux and Android**, **Open the release page** shows the new version to download.
-- **What's new** opens the release notes; **Later** asks again the next time Torqa starts.
+- **What's new** opens the release notes; **Later** asks again the next time ORQWA starts.
 
-**Look for updates when Torqa starts** turns this off for this computer; **Check for updates**
+**Look for updates when ORQWA starts** turns this off for this computer; **Check for updates**
 looks right away. Builds started from the Godot editor never look on their own.
 
-Torqa is free software under the GNU General Public License, version 3, with its source code
-on [GitHub](https://github.com/Torqa-Indoor-Cycling/Torqa). The list below shows the licence of
+ORQWA is free software under the GNU General Public License, version 3, with its source code
+on [GitHub](https://github.com/ORQWA/ORQWA). The list below shows the licence of
 each part of the app with its full text:
 
 | Part | What it covers |
 |---|---|
-| Torqa | Torqa itself (GPL-3.0) |
+| ORQWA | ORQWA itself (GPL-3.0) |
 | Godot Engine | The engine the app runs on, and the libraries it includes |
-| FFmpeg | The libraries that read [course videos](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Video-courses) (LGPL 2.1 or later) |
-| Rust libraries | Every library built into Torqa's core, under its licence |
+| FFmpeg | The libraries that read [course videos](https://github.com/ORQWA/ORQWA/wiki/Video-courses) (LGPL 2.1 or later) |
+| Rust libraries | Every library built into ORQWA's core, under its licence |
 | Models and data | The riders' bodies, the map and terrain data, country codes |
 
-![The settings: about](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/settings-about.png)
+![The settings: about](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/settings-about.png)

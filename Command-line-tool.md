@@ -6,8 +6,8 @@ sensors.
 ## Install
 
 Download the `orqwa-cli` archive for your system from
-[Releases](https://github.com/Torqa-Indoor-Cycling/Torqa/releases) and unpack it. Between
-releases, use a successful [CI run on main](https://github.com/Torqa-Indoor-Cycling/Torqa/actions/workflows/ci.yml?query=branch%3Amain)
+[Releases](https://github.com/ORQWA/ORQWA/releases) and unpack it. Between
+releases, use a successful [CI run on main](https://github.com/ORQWA/ORQWA/actions/workflows/ci.yml?query=branch%3Amain)
 (sign in to download workflow artifacts):
 
 | System | Download | Notes |
@@ -139,7 +139,7 @@ only work on gradients.
 ./orqwa-cli video my-ride.mp4
 ```
 
-Tells you whether a [video course](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Video-courses) keeps up
+Tells you whether a [video course](https://github.com/ORQWA/ORQWA/wiki/Video-courses) keeps up
 on this computer.
 
 ## Sample rides
@@ -149,7 +149,7 @@ on this computer.
 ```
 
 Fills the active rider's history with made-up rides, e.g. to try the
-[Analysis](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Analysis) tab. Delete them afterwards.
+[Analysis](https://github.com/ORQWA/ORQWA/wiki/Analysis) tab. Delete them afterwards.
 
 Set `RUST_LOG=debug` for protocol details. If the trainer drops out, the CLI reconnects by
 itself.
