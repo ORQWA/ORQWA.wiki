@@ -119,7 +119,8 @@ fixed.
 
 After **Ride**, Torqa builds the course's 3D world, which takes half a minute or more for
 a long course; with [Keep courses ready to ride](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings#courses)
-on, a course you have ridden before starts at once.
+on, a course you have ridden before starts at once. **Regenerate world** shows when the kept
+world comes from a Torqa that built worlds differently: press it for the new look.
 
 **Time at 75 % FTP** estimates how long the course takes you at a steady endurance pace.
 

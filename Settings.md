@@ -62,9 +62,14 @@ Torqa's cache folder, never in the course file, which stays as small to share, n
 riders and rides in a synced folder. Turned on with a course open, that course is kept at
 once.
 
+Kept worlds stay when you update Torqa. If an update changes how worlds look, a course with a
+kept world shows **Regenerate world** on its page: it builds the world with the new version and
+keeps it in place of the old one. Until you press it, the course rides at once in the world
+kept before. Now and then an update cannot use the kept worlds at all; then each course is
+built again on its next ride and kept as before.
+
 A kept world goes when you delete its course, also on another computer sharing your courses,
-and they all go when you turn this off. After an update Torqa builds each course once more, as
-the new version may build worlds differently, and keeps that world instead.
+and they all go when you turn this off.
 
 ![The settings: courses](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/settings-courses.png)
 
