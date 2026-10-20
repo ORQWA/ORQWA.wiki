@@ -1,8 +1,8 @@
 # Settings
 
 The cog at the top right of the start page opens the settings: **Graphics** for how Torqa
-looks on this computer, and **About** for which Torqa you have and its licences. Changes apply
-as you make them; **Done** closes the settings.
+looks on this computer, **Courses** for keeping them ready to ride, and **About** for which
+Torqa you have and its licences. Changes apply as you make them; **Done** closes the settings.
 
 Riders, zones, language and the HUD are each rider's own, in [Rider settings](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Riders);
 during a ride, the ride bar's cog opens the [ride settings](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#during-a-ride).
@@ -48,6 +48,25 @@ and a larger one or full screen shows more. Only the
 window.
 
 ![The settings: graphics](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/settings-graphics.png)
+
+## Courses
+
+Before a ride, Torqa builds the course's 3D world from its file: a few seconds for a short
+climb, half a minute or more for a long course. **Keep courses ready to ride** keeps each
+course's world on this computer once built, when you first ride the course or prepare it from a
+GPX file. Pressing **Ride** on it again then starts within a second or two.
+
+A kept world takes about 10 MB per kilometre of route, around 1 GB for a 100 km course, so this
+is off until you turn it on; the tab tells how much room the kept worlds take. They stay in
+Torqa's cache folder, never in the course file, which stays as small to share, nor with your
+riders and rides in a synced folder. Turned on with a course open, that course is kept at
+once.
+
+A kept world goes when you delete its course, also on another computer sharing your courses,
+and they all go when you turn this off. After an update Torqa builds each course once more, as
+the new version may build worlds differently, and keeps that world instead.
+
+![The settings: courses](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/settings-courses.png)
 
 ## About
 

@@ -50,8 +50,8 @@ Open-source · Free · <a href="https://github.com/Torqa-Indoor-Cycling/Torqa/wi
   </tr>
 </table>
 
-Graphics, full screen, Torqa's version and its licences are in the
-[settings](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings), behind the cog at the top right.
+Graphics, full screen, keeping courses ready to ride, Torqa's version and its licences are in
+the [settings](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings), behind the cog at the top right.
 
 For testers: the [command-line tool](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Command-line-tool) rides a trainer without the app.
 

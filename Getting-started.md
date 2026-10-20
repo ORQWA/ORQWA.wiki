@@ -117,6 +117,10 @@ your best times and the estimate below; **Ride** is ready once it stops. If the 
 be opened, e.g. its video is missing, the reason shows there instead: open it again once it is
 fixed.
 
+After **Ride**, Torqa builds the course's 3D world, which takes half a minute or more for
+a long course; with [Keep courses ready to ride](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings#courses)
+on, a course you have ridden before starts at once.
+
 **Time at 75 % FTP** estimates how long the course takes you at a steady endurance pace.
 
 The pencil beside the name renames the course or adds a video; the bin deletes it (your rides
