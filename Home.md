@@ -20,12 +20,14 @@ This wiki helps you get set up, find your first course and make the most of your
 
 ## Your first ride
 
-1. **[Download ORQWA](https://github.com/ORQWA/ORQWA/releases)** for macOS, Windows or Linux, then follow the [installation guide](https://github.com/ORQWA/ORQWA/wiki/Getting-started#install).
+1. **[Download ORQWA](https://github.com/ORQWA/ORQWA/releases)** for macOS, Windows, Linux or Android, then follow the [installation guide](https://github.com/ORQWA/ORQWA/wiki/Getting-started#install).
 2. **[Connect your trainer](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#devices)** under *Devices*.
 3. **[Set up your rider](https://github.com/ORQWA/ORQWA/wiki/Riders)**: weight, FTP, maximum heart rate.
 4. **[Ride the sample course](https://github.com/ORQWA/ORQWA/wiki/Courses#the-sample-course)**, or [import a GPX route](https://github.com/ORQWA/ORQWA/wiki/Courses#import-a-course) or a [ride video](https://github.com/ORQWA/ORQWA/wiki/Video-courses), then press **Ride**.
 
 ## Why ORQWA?
+
+Updating from Torqa 0.5.0? [Your riders, rides and courses move with you to ORQWA 0.5.1](https://github.com/ORQWA/ORQWA/wiki/Getting-started#coming-from-torqa).
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/cycling-orca.png" alt="A sweaty orca cycling above an alpine lake, with the caption ORQWARD" width="420">

@@ -23,5 +23,6 @@
 **🛠 More**
 - [Settings and About](https://github.com/ORQWA/ORQWA/wiki/Settings)
 - [Download ORQWA](https://github.com/ORQWA/ORQWA/releases)
+- [Updating from Torqa](https://github.com/ORQWA/ORQWA/wiki/Getting-started#coming-from-torqa)
 - [Language and error details](https://github.com/ORQWA/ORQWA/wiki/Riders#language-and-error-details)
 - [Command-line tool](https://github.com/ORQWA/ORQWA/wiki/Command-line-tool)

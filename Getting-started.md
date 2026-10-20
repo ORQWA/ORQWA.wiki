@@ -28,7 +28,7 @@ Linux builds need glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+, Fedora 36+).
 
 ### Coming from Torqa
 
-ORQWA was called Torqa up to version 0.5.0. At its first start ORQWA moves Torqa's riders,
+From version **0.5.1**, Torqa is named **ORQWA**. At its first start ORQWA moves Torqa's riders,
 rides, courses and settings into its own folders, so you find everything as you left it.
 
 - **Windows:** the ORQWA installer replaces Torqa, and Torqa's **Update now** installs it.
