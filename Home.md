@@ -27,12 +27,12 @@ This wiki helps you get set up, find your first course and make the most of your
 
 ## Why ORQWA?
 
-We know it sounds a little **orqward**, but unfortunately **Torqa was already taken**.
-So we went with **orca + torque + watt = ORQWA**. Meet our cycling orca: all flippers, no excuses.
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/cycling-orca.png" alt="A sweaty orca cycling above an alpine lake, with the caption ORQWARD" width="420">
 </p>
+
+We know it sounds a little **orqward**, and we had a catchier name *Torqa* earlier, but unfortunately we found it was already taken for a similar app.
+So we went with **orca + torque + watt = ORQWA**.
 
 ## Guides
 
