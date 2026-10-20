@@ -26,7 +26,7 @@ unfolded card lists them all.
 | Language | The computer's, or one you choose |
 | Rider on the bike | A female or male rider in cycling kit in the 3D world; they stand up on the pedals on steep climbs when you push and in sprints |
 | Ride map | The minimap during rides: colored, or dark like the course cards |
-| Drivetrain | A cassette, or a single cog with [virtual gears](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#virtual-gears) |
+| Drivetrain | A single cog with [virtual gears](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#virtual-gears) (the default for new riders), or a cassette |
 | Chainring, cog | With a single cog: the teeth of your chainring and of the cog on the trainer |
 | HUD | The figures on the ride screen, the default or your own (see [Ride HUD](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ride-HUD)) |
 
@@ -47,6 +47,21 @@ heart-rate workouts all follow your zones.
 | 7 Neuromuscular | above | | |
 
 ![Rider settings: the zones](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/zones.png)
+
+## During a ride
+
+The ride settings' **Profile** tab has the same settings and zones, without the name and the
+trainer difficulty rides start with (the ride's own is on the **Ride** tab). Pausing the ride
+opens the settings. Every change is kept in your profile and the ride follows it at once:
+
+- **Weight** and **bike weight**: how fast you climb and roll from here on.
+- **Drivetrain**, **chainring** and **cog**: the [virtual gears](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Devices-and-riding#virtual-gears).
+- **FTP**: the powers of a structured [workout](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Workouts),
+  from the step you are in; an FTP test keeps the FTP it started with.
+- **Zones**: the HUD's colors and a heart-rate zone you hold.
+- **Units**, **language**, **rider on the bike** and **ride map**: the ride screen.
+
+![The ride settings' Profile tab](https://raw.githubusercontent.com/Torqa-Indoor-Cycling/Torqa/main/docs/images/app/ride-profile.png)
 
 ## Where the data lives
 
