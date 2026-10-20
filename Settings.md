@@ -87,7 +87,7 @@ tells you on the start page, or once your ride is over:
 - **On Windows**, **Update now** downloads the installer, closes Torqa, installs the new
   version and starts it again. Windows asks for permission, as Torqa is installed for all users.
   Your rides and settings stay as they are.
-- **On macOS and Linux**, **Open the release page** shows the new version to download.
+- **On macOS, Linux and Android**, **Open the release page** shows the new version to download.
 - **What's new** opens the release notes; **Later** asks again the next time Torqa starts.
 
 **Look for updates when Torqa starts** turns this off for this computer; **Check for updates**

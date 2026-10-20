@@ -14,6 +14,7 @@ to download them. Between releases, builds are also available from the
 | macOS (Apple silicon) | `Torqa-macos-arm64.zip` | — |
 | Windows | `Torqa-windows-x86_64.msi` (installer) or `Torqa-windows-x86_64.zip` | `Torqa.exe` and `torqa_gd.dll`, if you use the zip |
 | Linux (x86_64, arm64) | `Torqa-linux-<arch>.tar.gz` | `Torqa.<arch>` and `libtorqa_gd.so` |
+| Android tablets (64-bit, Android 7+) | `Torqa-android-arm64.apk` | — |
 
 On **Windows**, the installer is the easy way: open `Torqa-windows-x86_64.msi`, allow it to
 make changes, and Torqa is in Program Files with an entry in the Start menu. Remove it like
@@ -24,6 +25,29 @@ installing a newer `.msi` over it by hand works too. Your rides, riders and sett
 `%LOCALAPPDATA%`), so installing, updating or uninstalling never touches them.
 
 Linux builds need glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+, Fedora 36+).
+
+### On an Android tablet
+
+Torqa runs on Android tablets beside the trainer (phones too, with the Low graphics preset it
+starts with). It is not in the Play Store: download `Torqa-android-arm64.apk` from the
+[Releases page](https://github.com/Torqa-Indoor-Cycling/Torqa/releases) on the tablet and open
+it.
+
+- **Installing:** Android asks you to allow your browser (or file manager) to
+  **install unknown apps**; allow it, go back and tap **Install**. Google Play Protect may warn
+  about an app it does not know: tap **More details → Install anyway**.
+- **Bluetooth:** at the first start Torqa asks for **Nearby devices**, to find and connect your
+  trainer and sensors. Before Android 12, Android calls that permission **Location**; Torqa
+  never reads your location.
+- **Updating:** Torqa tells you when a newer version is out
+  ([Settings → About](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Settings#updates)).
+  Download the newer `.apk` and open it: it installs over the old one and keeps your rides.
+- **Uninstalling removes your rides, riders and courses with the app**, as Android deletes an
+  app's own storage. Export the rides you want to keep from the
+  [history](https://github.com/Torqa-Indoor-Cycling/Torqa/wiki/Ride-history) first.
+
+Builds from the CI runs are signed differently from the releases: to switch between the two,
+uninstall first.
 
 ### Opening it the first time
 

@@ -19,3 +19,18 @@ window below.
 **Limits:** it stays on top of normal windows, but not of full-screen apps — use a maximised
 browser window rather than full-screen video. The 3D world is paused while the overlay shows.
 On Wayland (Linux), staying on top depends on the compositor.
+
+## On Android
+
+On an Android tablet the overlay is **picture-in-picture**: Torqa becomes a small window of your
+figures on top of other apps, as a video app does. Android looks after that window:
+
+| To… | Do this |
+|---|---|
+| Open it | **Overlay** button during a ride |
+| Go back | Tap the window, then Android's full-screen button |
+| Move it | Drag it |
+| Resize it | Pinch it, or drag its edge |
+
+There is no top bar: Android keeps taps on the window for its own buttons. Pause from the full
+view.
