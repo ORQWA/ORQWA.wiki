@@ -43,6 +43,23 @@ the ride's controls.
 
 ![What a scan found](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/devices-found.png)
 
+### Supported trainers
+
+ORQWA connects to **Bluetooth FTMS** trainers and to the **Tacx FE-C over Bluetooth**
+service used by the **NEO 2 Smart**. Both support slope simulation, ERG target power and
+resistance, with the same trainer row and automatic reconnection. No ANT+ dongle is needed.
+If a trainer offers both protocols, ORQWA uses FTMS automatically.
+
+For a NEO 2 Smart, close Tacx Training, Zwift and any other app connected to the trainer,
+pedal to wake it, then press **Search** beside **Trainer**. Select it there rather than as
+a power meter. Check that watts and cadence appear beside **Connected**, then try a short
+ride and an ERG workout.
+
+**NEO 2 Smart hardware verification is pending.** Its driver is tested against the documented
+protocol, but has not yet been tried on the trainer. Other Tacx models offering the same
+Bluetooth service may work too; individual models and firmware versions are unverified.
+Native ANT+ connections, Tacx road feel and calibration are not supported.
+
 ### Power meter
 
 Power pedals (such as Favero Assioma), crank and spider power meters work over Bluetooth
