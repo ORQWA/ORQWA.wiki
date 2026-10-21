@@ -31,12 +31,17 @@ one disconnects nothing.
 
 Device not found? Pedal to wake the trainer or put on the strap, make sure no other app is
 connected to it, then search again. **Scan for all devices** below the rows looks for every
-kind at once. **Fake trainer** rides a simulation without hardware.
+kind at once. Click or tap the blue **Found … device(s)** beside it to see what the scan
+found: each device's name and signal under its row, say *Heart rate · Polar H9 · -62 dBm*;
+the nearer the device, the closer its signal is to 0. **Fake trainer** rides a simulation
+without hardware.
 
 The last row, **Remote**, turns a phone or tablet into a [remote](#remote) for shifting and
 the ride's controls.
 
 ![The Devices tab](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/devices.png)
+
+![What a scan found](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/devices-found.png)
 
 ### Power meter
 
