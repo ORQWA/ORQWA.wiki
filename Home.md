@@ -68,7 +68,7 @@ Graphics, full screen, keeping courses ready to ride, ORQWA's version and its li
 the [settings](https://github.com/ORQWA/ORQWA/wiki/Settings), behind the cog at the top right.
 Read about the [3D world, forests and ferns](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#the-3d-world).
 Tune [tree density and distance separately in Graphics](https://github.com/ORQWA/ORQWA/wiki/Settings#trees-and-forests)
-for this computer.
+for this computer; distant trees automatically use simpler detail to reduce rendering cost.
 Explore the [city ground, sidewalks, benches and building surroundings](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets).
 Browse the [screenshot gallery](https://github.com/ORQWA/ORQWA/blob/main/docs/screenshots.md)
 for current app screens, workouts, cities, woodland and mountain routes.

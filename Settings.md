@@ -39,6 +39,13 @@ using the shares above. **View distance** controls their distance independently.
 keep Ultra graphics and choose Low tree density to try fewer trees with the same effects.
 **All details as the preset** returns Tree density to Auto.
 
+Tree detail also adjusts automatically with distance and the size of the tree on screen.
+Nearby trees retain their full detail; farther trees and their shadows use simpler forms
+while keeping the forest's chosen population. This works on kept worlds without regeneration
+and needs no extra setting.
+
+![Dense woodland with automatic distant tree detail](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/views/forest-lod-drone.jpg)
+
 For best performance on a weaker computer,
 choose Low and leave details on Auto.
 
