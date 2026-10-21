@@ -6,6 +6,7 @@
 - [Courses](https://github.com/ORQWA/ORQWA/wiki/Courses)
 - [Video courses](https://github.com/ORQWA/ORQWA/wiki/Video-courses)
 - [Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding)
+- [Music controls](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#music)
 - [3D world, forests and ferns](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#the-3d-world)
 - [Cities, streets and benches](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets)
 - [Remote for phone or tablet](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#remote)

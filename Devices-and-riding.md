@@ -107,9 +107,21 @@ them again.
 
 **M**, **.** and **,** control the music app you listen to:
 
-- **macOS**: Spotify if running, otherwise Apple Music. Allow ORQWA when macOS asks.
-- **Windows**: the active media player.
-- **Linux**: any MPRIS player, via `playerctl`.
+- **macOS**: open Spotify or Apple Music first. Spotify takes priority when both are running;
+  Apple Music works on its own without Spotify installed. Allow ORQWA to control the player
+  when macOS asks. If you denied permission, enable the player under **System Settings →
+  Privacy & Security → Automation → ORQWA**.
+- **Windows**: the player that handles your keyboard's media keys, such as Spotify or a
+  browser tab with media controls. Start playback there first; a tab that does not respond
+  to your keyboard's media keys will not respond to ORQWA's music controls either.
+- **Linux**: any MPRIS player, with `playerctl` installed through your distribution's
+  package manager.
+
+Keep ORQWA focused while pressing these keys. If no player responds, check that it is open
+and inspect [Technical details](https://github.com/ORQWA/ORQWA/wiki/Riders#language-and-error-details)
+for a missing helper or denied permission. On Windows a key can be sent successfully even
+when no player handles it. Music control is not supported on Android; use the player's own
+controls there.
 
 ## Virtual gears
 
