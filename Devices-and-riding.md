@@ -128,6 +128,32 @@ for a missing helper or denied permission. On Windows a key can be sent successf
 when no player handles it. Music control is not supported on Android; use the player's own
 controls there.
 
+#### Linux setup and troubleshooting
+
+Install `playerctl` once through your distribution's package manager:
+
+| Distribution | Command |
+|---|---|
+| Ubuntu, Debian, Mint | `sudo apt install playerctl` |
+| Fedora | `sudo dnf install playerctl` |
+| Arch, Manjaro | `sudo pacman -S playerctl` |
+
+Open a player such as Spotify or VLC in the same Linux desktop session as ORQWA, load a
+track and start playback. For **next** and **previous**, use a playlist with at least two
+tracks. Then switch back to ORQWA and use **M**, **.** and **,**.
+
+If control fails, run `playerctl --list-all` in a terminal in that desktop session, as your
+normal user. It lists the players available to control. The errors mean different things:
+
+- **No such file or directory** mentioning `playerctl`: the helper is missing; install it
+  with the command above.
+- **No players found**: no compatible player is visible in this Linux session. Open the
+  player there and start playback; a player running on the host outside a Linux VM or
+  container is in a different session.
+- **No player could handle this command**: the player may have no media loaded or may not
+  support that action. An empty VLC window needs a track loaded first; next and previous
+  also need tracks to move between.
+
 ## Virtual gears
 
 On a single-cog drivetrain (such as the Zwift Cog), ORQWA gives you **24 virtual gears**,
