@@ -33,8 +33,13 @@ them:
 | Ultra | all | 3,240 m |
 
 Changing quality applies from the next ride, including on a course already open or with a
-kept world. It needs no regeneration. **View distance** below can change tree distance while
-the amount of trees still follows the preset. For best performance on a weaker computer,
+kept world. It needs no regeneration. **Tree density** below sets the amount of trees apart
+from the preset: **Auto** follows it, or choose **Low**, **Medium**, **High** or **Ultra**
+using the shares above. **View distance** controls their distance independently. For example,
+keep Ultra graphics and choose Low tree density to try fewer trees with the same effects.
+**All details as the preset** returns Tree density to Auto.
+
+For best performance on a weaker computer,
 choose Low and leave details on Auto.
 
 | Low | Ultra |
@@ -53,6 +58,7 @@ preset has it; **All details as the preset** sets them all back:
 | Reflections on water | Off, On: water mirrors the land, not only the sky |
 | Bloom | Off, On: a soft glow round bright light |
 | View distance | Low, Medium, High, Ultra: also how far trees are drawn |
+| Tree density | Low, Medium, High, Ultra: how many trees, independently of distance |
 | Grass | Off, Near, Medium, Far |
 | Anti-aliasing | Off, FXAA, MSAA 2×, MSAA 4×: smoother edges |
 | Render scale | 50–100 %: below 100 % draws the world smaller and scales it up, for speed |

@@ -256,7 +256,8 @@ puddles.
 On Ultra, mapped forests grow densely beside the route and keep a canopy farther away,
 including on steep wooded hillsides. Lower [graphics presets](https://github.com/ORQWA/ORQWA/wiki/Settings#trees-and-forests)
 draw fewer trees and bring their distance closer for smoother riding. Clearings and roads
-stay open. For a course with an older kept world,
+stay open. **Tree density** in Graphics also lets you choose fewer trees while keeping
+the other effects at a higher quality. For a course with an older kept world,
 choose **Regenerate world** on its course page to see the denser trees.
 
 ![Dense woodland beside the Gurten climb, with the road and tracks kept clear](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/forest-gurten-after.jpg)
