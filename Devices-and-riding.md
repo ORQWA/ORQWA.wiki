@@ -265,6 +265,22 @@ buildings and clearings stay open. **Regenerate world** also adds them to an old
 
 ![A fern growing beneath the trees beside the Gurten climb](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/fern-forest.jpg)
 
+### Cities and streets
+
+Dense city blocks have paving between the buildings, and commercial and industrial areas
+have asphalt and service yards. Suburban gardens keep their lawns, and mapped parks, woods
+and other natural areas keep their own ground.
+
+Urban streets have sidewalks and raised curbs, with lowered openings for building access.
+Entrance paths, driveways, shop forecourts and low front-garden walls connect buildings to
+their streets. These surroundings are inferred from map buildings and roads, so an entrance
+or boundary can differ from the real property.
+
+![Urban paving and sidewalks beside the road in Bern](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/urban-street-after.jpg)
+
+The first ride after this update rebuilds an older kept world once to add the new surfaces.
+Your course files stay as they are; following rides can use the newly kept world.
+
 Every model is shown in the [art gallery](https://github.com/ORQWA/ORQWA/blob/main/art/README.md#gallery).
 
 How much of it is drawn, and in how much detail, is set for each computer in the
