@@ -276,10 +276,19 @@ Entrance paths, driveways, shop forecourts and low front-garden walls connect bu
 their streets. These surroundings are inferred from map buildings and roads, so an entrance
 or boundary can differ from the real property.
 
+Wooden benches with bins appear regularly along city sidewalks where there is room. They
+face the road from the outer edge, leaving the walking strip, entrances and junctions open.
+Blocked spots try the other sidewalk or a nearby place on the block. Steep or obstructed
+stretches are skipped, and rural roads, bridges and tunnels get none.
+
+![A wooden bench and bin beside a city sidewalk](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/urban-benches.jpg)
+
 ![Urban paving and sidewalks beside the road in Bern](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/urban-street-after.jpg)
 
 The first ride after this update rebuilds an older kept world once to add the new surfaces.
 Your course files stay as they are; following rides can use the newly kept world.
+If a kept world already has city paving, choose **Regenerate world** on its course page
+to add the more regular benches.
 
 Every model is shown in the [art gallery](https://github.com/ORQWA/ORQWA/blob/main/art/README.md#gallery).
 
