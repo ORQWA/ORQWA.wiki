@@ -6,7 +6,7 @@
 - [Courses](https://github.com/ORQWA/ORQWA/wiki/Courses)
 - [Video courses](https://github.com/ORQWA/ORQWA/wiki/Video-courses)
 - [Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding)
-- [3D world and forests](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#the-3d-world)
+- [3D world, forests and ferns](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#the-3d-world)
 - [Remote for phone or tablet](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#remote)
 - [Ghosts and pacers](https://github.com/ORQWA/ORQWA/wiki/Ghosts-and-pacers)
 

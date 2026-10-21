@@ -259,6 +259,12 @@ choose **Regenerate world** on its course page to see the denser trees.
 
 ![Dense woodland beside the Gurten climb, with the road and tracks kept clear](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/forest-gurten-after.jpg)
 
+Spreading and upright ferns grow in patches on the woodland floor near the road, their
+arching fronds mixing with the bushes. Their sizes and greens vary, and roads, water,
+buildings and clearings stay open. **Regenerate world** also adds them to an older kept world.
+
+![A fern growing beneath the trees beside the Gurten climb](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/fern-forest.jpg)
+
 Every model is shown in the [art gallery](https://github.com/ORQWA/ORQWA/blob/main/art/README.md#gallery).
 
 How much of it is drawn, and in how much detail, is set for each computer in the
