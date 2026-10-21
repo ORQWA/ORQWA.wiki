@@ -87,7 +87,11 @@ tells you on the start page, or once your ride is over:
 - **On Windows**, **Update now** downloads the installer, closes ORQWA, installs the new
   version and starts it again. Windows asks for permission, as ORQWA is installed for all users.
   Your rides and settings stay as they are.
-- **On macOS, Linux and Android**, **Open the release page** shows the new version to download.
+- **On Android**, **Update now** downloads the new version and installs it over ORQWA, which
+  Android then closes; open ORQWA again. The first time, Android asks you to allow ORQWA to
+  **install unknown apps**: allow it and go back. Android may also ask you to confirm the
+  update. Your rides and settings stay as they are.
+- **On macOS and Linux**, **Open the release page** shows the new version to download.
 - **What's new** opens the release notes; **Later** asks again the next time ORQWA starts.
 
 **Look for updates when ORQWA starts** turns this off for this computer; **Check for updates**

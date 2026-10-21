@@ -39,9 +39,11 @@ it.
 - **Bluetooth:** at the first start ORQWA asks for **Nearby devices**, to find and connect your
   trainer and sensors. Before Android 12, Android calls that permission **Location**; ORQWA
   never reads your location.
-- **Updating:** ORQWA tells you when a newer version is out
+- **Updating:** ORQWA tells you when a newer version is out, and **Update now** installs it
   ([Settings → About](https://github.com/ORQWA/ORQWA/wiki/Settings#updates)).
-  Download the newer `.apk` and open it: it installs over the old one and keeps your rides.
+  The first time, Android asks you to allow ORQWA to **install unknown apps**. ORQWA 0.5.1 and
+  older cannot install updates themselves: download the newer `.apk` once and open it; it
+  installs over the old one and keeps your rides.
 - **Uninstalling removes your rides, riders and courses with the app**, as Android deletes an
   app's own storage. Export the rides you want to keep from the
   [history](https://github.com/ORQWA/ORQWA/wiki/Ride-history) first.
@@ -79,7 +81,7 @@ to ride before you import anything. ORQWA goes online only for:
 | Riding a video course in 3D for the first time | Its file holds only the route's data, not the world around it | Ride it along the video |
 | Connecting to and uploading to intervals.icu or Strava | They are online services | Upload later from the history |
 | Opening the Workouts tab with an intervals.icu account | Reads the workouts planned for today on your calendar | The section says so; the library's workouts stay |
-| Starting ORQWA, unless turned off under [Settings → About](https://github.com/ORQWA/ORQWA/wiki/Settings#updates) | Asks GitHub whether a newer version is out; on Windows, **Update now** downloads its installer | ORQWA starts as always and asks again next time |
+| Starting ORQWA, unless turned off under [Settings → About](https://github.com/ORQWA/ORQWA/wiki/Settings#updates) | Asks GitHub whether a newer version is out; on Windows and Android, **Update now** downloads its installer | ORQWA starts as always and asks again next time |
 
 Importing a `.tqc` course file or a workout file needs no internet. Map and terrain requests
 reveal only the area of the route; ORQWA has no account, server or tracking of its own.
@@ -94,7 +96,7 @@ These are all the servers ORQWA contacts, e.g. to allow them in a firewall:
 | `intervals.icu` | Uploads and today's planned workouts, once connected |
 | `www.strava.com` | Uploads, once connected; logging in opens it in your browser |
 | `api.github.com` | Whether a newer version of ORQWA is out |
-| `github.com`, `release-assets.githubusercontent.com` | The new version's installer, when you choose **Update now** (Windows) |
+| `github.com`, `release-assets.githubusercontent.com` | The new version's installer, when you choose **Update now** (Windows, Android) |
 
 While you log in to Strava, ORQWA briefly listens on `127.0.0.1` (your own computer only) for the
 browser to hand back the login.
