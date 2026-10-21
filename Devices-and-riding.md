@@ -253,6 +253,12 @@ lines on wooden poles. Signs
 name each village where you ride into it and warn of hairpins and steep stretches ahead. Mornings bring valley fog; rain darkens the roads and leaves
 puddles.
 
+Mapped forests grow densely beside the route and keep a canopy farther away, including on
+steep wooded hillsides. Clearings and roads stay open. For a course with an older kept world,
+choose **Regenerate world** on its course page to see the denser trees.
+
+![Dense woodland beside the Gurten climb, with the road and tracks kept clear](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/forest-gurten-after.jpg)
+
 Every model is shown in the [art gallery](https://github.com/ORQWA/ORQWA/blob/main/art/README.md#gallery).
 
 How much of it is drawn, and in how much detail, is set for each computer in the

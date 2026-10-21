@@ -66,6 +66,7 @@ We know it sounds a little **orqward**. We originally called it **Torqa**, but w
 
 Graphics, full screen, keeping courses ready to ride, ORQWA's version and its licences are in
 the [settings](https://github.com/ORQWA/ORQWA/wiki/Settings), behind the cog at the top right.
+Read about the [3D world and its forests](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#the-3d-world).
 
 For testers: the [command-line tool](https://github.com/ORQWA/ORQWA/wiki/Command-line-tool) rides a trainer without the app.
 
