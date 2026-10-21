@@ -23,6 +23,7 @@
 - [Uploading rides](https://github.com/ORQWA/ORQWA/wiki/Uploading-rides)
 
 **🛠 More**
+- [Screenshot gallery](https://github.com/ORQWA/ORQWA/blob/main/docs/screenshots.md)
 - [Settings and About](https://github.com/ORQWA/ORQWA/wiki/Settings)
 - [Download ORQWA](https://github.com/ORQWA/ORQWA/releases)
 - [Language and error details](https://github.com/ORQWA/ORQWA/wiki/Riders#language-and-error-details)
