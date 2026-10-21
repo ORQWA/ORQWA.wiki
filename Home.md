@@ -21,7 +21,7 @@ This wiki helps you get set up, find your first course and make the most of your
 ## Your first ride
 
 1. **[Download ORQWA](https://github.com/ORQWA/ORQWA/releases)** for macOS, Windows, Linux or Android, then follow the [installation guide](https://github.com/ORQWA/ORQWA/wiki/Getting-started#install).
-2. **[Connect your trainer](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#devices)** under *Devices*.
+2. **[Connect your trainer](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#devices)** under *Devices*. See [supported trainers, including Tacx NEO 2 Smart](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#supported-trainers) (hardware check pending).
 3. **[Set up your rider](https://github.com/ORQWA/ORQWA/wiki/Riders)**: weight, FTP, maximum heart rate.
 4. **[Ride the sample course](https://github.com/ORQWA/ORQWA/wiki/Courses#the-sample-course)**, or [import a GPX route](https://github.com/ORQWA/ORQWA/wiki/Courses#import-a-course) or a [ride video](https://github.com/ORQWA/ORQWA/wiki/Video-courses), then press **Ride**.
 
