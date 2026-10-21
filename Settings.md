@@ -19,6 +19,30 @@ details both:
 | High | stronger GPUs |
 | Ultra | fast GPUs |
 
+### Trees and forests
+
+Tree density and distance rise with the preset. **Low** draws fewer trees nearby to keep
+riding smooth; **Ultra** keeps dense woods visible farther away. Medium and High sit between
+them:
+
+| Preset | Share of trees drawn | Tree distance |
+|---|---|---|
+| Low | about 1 in 8 | 600 m |
+| Medium | about 1 in 4 | 1,200 m |
+| High | about 1 in 2 | 2,200 m |
+| Ultra | all | 3,240 m |
+
+Changing quality applies from the next ride, including on a course already open or with a
+kept world. It needs no regeneration. **View distance** below can change tree distance while
+the amount of trees still follows the preset. For best performance on a weaker computer,
+choose Low and leave details on Auto.
+
+| Low | Ultra |
+|---|---|
+| ![Fewer nearby trees on Low](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/views/forest-low.jpg) | ![Dense woodland on Ultra](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/views/forest-ultra.jpg) |
+
+### Graphics details
+
 **Details** below set single things apart from the preset. Each starts at **Auto**, as the
 preset has it; **All details as the preset** sets them all back:
 
@@ -28,7 +52,7 @@ preset has it; **All details as the preset** sets them all back:
 | Ambient occlusion | Off, On: soft shade in corners and creases |
 | Reflections on water | Off, On: water mirrors the land, not only the sky |
 | Bloom | Off, On: a soft glow round bright light |
-| View distance | Low, Medium, High, Ultra |
+| View distance | Low, Medium, High, Ultra: also how far trees are drawn |
 | Grass | Off, Near, Medium, Far |
 | Anti-aliasing | Off, FXAA, MSAA 2×, MSAA 4×: smoother edges |
 | Render scale | 50–100 %: below 100 % draws the world smaller and scales it up, for speed |
