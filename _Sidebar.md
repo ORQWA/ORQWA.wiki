@@ -26,6 +26,7 @@
 **🛠 More**
 - [Screenshot gallery](https://github.com/ORQWA/ORQWA/blob/main/docs/screenshots.md)
 - [Settings and About](https://github.com/ORQWA/ORQWA/wiki/Settings)
+- [Graphics and the 60 fps default](https://github.com/ORQWA/ORQWA/wiki/Settings#graphics-and-full-screen)
 - [Download ORQWA](https://github.com/ORQWA/ORQWA/releases)
 - [Language and error details](https://github.com/ORQWA/ORQWA/wiki/Riders#language-and-error-details)
 - [Command-line tool](https://github.com/ORQWA/ORQWA/wiki/Command-line-tool)

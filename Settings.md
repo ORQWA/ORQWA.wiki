@@ -32,8 +32,13 @@ preset has it; **All details as the preset** sets them all back:
 | Grass | Off, Near, Medium, Far |
 | Anti-aliasing | Off, FXAA, MSAA 2×, MSAA 4×: smoother edges |
 | Render scale | 50–100 %: below 100 % draws the world smaller and scales it up, for speed |
-| Frame rate limit | Unlimited, 30–144 fps |
+| Frame rate limit | Auto: 60 fps at every preset; Unlimited, 30–144 fps |
 | V-Sync | Off, On: no tearing, at most the screen's refresh rate |
+
+ORQWA caps rendering at **60 fps by default**, including on high-refresh displays, to reduce
+power use. A frame rate limit you choose takes precedence; **Unlimited** removes the cap.
+V-Sync may limit the rate further to the screen's refresh rate. Graphics changes apply from
+the next ride.
 
 If a ride stays well below 60 fps, ORQWA suggests a lower preset. **Full screen** (or **F11**
 on any page) is remembered for next time. All of these stay with this computer, even when your riders

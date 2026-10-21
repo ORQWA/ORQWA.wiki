@@ -66,6 +66,8 @@ We know it sounds a little **orqward**. We originally called it **Torqa**, but w
 
 Graphics, full screen, keeping courses ready to ride, ORQWA's version and its licences are in
 the [settings](https://github.com/ORQWA/ORQWA/wiki/Settings), behind the cog at the top right.
+Rendering is capped at [60 fps by default](https://github.com/ORQWA/ORQWA/wiki/Settings#graphics-and-full-screen)
+to reduce power use; the graphics settings offer other limits and Unlimited.
 Read about the [3D world, forests and ferns](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#the-3d-world).
 Explore the [city ground, sidewalks, benches and building surroundings](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets).
 Browse the [screenshot gallery](https://github.com/ORQWA/ORQWA/blob/main/docs/screenshots.md)
