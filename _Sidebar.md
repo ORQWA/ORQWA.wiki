@@ -19,6 +19,7 @@
 - [Overlay](https://github.com/ORQWA/ORQWA/wiki/Overlay)
 
 **📈 After the ride**
+- [Finish summary](https://github.com/ORQWA/ORQWA/wiki/Ride-history#quick-summary)
 - [Ride history](https://github.com/ORQWA/ORQWA/wiki/Ride-history)
 - [Analysis](https://github.com/ORQWA/ORQWA/wiki/Analysis)
 - [Uploading rides](https://github.com/ORQWA/ORQWA/wiki/Uploading-rides)

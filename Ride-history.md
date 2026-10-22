@@ -1,7 +1,27 @@
 # Ride history
 
-After every ride its **summary** appears: name the ride, upload it, then keep it with **Done**
-or **Discard ride**. Kept rides are on the **History** tab.
+## Quick summary
+
+Reaching the finish opens a **Ride summary** dialog over the ride automatically.
+The bottom control bar no longer has a finish flag; the summary opens itself.
+**Finish & save** opens the same dialog when you finish early or end a workout.
+It shows time, distance and climbing, plus average power, heart rate and cadence where recorded,
+in your chosen units.
+Any power PRs appear beneath those figures as **★ Best 5 s: 250 W**, for example: the best
+average watts over that duration. The same records appear in the full details. If the ride
+has no power PRs, the quick summary leaves that section out.
+
+![The quick summary dialog](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/summary-quick.png)
+
+Use the pencil to name the ride. **Done** keeps it, returns home and starts any automatic
+uploads you configured. **Discard ride** asks for confirmation before deleting it.
+Closing the dialog with Escape or its close button returns home with the saved ride kept,
+without starting automatic uploads. Aborting a ride without saving shows no summary.
+
+## Full details
+
+Choose **View details** for charts, records, export and manual uploads, then keep the ride with
+**Done** or **Discard ride**. Kept rides are also on the **History** tab.
 
 ![A ride's summary](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/summary.png)
 
