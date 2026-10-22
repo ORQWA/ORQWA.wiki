@@ -311,6 +311,17 @@ buildings and clearings stay open. **Regenerate world** also adds them to an old
 
 ![A fern growing beneath the trees beside the Gurten climb](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/fern-forest.jpg)
 
+### Rocks and cliffs
+
+Exposed cliffs have irregular fractures and broad variations in the stone, so their broken
+faces remain visible from the road and the overview camera. Boulders have asymmetric shapes
+with weathered broken faces and the same mineral surface. These visual improvements also
+appear in courses with a kept world; you do not need to regenerate them.
+
+![Fractured rock on a wooded hillside from the overview camera](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/rock-cliff-overview.jpg)
+
+![Weathered boulders with asymmetric broken faces](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/models/vegetation/rock_pair.jpg)
+
 ### Cities and streets
 
 Dense city blocks have paving between the buildings, and commercial and industrial areas
