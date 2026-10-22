@@ -7,6 +7,9 @@ The bottom control bar no longer has a finish flag; the summary opens itself.
 **Finish & save** opens the same dialog when you finish early or end a workout.
 It shows time, distance and climbing, plus average power, heart rate and cadence where recorded,
 in your chosen units.
+Any power PRs appear beneath those figures as **★ Best 5 s: 250 W**, for example: the best
+average watts over that duration. The same records appear in the full details. If the ride
+has no power PRs, the quick summary leaves that section out.
 
 ![The quick summary dialog](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/summary-quick.png)
 
