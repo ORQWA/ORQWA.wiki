@@ -59,7 +59,8 @@ We know it sounds a little **orqward**. We originally called it **Torqa**, but w
     <td>
       <a href="https://github.com/ORQWA/ORQWA/wiki/Ride-history">Ride history</a><br>
       <a href="https://github.com/ORQWA/ORQWA/wiki/Analysis">Analysis</a><br>
-      <a href="https://github.com/ORQWA/ORQWA/wiki/Uploading-rides">Uploading rides</a>
+      <a href="https://github.com/ORQWA/ORQWA/wiki/Uploading-rides">Uploading rides</a><br>
+      <a href="https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices">Syncing between devices</a>
     </td>
   </tr>
 </table>

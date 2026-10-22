@@ -22,6 +22,7 @@
 - [Ride history](https://github.com/ORQWA/ORQWA/wiki/Ride-history)
 - [Analysis](https://github.com/ORQWA/ORQWA/wiki/Analysis)
 - [Uploading rides](https://github.com/ORQWA/ORQWA/wiki/Uploading-rides)
+- [Syncing between devices](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices)
 
 **🛠 More**
 - [Screenshot gallery](https://github.com/ORQWA/ORQWA/blob/main/docs/screenshots.md)

@@ -71,6 +71,11 @@ Course files are ordinary files: send them by mail, cloud or USB stick. The reci
 
 Keep a video course and its video file together in the same folder.
 
+To keep the library up to date on your own computers, see
+[Syncing between devices](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices).
+Course files and their videos can sync with your history and rider settings; kept 3D worlds
+stay local to each computer.
+
 Courses carry their map credits (© OpenFreeMap © OpenMapTiles, data © OpenStreetMap
 contributors; terrain by Mapterhorn and AWS Terrain Tiles); keep them when sharing. A course
 saved by a newer ORQWA may not open in an older one.

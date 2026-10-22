@@ -52,3 +52,7 @@ Each ride is a FIT file with a small JSON file beside it, under `profiles/<rider
 the data directory. To list hundreds of rides without opening each file, ORQWA keeps an index
 of them in its cache folder; it follows the files by itself and can be deleted at any time.
 
+To keep your history on another computer, sync the FIT files **and** their JSON summaries.
+See [Syncing between devices](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices)
+for folder paths, a direct Nextcloud setup and how to keep the rider's settings with the rides.
+

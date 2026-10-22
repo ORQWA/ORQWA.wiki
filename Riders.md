@@ -73,6 +73,10 @@ one computer — the [graphics quality and full screen](https://github.com/ORQWA
 and the [courses kept ready to ride](https://github.com/ORQWA/ORQWA/wiki/Settings#courses) —
 stays with it, in ORQWA's cache folder.
 
+See [Syncing between devices](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices)
+to set this up, including with Nextcloud. Copy the existing rider folder so the settings and
+rides stay together; creating riders with the same display name does not merge their data.
+
 Want ORQWA in your language? See [Translating ORQWA](https://github.com/ORQWA/ORQWA/blob/main/docs/translating.md).
 
 ## Language and error details
