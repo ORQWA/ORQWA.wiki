@@ -295,6 +295,8 @@ have asphalt and service yards. Suburban gardens keep their lawns, and mapped pa
 and other natural areas keep their own ground.
 
 Urban streets have sidewalks and raised curbs, with lowered openings for building access.
+The sidewalks join around bends, have solid edges down to the ground and slope into the
+lowered openings without steps between sections.
 Entrance paths, driveways, shop forecourts and low front-garden walls connect buildings to
 their streets. These surroundings are inferred from map buildings and roads, so an entrance
 or boundary can differ from the real property.
@@ -308,10 +310,12 @@ stretches are skipped, and rural roads, bridges and tunnels get none.
 
 ![Urban paving and sidewalks beside the road in Bern](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/urban-street-after.jpg)
 
+![Solid sidewalk edges and continuous building access](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/sidewalks-grounded.jpg)
+
 The first ride after this update rebuilds an older kept world once to add the new surfaces.
 Your course files stay as they are; following rides can use the newly kept world.
 If a kept world already has city paving, choose **Regenerate world** on its course page
-to add the more regular benches.
+to add the more regular benches and the corrected sidewalk joins and ground contact.
 
 Every model is shown in the [art gallery](https://github.com/ORQWA/ORQWA/blob/main/art/README.md#gallery).
 
