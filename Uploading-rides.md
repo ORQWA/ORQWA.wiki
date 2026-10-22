@@ -28,6 +28,7 @@ It takes a few minutes, once, and Strava requires a subscription for it.
 
 ## Uploading
 
+From the quick finish summary, choose **View details** to reach **Upload** and **Export FIT file**.
 Press the up arrow (**Upload**) beside a ride's title and choose the platform. Afterwards, the
 same menu opens the ride there.
 
