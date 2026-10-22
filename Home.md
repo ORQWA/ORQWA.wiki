@@ -57,6 +57,7 @@ We know it sounds a little **orqward**. We originally called it **Torqa**, but w
       <a href="https://github.com/ORQWA/ORQWA/wiki/Overlay">Overlay</a>
     </td>
     <td>
+      <a href="https://github.com/ORQWA/ORQWA/wiki/Ride-history#quick-summary">Finish summary</a><br>
       <a href="https://github.com/ORQWA/ORQWA/wiki/Ride-history">Ride history</a><br>
       <a href="https://github.com/ORQWA/ORQWA/wiki/Analysis">Analysis</a><br>
       <a href="https://github.com/ORQWA/ORQWA/wiki/Uploading-rides">Uploading rides</a>
@@ -71,7 +72,7 @@ to reduce power use; the graphics settings offer other limits and Unlimited.
 Read about the [3D world, forests and ferns](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#the-3d-world).
 Tune [tree density and distance separately in Graphics](https://github.com/ORQWA/ORQWA/wiki/Settings#trees-and-forests)
 for this computer; distant trees automatically use simpler detail to reduce rendering cost.
-Explore the [city ground, sidewalks, benches and building surroundings](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets).
+Explore the [city ground, rounded sidewalks and curbs, benches and building surroundings](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets).
 Control your [music during a ride](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#music)
 with **M**, **.** and **,**, and check the player setup for your system.
 Adjust [wind and bicycle sound](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#wind-and-bicycle-sound)

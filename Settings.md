@@ -129,7 +129,18 @@ tells you on the start page, or once your ride is over:
 - **On Windows**, **Update now** downloads the installer, closes ORQWA, installs the new
   version and starts it again. Windows asks for permission, as ORQWA is installed for all users.
   Your rides and settings stay as they are.
-- **On macOS, Linux and Android**, **Open the release page** shows the new version to download.
+- **On Android**, **Update now** downloads the new version and installs it over ORQWA, which
+  Android then closes; open ORQWA again. The first time, Android asks you to allow ORQWA to
+  **install unknown apps**: allow it and go back. Android may also ask you to confirm the
+  update. Your rides and settings stay as they are.
+  With Android's **Advanced Protection** on, or on a tablet an administrator manages, no app may
+  install apps and there is no exception for one: ORQWA says so instead of downloading. To let it
+  update itself, turn Advanced Protection off in Android's settings, then **Check for updates**
+  again; you can turn it back on afterwards. It is under **Security & privacy**; on the Tab S7
+  (LineageOS, in German) the switch is **Datenschutz & Sicherheit → Erweiterte Sicherheit →
+  Geräteschutz**.
+  With it on, only `adb` installs ORQWA (`adb install -r ORQWA-android-arm64.apk`).
+- **On macOS and Linux**, **Open the release page** shows the new version to download.
 - **What's new** opens the release notes; **Later** asks again the next time ORQWA starts.
 
 **Look for updates when ORQWA starts** turns this off for this computer; **Check for updates**
