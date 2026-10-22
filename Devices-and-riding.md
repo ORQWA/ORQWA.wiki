@@ -108,6 +108,23 @@ them again.
 **Trainer difficulty** is the share of the road's gradient you feel (50 % by default, set per
 [rider](https://github.com/ORQWA/ORQWA/wiki/Riders)). Speed always uses the real gradient.
 
+### Wind and bicycle sound
+
+3D course rides have wind and bicycle sound, including workouts on a course. **Wind sound**
+and **Bicycle sound** in the course's ride options and **S → Ride** set their volumes
+independently; **0%** mutes that sound. Both start at **50%** for a new ride-options view.
+
+The wind gets fuller and brighter as you speed up, with irregular gusts and recorded leaf
+rustle. Weather changes the breeze. The chain follows your cadence and effort; when you
+stop pedaling, the freewheel ticks with wheel speed and slows as you lose speed. An explicit
+zero cadence counts as coasting even while a device still reports an earlier power value.
+If your devices report no cadence, ORQWA estimates chain movement while they report power.
+
+Sound stops when you pause or end the ride and starts fresh when you resume. It continues
+in the overlay during a 3D course ride. Video rides play their original sound instead;
+workouts without a course stay quiet. Everything is bundled and works offline. Rain changes
+the wind strength; there is no separate rain sound or location-specific soundscape yet.
+
 ### Music
 
 **M**, **.** and **,** control the music app you listen to:

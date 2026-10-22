@@ -74,6 +74,9 @@ for this computer; distant trees automatically use simpler detail to reduce rend
 Explore the [city ground, sidewalks, benches and building surroundings](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets).
 Control your [music during a ride](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#music)
 with **M**, **.** and **,**, and check the player setup for your system.
+Adjust [wind and bicycle sound](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#wind-and-bicycle-sound)
+before or during a 3D ride: gusting wind follows your speed, the chain your pedaling, and the
+freewheel your coasting.
 Browse the [screenshot gallery](https://github.com/ORQWA/ORQWA/blob/main/docs/screenshots.md)
 for current app screens, workouts, cities, woodland and mountain routes.
 
