@@ -32,6 +32,10 @@ importing again later resumes where it stopped.
 
 For videos, see [Video courses](https://github.com/ORQWA/ORQWA/wiki/Video-courses).
 
+Before riding in 3D, set **Wind sound** and **Bicycle sound** in the ride options. Each has
+its own volume, with zero to mute it; change them during the ride under **S → Ride** too.
+[How riding sound responds](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#wind-and-bicycle-sound).
+
 ## Find a course
 
 The row beside **Your courses** helps in a large library:

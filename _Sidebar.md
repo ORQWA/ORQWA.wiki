@@ -7,8 +7,10 @@
 - [Video courses](https://github.com/ORQWA/ORQWA/wiki/Video-courses)
 - [Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding)
 - [Music controls](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#music)
+- [Wind, bicycle and chain shifting sound](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#wind-and-bicycle-sound)
 - [3D world, forests and ferns](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#the-3d-world)
-- [Cities, streets and benches](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets)
+- [Rocks and cliffs](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#rocks-and-cliffs)
+- [Cities, sidewalks, curbs and benches](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets)
 - [Remote for phone or tablet](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#remote)
 - [Ghosts and pacers](https://github.com/ORQWA/ORQWA/wiki/Ghosts-and-pacers)
 
@@ -19,6 +21,7 @@
 - [Overlay](https://github.com/ORQWA/ORQWA/wiki/Overlay)
 
 **📈 After the ride**
+- [Finish summary](https://github.com/ORQWA/ORQWA/wiki/Ride-history#quick-summary)
 - [Ride history](https://github.com/ORQWA/ORQWA/wiki/Ride-history)
 - [Analysis](https://github.com/ORQWA/ORQWA/wiki/Analysis)
 - [Uploading rides](https://github.com/ORQWA/ORQWA/wiki/Uploading-rides)

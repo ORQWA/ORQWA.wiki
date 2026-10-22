@@ -37,6 +37,8 @@ The course is marked **Video** on its card.
 
 Press **Ride** and choose **along the video** or **in 3D**. The video's own **sound** plays at
 your speed without changing pitch; switch it off under **Sound** in the ride options.
+Riding **in 3D** uses [wind and bicycle sound](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#wind-and-bicycle-sound)
+instead, with separate volume sliders.
 
 Videos are decoded on the processor. 1080p is the target; larger videos may not keep up on a
 small machine. Check one with `orqwa-cli video` (see the
