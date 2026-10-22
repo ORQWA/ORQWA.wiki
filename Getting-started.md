@@ -5,13 +5,14 @@
 Download ORQWA for your system from the
 [Releases page](https://github.com/ORQWA/ORQWA/releases). No GitHub account is needed.
 Open the installer, or unpack the archive if you choose a portable version.
+In the filenames below, `<version>` is the release number.
 
 | System | Download | Keep together |
 |---|---|---|
-| macOS (Apple silicon) | `ORQWA-macos-arm64.zip` | — |
-| Windows | `ORQWA-windows-x86_64.msi` (installer) or `ORQWA-windows-x86_64.zip` | `ORQWA.exe` and `orqwa_gd.dll`, if you use the zip |
-| Linux (x86_64, arm64) | `ORQWA-linux-<arch>.tar.gz` | `ORQWA.<arch>` and `liborqwa_gd.so` |
-| Android tablets (64-bit, Android 10 or newer) | `ORQWA-android-arm64.apk` | — |
+| macOS (Apple silicon) | `ORQWA-<version>-macos-arm64.zip` | — |
+| Windows | `ORQWA-<version>-windows-x86_64.msi` (installer) or `ORQWA-<version>-windows-x86_64.zip` | `ORQWA.exe` and `orqwa_gd.dll`, if you use the zip |
+| Linux (x86_64, arm64) | `ORQWA-<version>-linux-<arch>.tar.gz` | `ORQWA.<arch>` and `liborqwa_gd.so` |
+| Android tablets (64-bit, Android 10 or newer) | `ORQWA-<version>-android-arm64.apk` | — |
 
 On **Windows**, use the `.msi` installer and allow it to make changes, then open ORQWA from
 the Start menu. Uninstall under **Settings → Apps → Installed apps**.
@@ -21,7 +22,7 @@ Linux builds need glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+, Fedora 36+).
 
 ### On an Android tablet
 
-Download `ORQWA-android-arm64.apk` from the
+Download `ORQWA-<version>-android-arm64.apk` from the
 [Releases page](https://github.com/ORQWA/ORQWA/releases) on the tablet and open it.
 ORQWA is not in the Play Store. Phones are untested; Android starts with Low graphics.
 
@@ -30,7 +31,7 @@ ORQWA is not in the Play Store. Phones are untested; Android starts with Low gra
   about an app it does not know: tap **More details → Install anyway**. With Android's
   **Advanced Protection** on, no app may install apps, the browser included, and it allows no
   exception. To install, turn it off under Android's **Security & privacy** settings and
-  back on afterwards, or use `adb install -r ORQWA-android-arm64.apk`.
+  back on afterwards, or use `adb install -r` followed by the downloaded APK's path.
   On a managed tablet, ask its administrator if installation is blocked.
 - **Bluetooth:** at the first start ORQWA asks for **Nearby devices**, to find and connect your
   trainer and sensors. Before Android 12, Android calls that permission **Location**; ORQWA
@@ -162,7 +163,8 @@ on it are kept).
 
 Between releases, download artifacts from the
 [latest successful CI run on main](https://github.com/ORQWA/ORQWA/actions/workflows/ci.yml?query=branch%3Amain)
-(a GitHub login is required). Android development builds and releases use different signatures:
+(a GitHub login is required). These files omit the version from their names.
+Android development builds and releases use different signatures:
 switching requires uninstalling, which deletes app data. Export rides first.
 
 </details>
