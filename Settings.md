@@ -19,6 +19,42 @@ details both:
 | High | stronger GPUs |
 | Ultra | fast GPUs |
 
+### Trees and forests
+
+Tree density and distance rise with the preset. **Low** draws fewer trees nearby to keep
+riding smooth; **Ultra** keeps dense woods visible farther away. Medium and High sit between
+them:
+
+| Preset | Share of trees drawn | Tree distance |
+|---|---|---|
+| Low | about 1 in 8 | 600 m |
+| Medium | about 1 in 4 | 1,200 m |
+| High | about 1 in 2 | 2,200 m |
+| Ultra | all | 3,240 m |
+
+Changing quality applies from the next ride, including on a course already open or with a
+kept world. It needs no regeneration. **Tree density** below sets the amount of trees apart
+from the preset: **Auto** follows it, or choose **Low**, **Medium**, **High** or **Ultra**
+using the shares above. **View distance** controls their distance independently. For example,
+keep Ultra graphics and choose Low tree density to try fewer trees with the same effects.
+**All details as the preset** returns Tree density to Auto.
+
+Tree detail also adjusts automatically with distance and the size of the tree on screen.
+Nearby trees retain their full detail; farther trees and their shadows use simpler forms
+while keeping the forest's chosen population. This works on kept worlds without regeneration
+and needs no extra setting.
+
+![Dense woodland with automatic distant tree detail](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/views/forest-lod-drone.jpg)
+
+For best performance on a weaker computer,
+choose Low and leave details on Auto.
+
+| Low | Ultra |
+|---|---|
+| ![Fewer nearby trees on Low](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/views/forest-low.jpg) | ![Dense woodland on Ultra](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/views/forest-ultra.jpg) |
+
+### Graphics details
+
 **Details** below set single things apart from the preset. Each starts at **Auto**, as the
 preset has it; **All details as the preset** sets them all back:
 
@@ -28,12 +64,18 @@ preset has it; **All details as the preset** sets them all back:
 | Ambient occlusion | Off, On: soft shade in corners and creases |
 | Reflections on water | Off, On: water mirrors the land, not only the sky |
 | Bloom | Off, On: a soft glow round bright light |
-| View distance | Low, Medium, High, Ultra |
+| View distance | Low, Medium, High, Ultra: also how far trees are drawn |
+| Tree density | Low, Medium, High, Ultra: how many trees, independently of distance |
 | Grass | Off, Near, Medium, Far |
 | Anti-aliasing | Off, FXAA, MSAA 2×, MSAA 4×: smoother edges |
 | Render scale | 50–100 %: below 100 % draws the world smaller and scales it up, for speed |
-| Frame rate limit | Unlimited, 30–144 fps |
+| Frame rate limit | Auto: 60 fps at every preset; Unlimited, 30–144 fps |
 | V-Sync | Off, On: no tearing, at most the screen's refresh rate |
+
+ORQWA caps rendering at **60 fps by default**, including on high-refresh displays, to reduce
+power use. A frame rate limit you choose takes precedence; **Unlimited** removes the cap.
+V-Sync may limit the rate further to the screen's refresh rate. Graphics changes apply from
+the next ride.
 
 If a ride stays well below 60 fps, ORQWA suggests a lower preset. **Full screen** (or **F11**
 on any page) is remembered for next time. All of these stay with this computer, even when your riders

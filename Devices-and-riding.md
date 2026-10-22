@@ -31,12 +31,17 @@ one disconnects nothing.
 
 Device not found? Pedal to wake the trainer or put on the strap, make sure no other app is
 connected to it, then search again. **Scan for all devices** below the rows looks for every
-kind at once. **Fake trainer** rides a simulation without hardware.
+kind at once. Click or tap the blue **Found … device(s)** beside it to see what the scan
+found: each device's name and signal under its row, say *Heart rate · Polar H9 · -62 dBm*;
+the nearer the device, the closer its signal is to 0. **Fake trainer** rides a simulation
+without hardware.
 
 The last row, **Remote**, turns a phone or tablet into a [remote](#remote) for shifting and
 the ride's controls.
 
 ![The Devices tab](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/devices.png)
+
+![What a scan found](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/devices-found.png)
 
 ### Power meter
 
@@ -107,9 +112,47 @@ them again.
 
 **M**, **.** and **,** control the music app you listen to:
 
-- **macOS**: Spotify if running, otherwise Apple Music. Allow ORQWA when macOS asks.
-- **Windows**: the active media player.
-- **Linux**: any MPRIS player, via `playerctl`.
+- **macOS**: open Spotify or Apple Music first. Spotify takes priority when both are running;
+  Apple Music works on its own without Spotify installed. Allow ORQWA to control the player
+  when macOS asks. If you denied permission, enable the player under **System Settings →
+  Privacy & Security → Automation → ORQWA**.
+- **Windows**: the player that handles your keyboard's media keys, such as Spotify or a
+  browser tab with media controls. Start playback there first; a tab that does not respond
+  to your keyboard's media keys will not respond to ORQWA's music controls either.
+- **Linux**: any MPRIS player, with `playerctl` installed through your distribution's
+  package manager.
+
+Keep ORQWA focused while pressing these keys. If no player responds, check that it is open
+and inspect [Technical details](https://github.com/ORQWA/ORQWA/wiki/Riders#language-and-error-details)
+for a missing helper or denied permission. On Windows a key can be sent successfully even
+when no player handles it. Music control is not supported on Android; use the player's own
+controls there.
+
+#### Linux setup and troubleshooting
+
+Install `playerctl` once through your distribution's package manager:
+
+| Distribution | Command |
+|---|---|
+| Ubuntu, Debian, Mint | `sudo apt install playerctl` |
+| Fedora | `sudo dnf install playerctl` |
+| Arch, Manjaro | `sudo pacman -S playerctl` |
+
+Open a player such as Spotify or VLC in the same Linux desktop session as ORQWA, load a
+track and start playback. For **next** and **previous**, use a playlist with at least two
+tracks. Then switch back to ORQWA and use **M**, **.** and **,**.
+
+If control fails, run `playerctl --list-all` in a terminal in that desktop session, as your
+normal user. It lists the players available to control. The errors mean different things:
+
+- **No such file or directory** mentioning `playerctl`: the helper is missing; install it
+  with the command above.
+- **No players found**: no compatible player is visible in this Linux session. Open the
+  player there and start playback; a player running on the host outside a Linux VM or
+  container is in a different session.
+- **No player could handle this command**: the player may have no media loaded or may not
+  support that action. An empty VLC window needs a track loaded first; next and previous
+  also need tracks to move between.
 
 ## Virtual gears
 
@@ -252,6 +295,46 @@ has pasture fences, hay bales in the fields, wayside crosses where farm lanes jo
 lines on wooden poles. Signs
 name each village where you ride into it and warn of hairpins and steep stretches ahead. Mornings bring valley fog; rain darkens the roads and leaves
 puddles.
+
+On Ultra, mapped forests grow densely beside the route and keep a canopy farther away,
+including on steep wooded hillsides. Lower [graphics presets](https://github.com/ORQWA/ORQWA/wiki/Settings#trees-and-forests)
+draw fewer trees and bring their distance closer for smoother riding. Clearings and roads
+stay open. **Tree density** in Graphics also lets you choose fewer trees while keeping
+the other effects at a higher quality. For a course with an older kept world,
+choose **Regenerate world** on its course page to see the denser trees.
+
+![Dense woodland beside the Gurten climb, with the road and tracks kept clear](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/forest-gurten-after.jpg)
+
+Spreading and upright ferns grow in patches on the woodland floor near the road, their
+arching fronds mixing with the bushes. Their sizes and greens vary, and roads, water,
+buildings and clearings stay open. **Regenerate world** also adds them to an older kept world.
+
+![A fern growing beneath the trees beside the Gurten climb](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/fern-forest.jpg)
+
+### Cities and streets
+
+Dense city blocks have paving between the buildings, and commercial and industrial areas
+have asphalt and service yards. Suburban gardens keep their lawns, and mapped parks, woods
+and other natural areas keep their own ground.
+
+Urban streets have sidewalks and raised curbs, with lowered openings for building access.
+Entrance paths, driveways, shop forecourts and low front-garden walls connect buildings to
+their streets. These surroundings are inferred from map buildings and roads, so an entrance
+or boundary can differ from the real property.
+
+Wooden benches with bins appear regularly along city sidewalks where there is room. They
+face the road from the outer edge, leaving the walking strip, entrances and junctions open.
+Blocked spots try the other sidewalk or a nearby place on the block. Steep or obstructed
+stretches are skipped, and rural roads, bridges and tunnels get none.
+
+![A wooden bench and bin beside a city sidewalk](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/urban-benches.jpg)
+
+![Urban paving and sidewalks beside the road in Bern](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/urban-street-after.jpg)
+
+The first ride after this update rebuilds an older kept world once to add the new surfaces.
+Your course files stay as they are; following rides can use the newly kept world.
+If a kept world already has city paving, choose **Regenerate world** on its course page
+to add the more regular benches.
 
 Every model is shown in the [art gallery](https://github.com/ORQWA/ORQWA/blob/main/art/README.md#gallery).
 

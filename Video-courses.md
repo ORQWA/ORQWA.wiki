@@ -3,7 +3,7 @@
 Ride along a real video that plays as fast as you ride: climb slowly and it slows down, sprint
 and it speeds up.
 
-![Riding along a route video](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/readme/video-course.jpg)
+![Riding along a route video with the current HUD](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/readme/video-course.jpg)
 <sub>“Le petit Menglonnais” by Fred Van Gestel, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
 
 ## What you can import
