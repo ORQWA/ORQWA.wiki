@@ -99,7 +99,8 @@ of day, weather, the [workout](https://github.com/ORQWA/ORQWA/wiki/Workouts) and
 [profile](https://github.com/ORQWA/ORQWA/wiki/Riders#during-a-ride) during the ride, for
 example a forgotten drivetrain, your weight or your FTP. **Devices** shows whether your trainer,
 strap and shifter are connected; **Reconnect devices** looks for those that are not, for
-example a strap that was not found at start. **Finish & save** ends and saves the ride;
+example a strap that was not found at start. **Finish & save** ends and saves the ride, then
+opens its [quick summary](https://github.com/ORQWA/ORQWA/wiki/Ride-history#quick-summary);
 **Abort without saving** discards it. Pausing the ride opens the settings, and going on closes
 them again.
 
