@@ -77,7 +77,8 @@ Control your [music during a ride](https://github.com/ORQWA/ORQWA/wiki/Devices-a
 with **M**, **.** and **,**, and check the player setup for your system.
 Adjust [wind and bicycle sound](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#wind-and-bicycle-sound)
 before or during a 3D ride: gusting wind follows your speed, the chain your pedaling, and the
-freewheel your coasting. Recorded mechanical clicks accompany successful virtual gear changes.
+freewheel your coasting. Virtual shifts include the lever action and the chain transferring
+and settling, following your pedaling.
 Browse the [screenshot gallery](https://github.com/ORQWA/ORQWA/blob/main/docs/screenshots.md)
 for current app screens, workouts, cities, woodland and mountain routes.
 

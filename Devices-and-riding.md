@@ -121,9 +121,12 @@ stop pedaling, the freewheel ticks with wheel speed and slows as you lose speed.
 zero cadence counts as coasting even while a device still reports an earlier power value.
 If your devices report no cadence, ORQWA estimates chain movement while they report power.
 
-Each successful **virtual gear change** also plays a short recorded mechanical click,
-whether you shift with the keyboard, a Bluetooth shifter or the phone remote. **Bicycle
-sound** sets its volume too. Rapid shifts can overlap; pressing beyond the easiest or
+Each successful **virtual gear change** has a quiet lever action followed by the recorded
+rattle and settling of the chain moving between gears, whether you shift with the keyboard,
+a Bluetooth shifter or the phone remote. The transfer follows your cadence and effort and
+blends back into the regular chain sound. Shift while coasting and you hear the lever first;
+the chain engages when you pedal again. Stop pedaling during a transfer and its chain
+movement waits too. **Bicycle sound** sets its volume. Rapid shifts can overlap; pressing beyond the easiest or
 hardest gear, or selecting the current gear again, stays quiet. Paused shifts are not
 replayed on resume. With a real cassette, the trainer does not report your gear changes,
 so ORQWA cannot add this sound to physical shifts.
