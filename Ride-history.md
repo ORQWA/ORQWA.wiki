@@ -3,6 +3,7 @@
 ## Quick summary
 
 Reaching the finish opens a **Ride summary** dialog over the ride automatically.
+The bottom control bar no longer has a finish flag; the summary opens itself.
 **Finish & save** opens the same dialog when you finish early or end a workout.
 It shows time, distance and climbing, plus average power, heart rate and cadence where recorded,
 in your chosen units.
