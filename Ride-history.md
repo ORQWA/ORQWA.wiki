@@ -68,7 +68,6 @@ Records count per rider and per course.
 Back up `profiles/<rider>/` in the data directory to keep the rider's rides and settings.
 Use **Export FIT file** to save an individual ride elsewhere.
 
-To keep your history on another computer, sync the FIT files **and** their JSON summaries.
-See [Syncing between devices](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices)
-for folder paths, a direct Nextcloud setup and how to keep the rider's settings with the rides.
+To keep history on another computer, see
+[Syncing between devices](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices).
 

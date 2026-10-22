@@ -70,8 +70,7 @@ Back up that folder to keep a rider's data. A synced data directory lets riders 
 follow you between computers; graphics settings and prepared worlds stay on each computer.
 
 See [Syncing between devices](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices)
-to set this up, including with Nextcloud. Copy the existing rider folder so the settings and
-rides stay together; creating riders with the same display name does not merge their data.
+for setup with a file-sync client such as Nextcloud.
 
 Want ORQWA in your language? See [Translating ORQWA](https://github.com/ORQWA/ORQWA/blob/main/docs/translating.md).
 
