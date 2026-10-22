@@ -8,7 +8,7 @@
 - [Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding)
 - [Music controls](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#music)
 - [3D world, forests and ferns](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#the-3d-world)
-- [Cities, streets and benches](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets)
+- [Cities, sidewalks and benches](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets)
 - [Remote for phone or tablet](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#remote)
 - [Ghosts and pacers](https://github.com/ORQWA/ORQWA/wiki/Ghosts-and-pacers)
 
