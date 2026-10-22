@@ -9,7 +9,7 @@
 - [Music controls](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#music)
 - [3D world, forests and ferns](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#the-3d-world)
 - [Rivers and lakes](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#rivers-and-lakes)
-- [Cities, streets and benches](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets)
+- [Cities, sidewalks, curbs and benches](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets)
 - [Remote for phone or tablet](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#remote)
 - [Ghosts and pacers](https://github.com/ORQWA/ORQWA/wiki/Ghosts-and-pacers)
 
@@ -20,6 +20,7 @@
 - [Overlay](https://github.com/ORQWA/ORQWA/wiki/Overlay)
 
 **📈 After the ride**
+- [Finish summary](https://github.com/ORQWA/ORQWA/wiki/Ride-history#quick-summary)
 - [Ride history](https://github.com/ORQWA/ORQWA/wiki/Ride-history)
 - [Analysis](https://github.com/ORQWA/ORQWA/wiki/Analysis)
 - [Uploading rides](https://github.com/ORQWA/ORQWA/wiki/Uploading-rides)
