@@ -2,63 +2,46 @@
 
 ## Install
 
-Download the archive for your system from the
-[Releases page](https://github.com/ORQWA/ORQWA/releases) and unpack it.
-Tagged releases include the app and the command-line tool; you do not need a GitHub account
-to download them. Between releases, builds are also available from the
-[latest successful CI run on main](https://github.com/ORQWA/ORQWA/actions/workflows/ci.yml?query=branch%3Amain)
-(sign in to GitHub to download its artifacts). Release files carry their version, as in
-`ORQWA-0.5.2-windows-x86_64.msi`; the CI run's files are named without it. The Windows installer
-and the Android APK are on the release page without the version too, the same files, for
-ORQWA's own updates.
+Download ORQWA for your system from the
+[Releases page](https://github.com/ORQWA/ORQWA/releases). No GitHub account is needed.
+Open the installer, or unpack the archive if you choose a portable version.
+In the filenames below, `<version>` is the release number.
 
 | System | Download | Keep together |
 |---|---|---|
 | macOS (Apple silicon) | `ORQWA-<version>-macos-arm64.zip` | — |
 | Windows | `ORQWA-<version>-windows-x86_64.msi` (installer) or `ORQWA-<version>-windows-x86_64.zip` | `ORQWA.exe` and `orqwa_gd.dll`, if you use the zip |
 | Linux (x86_64, arm64) | `ORQWA-<version>-linux-<arch>.tar.gz` | `ORQWA.<arch>` and `liborqwa_gd.so` |
-| Android tablets (64-bit, Android 10 or newer; tested on Android 16) | `ORQWA-<version>-android-arm64.apk` | — |
+| Android tablets (64-bit, Android 10 or newer) | `ORQWA-<version>-android-arm64.apk` | — |
 
-On **Windows**, the installer is the easy way: open `ORQWA-<version>-windows-x86_64.msi`, allow it to
-make changes, and ORQWA is in Program Files with an entry in the Start menu. Remove it like
-any other app under **Settings → Apps → Installed apps**. ORQWA tells you when a newer
-version is out and installs it for you
-([Settings → About](https://github.com/ORQWA/ORQWA/wiki/Settings#updates));
-installing a newer `.msi` over it by hand works too. Your rides, riders and settings are kept apart from the program (in `%APPDATA%` and
-`%LOCALAPPDATA%`), so installing, updating or uninstalling never touches them.
+On **Windows**, use the `.msi` installer and allow it to make changes, then open ORQWA from
+the Start menu. Uninstall under **Settings → Apps → Installed apps**.
+Installing, updating or uninstalling keeps your riders, rides and settings.
 
 Linux builds need glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+, Fedora 36+).
 
 ### On an Android tablet
 
-ORQWA runs on Android tablets beside the trainer. It is tried on a Galaxy Tab S7 with Android
-16; other tablets and phones may work, untested (it starts with the Low graphics preset).
-It is not in the Play Store: download `ORQWA-<version>-android-arm64.apk` from the
-[Releases page](https://github.com/ORQWA/ORQWA/releases) on the tablet and open
-it.
+Download `ORQWA-<version>-android-arm64.apk` from the
+[Releases page](https://github.com/ORQWA/ORQWA/releases) on the tablet and open it.
+ORQWA is not in the Play Store. Phones are untested; Android starts with Low graphics.
 
 - **Installing:** Android asks you to allow your browser (or file manager) to
   **install unknown apps**; allow it, go back and tap **Install**. Google Play Protect may warn
   about an app it does not know: tap **More details → Install anyway**. With Android's
   **Advanced Protection** on, no app may install apps, the browser included, and it allows no
-  exception: turn it off in Android's settings for the install and back on afterwards
-  ([where](https://github.com/ORQWA/ORQWA/wiki/Settings#updates)), or install with `adb install ORQWA-android-arm64.apk`.
+  exception. To install, turn it off under Android's **Security & privacy** settings and
+  back on afterwards, or use `adb install -r` followed by the downloaded APK's path.
+  On a managed tablet, ask its administrator if installation is blocked.
 - **Bluetooth:** at the first start ORQWA asks for **Nearby devices**, to find and connect your
   trainer and sensors. Before Android 12, Android calls that permission **Location**; ORQWA
   never reads your location.
 - **Updating:** ORQWA tells you when a newer version is out, and **Update now** installs it
   ([Settings → About](https://github.com/ORQWA/ORQWA/wiki/Settings#updates)).
-  The first time, Android asks you to allow ORQWA to **install unknown apps**; with Advanced
-  Protection on, ORQWA tells you it cannot (see
-  [Updates](https://github.com/ORQWA/ORQWA/wiki/Settings#updates)). ORQWA 0.5.1 and
-  older cannot install updates themselves: download the newer `.apk` once and open it; it
-  installs over the old one and keeps your rides.
+  You can also open a newer `.apk` to update manually and keep your rides.
 - **Uninstalling removes your rides, riders and courses with the app**, as Android deletes an
   app's own storage. Export the rides you want to keep from the
   [history](https://github.com/ORQWA/ORQWA/wiki/Ride-history) first.
-
-Builds from the CI runs are signed differently from the releases: to switch between the two,
-uninstall first.
 
 ### Opening it the first time
 
@@ -69,12 +52,28 @@ both warn the first time you open a newly downloaded copy, again after each upda
   **System Settings → Privacy & Security** and, under **Security** where it says ORQWA was
   blocked, click **Open Anyway**; confirm with your password or Touch ID, then **Open Anyway**
   once more.
-  Since macOS 15, right-click → **Open** no longer skips this. Instead, in Terminal,
-  `xattr -dr com.apple.quarantine` followed by the path to `ORQWA.app` does the same.
 - **Windows:** "Windows protected your PC" appears, for the installer as well as for
   `ORQWA.exe` from the zip: click **More info**, then **Run anyway**.
   With **Smart App Control** on (Windows Security → App & browser control), Windows blocks
   ORQWA without that choice; it then runs only with Smart App Control turned off.
+
+## Your first ride
+
+1. Turn on Bluetooth. Wake the trainer by pedaling and close other apps connected to it.
+2. Open **Devices**, press **Search** beside the trainer and wait for **Connected**.
+   Connect any sensors or shifter the same way.
+3. On **Profile**, press the pencil to set your rider's weight, FTP and maximum heart rate.
+   Under **Drivetrain**, choose **Cassette: shift on the bike** or **Single cog: virtual gears**
+   to match your bike and trainer.
+4. Open **Courses → Twann – Chasseral** and press **Ride**. The sample course works offline.
+   Initial preparation may take a little time.
+5. Pedal to ride. Press **P** or space to pause and **S** for ride settings.
+6. Choose **Finish & save**, then **Done** on the summary to keep the ride.
+   Find it later on **History**.
+
+For a ride without hardware, enable **Fake trainer** under Devices.
+See [Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding)
+for shifting, controls and connection troubleshooting.
 
 ## When ORQWA needs the internet
 
@@ -147,15 +146,10 @@ Click a course card to open its page: the route, elevation profile with its clim
 times, the ride options (camera, difficulty, time of day, weather) and who to
 [race](https://github.com/ORQWA/ORQWA/wiki/Ghosts-and-pacers). Press **Ride** to go.
 
-While a spinner turns above **Ride**, ORQWA is reading the course and working out its climbs,
-your best times and the estimate below; **Ride** is ready once it stops. If the course cannot
-be opened, e.g. its video is missing, the reason shows there instead: open it again once it is
-fixed.
-
-After **Ride**, ORQWA builds the course's 3D world, which takes half a minute or more for
-a long course; with [Keep courses ready to ride](https://github.com/ORQWA/ORQWA/wiki/Settings#courses)
-on, a course you have ridden before starts at once. **Regenerate world** shows when the kept
-world comes from a ORQWA that built worlds differently: press it for the new look.
+Wait for the spinner to stop before pressing **Ride**. If the course cannot open, its error
+appears above the button.
+Enable [Keep courses ready to ride](https://github.com/ORQWA/ORQWA/wiki/Settings#courses)
+to start repeat rides faster.
 
 **Time at 75 % FTP** estimates how long the course takes you at a steady endurance pace.
 
@@ -163,3 +157,14 @@ The pencil beside the name renames the course or adds a video; the bin deletes i
 on it are kept).
 
 ![A course page](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/course.png)
+
+<details>
+<summary>Trying development builds</summary>
+
+Between releases, download artifacts from the
+[latest successful CI run on main](https://github.com/ORQWA/ORQWA/actions/workflows/ci.yml?query=branch%3Amain)
+(a GitHub login is required). These files omit the version from their names.
+Android development builds and releases use different signatures:
+switching requires uninstalling, which deletes app data. Export rides first.
+
+</details>

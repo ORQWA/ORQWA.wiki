@@ -24,6 +24,7 @@ This wiki helps you get set up, find your first course and make the most of your
 2. **[Connect your trainer](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#devices)** under *Devices*.
 3. **[Set up your rider](https://github.com/ORQWA/ORQWA/wiki/Riders)**: weight, FTP, maximum heart rate.
 4. **[Ride the sample course](https://github.com/ORQWA/ORQWA/wiki/Courses#the-sample-course)**, or [import a GPX route](https://github.com/ORQWA/ORQWA/wiki/Courses#import-a-course) or a [ride video](https://github.com/ORQWA/ORQWA/wiki/Video-courses), then press **Ride**.
+5. Press **P** to pause. Choose **Finish & save**, then **Done** to keep the ride.
 
 ## Why ORQWA?
 
@@ -66,28 +67,11 @@ We know it sounds a little **orqward**. We originally called it **Torqa**, but w
   </tr>
 </table>
 
-Graphics, full screen, keeping courses ready to ride, ORQWA's version and its licences are in
-the [settings](https://github.com/ORQWA/ORQWA/wiki/Settings), behind the cog at the top right.
-Rendering is capped at [60 fps by default](https://github.com/ORQWA/ORQWA/wiki/Settings#graphics-and-full-screen)
-to reduce power use; the graphics settings offer other limits and Unlimited.
-Read about the [3D world, forests and ferns](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#the-3d-world).
-Tune [tree density and distance separately in Graphics](https://github.com/ORQWA/ORQWA/wiki/Settings#trees-and-forests)
-for this computer; distant trees automatically use simpler detail to reduce rendering cost.
-See the [natural rocks and cliffs](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#rocks-and-cliffs)
-from the road and overview camera.
-Explore the [city ground, rounded sidewalks and curbs, benches and building surroundings](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets).
-Control your [music during a ride](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#music)
-with **M**, **.** and **,**, and check the player setup for your system.
-Adjust [wind and bicycle sound](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#wind-and-bicycle-sound)
-before or during a 3D ride: gusting wind follows your speed, the chain your pedaling, and the
-freewheel your coasting. Virtual shifts include the lever action and the chain transferring
-and settling, following your pedaling.
+Open [Settings](https://github.com/ORQWA/ORQWA/wiki/Settings) with the cog at the top right
+to change graphics, keep courses ready to ride or check for updates.
 Browse the [screenshot gallery](https://github.com/ORQWA/ORQWA/blob/main/docs/screenshots.md)
-for current app screens, workouts, cities, woodland and mountain routes.
+to see ORQWA in use.
 
 For testers: the [command-line tool](https://github.com/ORQWA/ORQWA/wiki/Command-line-tool) rides a trainer without the app.
-
-Choose your [language and inspect error details](https://github.com/ORQWA/ORQWA/wiki/Riders#language-and-error-details)
-in ORQWA; technical details remain available after notifications disappear.
 
 [Project overview](https://github.com/ORQWA/ORQWA/blob/main/README.md) · [Development](https://github.com/ORQWA/ORQWA/blob/main/docs/development.md) · [Translating](https://github.com/ORQWA/ORQWA/blob/main/docs/translating.md)

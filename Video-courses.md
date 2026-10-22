@@ -40,15 +40,14 @@ your speed without changing pitch; switch it off under **Sound** in the ride opt
 Riding **in 3D** uses [wind and bicycle sound](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#wind-and-bicycle-sound)
 instead, with separate volume sliders.
 
-Videos are decoded on the processor. 1080p is the target; larger videos may not keep up on a
-small machine. Check one with `orqwa-cli video` (see the
+Use 1080p video for best performance; larger videos may not keep up on a slower computer.
+Check one with `orqwa-cli video` (see the
 [command-line tool](https://github.com/ORQWA/ORQWA/wiki/Command-line-tool#check-a-video)).
 
 ## Keep the video beside the course
 
-A video course refers to its video rather than containing it. ORQWA keeps a copy (or a
-space-free hard link) next to the course in the library. To move it to another computer, copy
-the `.tqc` and the video into the same folder.
+The video is stored beside the course in the library. To move it to another computer,
+copy the `.tqc` and the video into the same folder.
 
 Route videos belong to whoever filmed them, often for personal use only. Share them only where
 their licence allows.

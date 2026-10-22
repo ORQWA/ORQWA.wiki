@@ -7,10 +7,6 @@
 - [Video courses](https://github.com/ORQWA/ORQWA/wiki/Video-courses)
 - [Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding)
 - [Music controls](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#music)
-- [Wind, bicycle and chain shifting sound](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#wind-and-bicycle-sound)
-- [3D world, forests and ferns](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#the-3d-world)
-- [Rocks and cliffs](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#rocks-and-cliffs)
-- [Cities, sidewalks, curbs and benches](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets)
 - [Remote for phone or tablet](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#remote)
 - [Ghosts and pacers](https://github.com/ORQWA/ORQWA/wiki/Ghosts-and-pacers)
 
@@ -30,8 +26,6 @@
 **🛠 More**
 - [Screenshot gallery](https://github.com/ORQWA/ORQWA/blob/main/docs/screenshots.md)
 - [Settings and About](https://github.com/ORQWA/ORQWA/wiki/Settings)
-- [Tree density, distance and automatic detail](https://github.com/ORQWA/ORQWA/wiki/Settings#trees-and-forests)
-- [Graphics and the 60 fps default](https://github.com/ORQWA/ORQWA/wiki/Settings#graphics-and-full-screen)
 - [Download ORQWA](https://github.com/ORQWA/ORQWA/releases)
 - [Language and error details](https://github.com/ORQWA/ORQWA/wiki/Riders#language-and-error-details)
 - [Command-line tool](https://github.com/ORQWA/ORQWA/wiki/Command-line-tool)
