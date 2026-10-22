@@ -71,6 +71,8 @@ to reduce power use; the graphics settings offer other limits and Unlimited.
 Read about the [3D world, forests and ferns](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#the-3d-world).
 Tune [tree density and distance separately in Graphics](https://github.com/ORQWA/ORQWA/wiki/Settings#trees-and-forests)
 for this computer; distant trees automatically use simpler detail to reduce rendering cost.
+See how [rivers and lakes](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#rivers-and-lakes)
+follow their valleys, and regenerate an older kept world for the corrected rivers.
 Explore the [city ground, sidewalks, benches and building surroundings](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets).
 Control your [music during a ride](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#music)
 with **M**, **.** and **,**, and check the player setup for your system.

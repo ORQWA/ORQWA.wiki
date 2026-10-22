@@ -311,6 +311,19 @@ buildings and clearings stay open. **Regenerate world** also adds them to an old
 
 ![A fern growing beneath the trees beside the Gurten climb](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/fern-forest.jpg)
 
+### Rivers and lakes
+
+Rivers descend along their course with a level surface across their width. Their water
+does not climb the valley sides or nearby road embankments, and the riverbed follows the
+water level. Tall banks have broader transitions and exposed steep sides show rock.
+Lakes stay level. These surfaces use the terrain and map data already in
+your course, so they work offline.
+
+For a course with an older kept world, choose **Regenerate world** on its course page
+to get the corrected rivers.
+
+![The Alpenbrevet river with a level cross-section beneath the valley road](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/alpenbrevet-river-after.jpg)
+
 ### Cities and streets
 
 Dense city blocks have paving between the buildings, and commercial and industrial areas
