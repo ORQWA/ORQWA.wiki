@@ -109,6 +109,33 @@ them again.
 **Trainer difficulty** is the share of the road's gradient you feel (50 % by default, set per
 [rider](https://github.com/ORQWA/ORQWA/wiki/Riders)). Speed always uses the real gradient.
 
+### Wind and bicycle sound
+
+3D course rides have wind and bicycle sound, including workouts on a course. **Wind sound**
+and **Bicycle sound** in the course's ride options and **S → Ride** set their volumes
+independently; **0%** mutes that sound. Both start at **50%** for a new ride-options view.
+
+The wind gets fuller and brighter as you speed up, with irregular gusts and recorded leaf
+rustle. Weather changes the breeze. The chain follows your cadence and effort; when you
+stop pedaling, the freewheel ticks with wheel speed and slows as you lose speed. An explicit
+zero cadence counts as coasting even while a device still reports an earlier power value.
+If your devices report no cadence, ORQWA estimates chain movement while they report power.
+
+Each successful **virtual gear change** has a quiet lever action followed by the recorded
+rattle and settling of the chain moving between gears, whether you shift with the keyboard,
+a Bluetooth shifter or the phone remote. The transfer follows your cadence and effort and
+blends back into the regular chain sound. Shift while coasting and you hear the lever first;
+the chain engages when you pedal again. Stop pedaling during a transfer and its chain
+movement waits too. **Bicycle sound** sets its volume. Rapid shifts can overlap; pressing beyond the easiest or
+hardest gear, or selecting the current gear again, stays quiet. Paused shifts are not
+replayed on resume. With a real cassette, the trainer does not report your gear changes,
+so ORQWA cannot add this sound to physical shifts.
+
+Sound stops when you pause or end the ride and starts fresh when you resume. It continues
+in the overlay during a 3D course ride. Video rides play their original sound instead;
+workouts without a course stay quiet. Everything is bundled and works offline. Rain changes
+the wind strength; there is no separate rain sound or location-specific soundscape yet.
+
 ### Music
 
 **M**, **.** and **,** control the music app you listen to:
@@ -312,18 +339,16 @@ buildings and clearings stay open. **Regenerate world** also adds them to an old
 
 ![A fern growing beneath the trees beside the Gurten climb](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/fern-forest.jpg)
 
-### Rivers and lakes
+### Rocks and cliffs
 
-Rivers descend along their course with a level surface across their width. Their water
-does not climb the valley sides or nearby road embankments, and the riverbed follows the
-water level. Tall banks have broader transitions and exposed steep sides show rock.
-Lakes stay level. These surfaces use the terrain and map data already in
-your course, so they work offline.
+Exposed cliffs have irregular fractures and broad variations in the stone, so their broken
+faces remain visible from the road and the overview camera. Boulders have asymmetric shapes
+with weathered broken faces and the same mineral surface. These visual improvements also
+appear in courses with a kept world; you do not need to regenerate them.
 
-For a course with an older kept world, choose **Regenerate world** on its course page
-to get the corrected rivers.
+![Fractured rock on a wooded hillside from the overview camera](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/rock-cliff-overview.jpg)
 
-![The Alpenbrevet river with a level cross-section beneath the valley road](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/issues/alpenbrevet-river-after.jpg)
+![Weathered boulders with asymmetric broken faces](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/models/vegetation/rock_pair.jpg)
 
 ### Cities and streets
 

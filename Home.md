@@ -72,11 +72,15 @@ to reduce power use; the graphics settings offer other limits and Unlimited.
 Read about the [3D world, forests and ferns](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#the-3d-world).
 Tune [tree density and distance separately in Graphics](https://github.com/ORQWA/ORQWA/wiki/Settings#trees-and-forests)
 for this computer; distant trees automatically use simpler detail to reduce rendering cost.
-See how [rivers and lakes](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#rivers-and-lakes)
-follow their valleys, and regenerate an older kept world for the corrected rivers.
+See the [natural rocks and cliffs](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#rocks-and-cliffs)
+from the road and overview camera.
 Explore the [city ground, rounded sidewalks and curbs, benches and building surroundings](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets).
 Control your [music during a ride](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#music)
 with **M**, **.** and **,**, and check the player setup for your system.
+Adjust [wind and bicycle sound](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#wind-and-bicycle-sound)
+before or during a 3D ride: gusting wind follows your speed, the chain your pedaling, and the
+freewheel your coasting. Virtual shifts include the lever action and the chain transferring
+and settling, following your pedaling.
 Browse the [screenshot gallery](https://github.com/ORQWA/ORQWA/blob/main/docs/screenshots.md)
 for current app screens, workouts, cities, woodland and mountain routes.
 
