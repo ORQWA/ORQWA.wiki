@@ -7,16 +7,19 @@ Download the archive for your system from the
 Tagged releases include the app and the command-line tool; you do not need a GitHub account
 to download them. Between releases, builds are also available from the
 [latest successful CI run on main](https://github.com/ORQWA/ORQWA/actions/workflows/ci.yml?query=branch%3Amain)
-(sign in to GitHub to download its artifacts):
+(sign in to GitHub to download its artifacts). Release files carry their version, as in
+`ORQWA-0.5.2-windows-x86_64.msi`; the CI run's files are named without it. The Windows installer
+and the Android APK are on the release page without the version too, the same files, for
+ORQWA's own updates.
 
 | System | Download | Keep together |
 |---|---|---|
-| macOS (Apple silicon) | `ORQWA-macos-arm64.zip` | — |
-| Windows | `ORQWA-windows-x86_64.msi` (installer) or `ORQWA-windows-x86_64.zip` | `ORQWA.exe` and `orqwa_gd.dll`, if you use the zip |
-| Linux (x86_64, arm64) | `ORQWA-linux-<arch>.tar.gz` | `ORQWA.<arch>` and `liborqwa_gd.so` |
-| Android tablets (64-bit, Android 7+) | `ORQWA-android-arm64.apk` | — |
+| macOS (Apple silicon) | `ORQWA-<version>-macos-arm64.zip` | — |
+| Windows | `ORQWA-<version>-windows-x86_64.msi` (installer) or `ORQWA-<version>-windows-x86_64.zip` | `ORQWA.exe` and `orqwa_gd.dll`, if you use the zip |
+| Linux (x86_64, arm64) | `ORQWA-<version>-linux-<arch>.tar.gz` | `ORQWA.<arch>` and `liborqwa_gd.so` |
+| Android tablets (64-bit, Android 7+) | `ORQWA-<version>-android-arm64.apk` | — |
 
-On **Windows**, the installer is the easy way: open `ORQWA-windows-x86_64.msi`, allow it to
+On **Windows**, the installer is the easy way: open `ORQWA-<version>-windows-x86_64.msi`, allow it to
 make changes, and ORQWA is in Program Files with an entry in the Start menu. Remove it like
 any other app under **Settings → Apps → Installed apps**. ORQWA tells you when a newer
 version is out and installs it for you
@@ -29,7 +32,7 @@ Linux builds need glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+, Fedora 36+).
 ### On an Android tablet
 
 ORQWA runs on Android tablets beside the trainer (phones too, with the Low graphics preset it
-starts with). It is not in the Play Store: download `ORQWA-android-arm64.apk` from the
+starts with). It is not in the Play Store: download `ORQWA-<version>-android-arm64.apk` from the
 [Releases page](https://github.com/ORQWA/ORQWA/releases) on the tablet and open
 it.
 
