@@ -14,7 +14,7 @@ to download them. Between releases, builds are also available from the
 | macOS (Apple silicon) | `ORQWA-macos-arm64.zip` | — |
 | Windows | `ORQWA-windows-x86_64.msi` (installer) or `ORQWA-windows-x86_64.zip` | `ORQWA.exe` and `orqwa_gd.dll`, if you use the zip |
 | Linux (x86_64, arm64) | `ORQWA-linux-<arch>.tar.gz` | `ORQWA.<arch>` and `liborqwa_gd.so` |
-| Android tablets (64-bit, Android 7+) | `ORQWA-android-arm64.apk` | — |
+| Android tablets (64-bit, Android 10 or newer; tested on Android 16) | `ORQWA-android-arm64.apk` | — |
 
 On **Windows**, the installer is the easy way: open `ORQWA-windows-x86_64.msi`, allow it to
 make changes, and ORQWA is in Program Files with an entry in the Start menu. Remove it like
@@ -28,20 +28,25 @@ Linux builds need glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+, Fedora 36+).
 
 ### On an Android tablet
 
-ORQWA runs on Android tablets beside the trainer (phones too, with the Low graphics preset it
-starts with). It is not in the Play Store: download `ORQWA-android-arm64.apk` from the
+ORQWA runs on Android tablets beside the trainer. It is tried on a Galaxy Tab S7 with Android
+16; other tablets and phones may work, untested (it starts with the Low graphics preset). It is not in the Play Store: download `ORQWA-android-arm64.apk` from the
 [Releases page](https://github.com/ORQWA/ORQWA/releases) on the tablet and open
 it.
 
 - **Installing:** Android asks you to allow your browser (or file manager) to
   **install unknown apps**; allow it, go back and tap **Install**. Google Play Protect may warn
-  about an app it does not know: tap **More details → Install anyway**.
+  about an app it does not know: tap **More details → Install anyway**. With Android's
+  **Advanced Protection** on, no app may install apps, the browser included, and it allows no
+  exception: turn it off in Android's settings for the install and back on afterwards
+  ([where](https://github.com/ORQWA/ORQWA/wiki/Settings#updates)), or install with `adb install ORQWA-android-arm64.apk`.
 - **Bluetooth:** at the first start ORQWA asks for **Nearby devices**, to find and connect your
   trainer and sensors. Before Android 12, Android calls that permission **Location**; ORQWA
   never reads your location.
 - **Updating:** ORQWA tells you when a newer version is out, and **Update now** installs it
   ([Settings → About](https://github.com/ORQWA/ORQWA/wiki/Settings#updates)).
-  The first time, Android asks you to allow ORQWA to **install unknown apps**. ORQWA 0.5.1 and
+  The first time, Android asks you to allow ORQWA to **install unknown apps**; with Advanced
+  Protection on, ORQWA tells you it cannot (see
+  [Updates](https://github.com/ORQWA/ORQWA/wiki/Settings#updates)). ORQWA 0.5.1 and
   older cannot install updates themselves: download the newer `.apk` once and open it; it
   installs over the old one and keeps your rides.
 - **Uninstalling removes your rides, riders and courses with the app**, as Android deletes an
