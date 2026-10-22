@@ -19,39 +19,7 @@ details both:
 | High | stronger GPUs |
 | Ultra | fast GPUs |
 
-### Trees and forests
-
-Tree density and distance rise with the preset. **Low** draws fewer trees nearby to keep
-riding smooth; **Ultra** keeps dense woods visible farther away. Medium and High sit between
-them:
-
-| Preset | Share of trees drawn | Tree distance |
-|---|---|---|
-| Low | about 1 in 8 | 600 m |
-| Medium | about 1 in 4 | 1,200 m |
-| High | about 1 in 2 | 2,200 m |
-| Ultra | all | 3,240 m |
-
-Changing quality applies from the next ride, including on a course already open or with a
-kept world. It needs no regeneration. **Tree density** below sets the amount of trees apart
-from the preset: **Auto** follows it, or choose **Low**, **Medium**, **High** or **Ultra**
-using the shares above. **View distance** controls their distance independently. For example,
-keep Ultra graphics and choose Low tree density to try fewer trees with the same effects.
-**All details as the preset** returns Tree density to Auto.
-
-Tree detail also adjusts automatically with distance and the size of the tree on screen.
-Nearby trees retain their full detail; farther trees and their shadows use simpler forms
-while keeping the forest's chosen population. This works on kept worlds without regeneration
-and needs no extra setting.
-
-![Dense woodland with automatic distant tree detail](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/views/forest-lod-drone.jpg)
-
-For best performance on a weaker computer,
-choose Low and leave details on Auto.
-
-| Low | Ultra |
-|---|---|
-| ![Fewer nearby trees on Low](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/views/forest-low.jpg) | ![Dense woodland on Ultra](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/views/forest-ultra.jpg) |
+If riding is slow or jerky, choose a lower preset and leave details on **Auto**.
 
 ### Graphics details
 
@@ -72,46 +40,28 @@ preset has it; **All details as the preset** sets them all back:
 | Frame rate limit | Auto: 60 fps at every preset; Unlimited, 30–144 fps |
 | V-Sync | Off, On: no tearing, at most the screen's refresh rate |
 
-ORQWA caps rendering at **60 fps by default**, including on high-refresh displays, to reduce
-power use. A frame rate limit you choose takes precedence; **Unlimited** removes the cap.
-V-Sync may limit the rate further to the screen's refresh rate. Graphics changes apply from
-the next ride.
+Changes apply from the next ride. **Tree density** and **View distance** can be lowered
+independently for better performance. The default frame rate limit is **60 fps**;
+V-Sync can limit it further to the screen's refresh rate.
 
-If a ride stays well below 60 fps, ORQWA suggests a lower preset. **Full screen** (or **F11**
-on any page) is remembered for next time. All of these stay with this computer, even when your riders
-and rides [follow you to another one](https://github.com/ORQWA/ORQWA/wiki/Riders#where-the-data-lives).
-
-Text and buttons are as large as your system draws its own on that screen: set by the display
-scaling on Windows and the resolution (Larger Text … More Space) on macOS; on Linux under X11,
-which has no such setting, ORQWA picks a size from the screen. Resizing the window does not
-make them larger or smaller: a smaller window rearranges the pages to fit, down to 1024 × 640,
-and a larger one or full screen shows more. Only the
-[overlay](https://github.com/ORQWA/ORQWA/wiki/Overlay) grows and shrinks with its
-window.
+Toggle **Full screen** here or with **F11** / **Alt + Enter**. Graphics and full-screen
+settings are remembered for this computer.
+To make text and buttons larger, change your system's display scaling.
 
 ![The settings: graphics](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/settings-graphics.png)
 
 ## Courses
 
-Before a ride, ORQWA builds the course's 3D world from its file: a few seconds for a short
-climb, half a minute or more for a long course. **Keep courses ready to ride** keeps each
-course's world on this computer once built, when you first ride the course or prepare it from a
-GPX file. Pressing **Ride** on it again then starts within a second or two.
+Enable **Keep courses ready to ride** to save prepared worlds on this computer and start
+repeat rides faster. It is off by default and uses about **1 GB per 100 km** of course;
+the tab shows total disk usage.
 
-A kept world takes about 10 MB per kilometre of route, around 1 GB for a 100 km course, so this
-is off until you turn it on; the tab tells how much room the kept worlds take. They stay in
-ORQWA's cache folder, never in the course file, which stays as small to share, nor with your
-riders and rides in a synced folder. Turned on with a course open, that course is kept at
-once.
+When **Regenerate world** appears on a course page, use it to rebuild the saved world with
+the current version of ORQWA. You can keep riding the saved version until then.
+Incompatible saved worlds rebuild automatically.
 
-Kept worlds stay when you update ORQWA. If an update changes how worlds look, a course with a
-kept world shows **Regenerate world** on its page: it builds the world with the new version and
-keeps it in place of the old one. Until you press it, the course rides at once in the world
-kept before. Now and then an update cannot use the kept worlds at all; then each course is
-built again on its next ride and kept as before.
-
-A kept world goes when you delete its course, also on another computer sharing your courses,
-and they all go when you turn this off.
+Deleting a course removes its saved world. Turning this setting off removes all saved worlds;
+course files and recorded rides are kept.
 
 ![The settings: courses](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/settings-courses.png)
 
@@ -133,18 +83,13 @@ tells you on the start page, or once your ride is over:
   Android then closes; open ORQWA again. The first time, Android asks you to allow ORQWA to
   **install unknown apps**: allow it and go back. Android may also ask you to confirm the
   update. Your rides and settings stay as they are.
-  With Android's **Advanced Protection** on, or on a tablet an administrator manages, no app may
-  install apps and there is no exception for one: ORQWA says so instead of downloading. To let it
-  update itself, turn Advanced Protection off in Android's settings, then **Check for updates**
-  again; you can turn it back on afterwards. It is under **Security & privacy**; on the Tab S7
-  (LineageOS, in German) the switch is **Datenschutz & Sicherheit → Erweiterte Sicherheit →
-  Geräteschutz**.
-  With it on, only `adb` installs ORQWA (`adb install -r ORQWA-android-arm64.apk`).
+  If **Advanced Protection** or an administrator blocks installation, see
+  [Android installation](https://github.com/ORQWA/ORQWA/wiki/Getting-started#on-an-android-tablet).
 - **On macOS and Linux**, **Open the release page** shows the new version to download.
 - **What's new** opens the release notes; **Later** asks again the next time ORQWA starts.
 
 **Look for updates when ORQWA starts** turns this off for this computer; **Check for updates**
-looks right away. Builds started from the Godot editor never look on their own.
+looks right away.
 
 ORQWA is free software under the GNU General Public License, version 3, with its source code
 on [GitHub](https://github.com/ORQWA/ORQWA). The list below shows the licence of

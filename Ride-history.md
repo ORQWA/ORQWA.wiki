@@ -3,13 +3,10 @@
 ## Quick summary
 
 Reaching the finish opens a **Ride summary** dialog over the ride automatically.
-The bottom control bar no longer has a finish flag; the summary opens itself.
 **Finish & save** opens the same dialog when you finish early or end a workout.
 It shows time, distance and climbing, plus average power, heart rate and cadence where recorded,
 in your chosen units.
-Any power PRs appear beneath those figures as **★ Best 5 s: 250 W**, for example: the best
-average watts over that duration. The same records appear in the full details. If the ride
-has no power PRs, the quick summary leaves that section out.
+New power records appear beneath those figures with a **★**.
 
 ![The quick summary dialog](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/summary-quick.png)
 
@@ -68,7 +65,6 @@ Records count per rider and per course.
 
 ## Where the rides live
 
-Each ride is a FIT file with a small JSON file beside it, under `profiles/<rider>/rides/` in
-the data directory. To list hundreds of rides without opening each file, ORQWA keeps an index
-of them in its cache folder; it follows the files by itself and can be deleted at any time.
+Back up `profiles/<rider>/` in the data directory to keep the rider's rides and settings.
+Use **Export FIT file** to save an individual ride elsewhere.
 

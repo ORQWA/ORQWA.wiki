@@ -9,9 +9,7 @@ Your library starts with one course, **Twann – Chasseral**: 20.4 km and 1,190 
 from Twann on Lake Biel up to the Chasseral in the Swiss Jura. It comes with ORQWA, ready to
 ride offline, so you can try a ride before importing your own routes.
 
-It is a course like any other: rename or delete it on its page. ORQWA adds it only when there
-is no library folder yet, as on its first start, so a deleted sample stays gone and updating
-ORQWA leaves an existing library as it is.
+Rename or delete it on its course page.
 
 ## Import a course
 
@@ -20,21 +18,13 @@ ORQWA leaves an existing library as it is.
 2. Choose a GPX file, or a `.tqc` file someone sent you.
 3. Name the course. ORQWA downloads terrain and map data and adds it to your library.
 
-While a course is prepared — on import, and when you press **Ride** on a course whose 3D
-world is not built yet — the page lists each step as a build log: the step under way with
-its count (`143 / 412 tiles`) and how long it has taken, the finished ones ticked with their
-time, and at the end how long the whole took. A long course takes minutes; the log shows it
-moving.
-
-ORQWA snaps the track onto the real roads (OpenStreetMap) and takes heights from a terrain
-model, so GPS noise and shortcuts through tunnels disappear. **Cancel** stops a slow import;
-importing again later resumes where it stopped.
+Preparation can take several minutes for a long course; the page shows progress.
+**Cancel** stops an import. Importing again later resumes where it stopped.
 
 For videos, see [Video courses](https://github.com/ORQWA/ORQWA/wiki/Video-courses).
 
-Before riding in 3D, set **Wind sound** and **Bicycle sound** in the ride options. Each has
-its own volume, with zero to mute it; change them during the ride under **S → Ride** too.
-[How riding sound responds](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#wind-and-bicycle-sound).
+For cameras, sound and ride controls, see
+[Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#during-a-ride).
 
 ## Find a course
 
