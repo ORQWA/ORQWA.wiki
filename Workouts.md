@@ -68,7 +68,8 @@ heart-rate holds keep their powers and steps.
 | **20-minute test** | Warm-up, then 20 minutes all out | 95 % of the 20 minutes | 59 min |
 | **2 × 8-minute test** | Warm-up, two 8-minute efforts | 90 % of their average | 51 min |
 
-The summary shows the FTP found, with a button to use it. During the all-out parts of the
+Choose **View details** on the finish summary to see the FTP found, with a button to use it.
+During the all-out parts of the
 20-minute and 2 × 8 tests the trainer rides like a flat road: you set the pace with your gears.
 The ramp test ends by itself when your cadence stays below 50 rpm for 10 s. It suits beginners.
 
