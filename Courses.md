@@ -26,18 +26,6 @@ For videos, see [Video courses](https://github.com/ORQWA/ORQWA/wiki/Video-course
 For cameras, sound and ride controls, see
 [Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#during-a-ride).
 
-## Road data
-
-The prepared map supplies road types and paving for both your route and the roads around
-it. Widths and markings are approximate where measurements are missing. Gravel in the
-scenery represents an unpaved surface; it does not identify the exact material or condition
-you would encounter outdoors. Paved cycleways keep their narrow profile when ridden.
-
-All of this comes from the map saved in the course. Starting a ride or rebuilding its world
-needs no extra road-data download.
-
-![A prepared course with its surrounding roads](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/roads/road-types.jpg)
-
 ## Find a course
 
 The row beside **Your courses** helps in a large library:
