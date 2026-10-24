@@ -120,8 +120,7 @@ topped, 8.0 % average.") or **off**. Rides sped up or jumped with the
 set no records. A power record is told once the effort tops out, and only once you have
 earlier rides to beat. A workout step counts as held from a minute at 75 % of your FTP or
 more, ridden to its end with your average power within 5 % of its target. The finish is told
-by the ride's [summary](https://github.com/ORQWA/ORQWA/wiki/Ride-history#quick-summary), with
-the ride's highlights.
+by the ride's [summary](https://github.com/ORQWA/ORQWA/wiki/Ride-history#quick-summary).
 
 ### Music
 

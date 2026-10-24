@@ -4,20 +4,14 @@
 
 Reaching the finish opens a **Ride summary** dialog over the ride automatically.
 **Finish & save** opens the same dialog when you finish early or end a workout.
-Its **highlights** come first, in the [voice](https://github.com/ORQWA/ORQWA/wiki/Riders#profile)
-you chose (plain facts when it is off):
-
-- the finish: how far, how high, or how long on a flat ride;
-- new records against your earlier rides, with a **★**: the whole course, each climb, an FTP
-  test's higher FTP;
-- your first ride on the course;
-- your week, Monday to Sunday: how many rides so far, or how many of those you
-  [plan](https://github.com/ORQWA/ORQWA/wiki/Riders#profile), and from the second ride on
-  their TSS added up.
-
-It then shows time, distance and climbing, plus average power, heart rate and cadence where
+It shows time, distance and climbing, plus average power, heart rate and cadence where
 recorded, in your chosen units. New power records appear beneath those figures with a **★**.
-Simulated rides with the fake trainer only tell of their finish.
+
+Above them, one line in your [voice](https://github.com/ORQWA/ORQWA/wiki/Riders#profile)
+(plain facts when it is off) says whether this was your first ride on the course, or else how
+far into your week you are, Monday to Sunday: the rides so far, or against the number you
+[plan](https://github.com/ORQWA/ORQWA/wiki/Riders#profile). A single ride with no plan, and
+rides simulated with the fake trainer, get no line.
 
 ![The quick summary dialog](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/summary-quick.png)
 
@@ -29,8 +23,8 @@ without starting automatic uploads. Aborting a ride without saving shows no summ
 ## Full details
 
 Choose **View details** for charts, records, export and manual uploads, then keep the ride with
-**Done** or **Discard ride**. Kept rides are also on the **History** tab. The highlights head
-every ride's details there too.
+**Done** or **Discard ride**. Kept rides are also on the **History** tab, where the same line
+heads every ride's details.
 
 ![A ride's summary](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/summary.png)
 
