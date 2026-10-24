@@ -8,13 +8,14 @@ sensors.
 Download the `orqwa-cli` archive for your system from
 [Releases](https://github.com/ORQWA/ORQWA/releases) and unpack it. Between
 releases, use a successful [CI run on main](https://github.com/ORQWA/ORQWA/actions/workflows/ci.yml?query=branch%3Amain)
-(sign in to download workflow artifacts):
+(sign in to download workflow artifacts). Release archives carry their version
+(`orqwa-cli-0.5.2-linux-x86_64.tar.gz`); the CI run's are named without it:
 
 | System | Download | Notes |
 |---|---|---|
-| macOS | `orqwa-cli-macos-arm64.tar.gz` | Unsigned: run `xattr -d com.apple.quarantine orqwa-cli`, and allow your terminal Bluetooth access |
-| Windows | `orqwa-cli-windows-x86_64.zip` | Run `.\orqwa-cli.exe` in PowerShell; Bluetooth must be on |
-| Linux | `orqwa-cli-linux-<arch>.tar.gz` | glibc 2.35+; the `bluetooth` service running, adapter on (`bluetoothctl power on`) |
+| macOS | `orqwa-cli-<version>-macos-arm64.tar.gz` | Unsigned: run `xattr -d com.apple.quarantine orqwa-cli`, and allow your terminal Bluetooth access |
+| Windows | `orqwa-cli-<version>-windows-x86_64.zip` | Run `.\orqwa-cli.exe` in PowerShell; Bluetooth must be on |
+| Linux | `orqwa-cli-<version>-linux-<arch>.tar.gz` | glibc 2.35+; the `bluetooth` service running, adapter on (`bluetoothctl power on`) |
 
 ## Find devices
 

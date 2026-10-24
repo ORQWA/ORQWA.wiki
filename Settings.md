@@ -1,8 +1,8 @@
 # Settings
 
 The cog at the top right of the start page opens the settings: **Graphics** for how ORQWA
-looks on this computer, **Courses** for keeping them ready to ride, and **About** for which
-ORQWA you have and its licences. Changes apply as you make them; **Done** closes the settings.
+looks on this computer, **Courses** for keeping them ready to ride, **Sound** for ORQWA's own
+sounds, and **About** for which ORQWA you have and its licences. Changes apply as you make them; **Done** closes the settings.
 
 Riders, zones, language and the HUD are each rider's own, in [Rider settings](https://github.com/ORQWA/ORQWA/wiki/Riders);
 during a ride, the ride bar's cog opens the [ride settings](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#during-a-ride).
@@ -19,6 +19,10 @@ details both:
 | High | stronger GPUs |
 | Ultra | fast GPUs |
 
+If riding is slow or jerky, choose a lower preset and leave details on **Auto**.
+
+### Graphics details
+
 **Details** below set single things apart from the preset. Each starts at **Auto**, as the
 preset has it; **All details as the preset** sets them all back:
 
@@ -28,50 +32,47 @@ preset has it; **All details as the preset** sets them all back:
 | Ambient occlusion | Off, On: soft shade in corners and creases |
 | Reflections on water | Off, On: water mirrors the land, not only the sky |
 | Bloom | Off, On: a soft glow round bright light |
-| View distance | Low, Medium, High, Ultra |
+| View distance | Low, Medium, High, Ultra: also how far trees are drawn |
+| Tree density | Low, Medium, High, Ultra: how many trees, independently of distance |
 | Grass | Off, Near, Medium, Far |
 | Anti-aliasing | Off, FXAA, MSAA 2×, MSAA 4×: smoother edges |
 | Render scale | 50–100 %: below 100 % draws the world smaller and scales it up, for speed |
-| Frame rate limit | Unlimited, 30–144 fps |
+| Frame rate limit | Auto: 60 fps at every preset; Unlimited, 30–144 fps |
 | V-Sync | Off, On: no tearing, at most the screen's refresh rate |
 
-If a ride stays well below 60 fps, ORQWA suggests a lower preset. **Full screen** (or **F11**
-on any page) is remembered for next time. All of these stay with this computer, even when your riders
-and rides [follow you to another one](https://github.com/ORQWA/ORQWA/wiki/Riders#where-the-data-lives).
+Changes apply from the next ride. **Tree density** and **View distance** can be lowered
+independently for better performance. The default frame rate limit is **60 fps**;
+V-Sync can limit it further to the screen's refresh rate.
 
-Text and buttons are as large as your system draws its own on that screen: set by the display
-scaling on Windows and the resolution (Larger Text … More Space) on macOS; on Linux under X11,
-which has no such setting, ORQWA picks a size from the screen. Resizing the window does not
-make them larger or smaller: a smaller window rearranges the pages to fit, down to 1024 × 640,
-and a larger one or full screen shows more. Only the
-[overlay](https://github.com/ORQWA/ORQWA/wiki/Overlay) grows and shrinks with its
-window.
+Toggle **Full screen** here or with **F11** / **Alt + Enter**. Graphics and full-screen
+settings are remembered for this computer.
+To make text and buttons larger, change your system's display scaling.
 
 ![The settings: graphics](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/settings-graphics.png)
 
 ## Courses
 
-Before a ride, ORQWA builds the course's 3D world from its file: a few seconds for a short
-climb, half a minute or more for a long course. **Keep courses ready to ride** keeps each
-course's world on this computer once built, when you first ride the course or prepare it from a
-GPX file. Pressing **Ride** on it again then starts within a second or two.
+Enable **Keep courses ready to ride** to save prepared worlds on this computer and start
+repeat rides faster. It is off by default and uses about **1 GB per 100 km** of course;
+the tab shows total disk usage.
 
-A kept world takes about 10 MB per kilometre of route, around 1 GB for a 100 km course, so this
-is off until you turn it on; the tab tells how much room the kept worlds take. They stay in
-ORQWA's cache folder, never in the course file, which stays as small to share, nor with your
-riders and rides in a synced folder. Turned on with a course open, that course is kept at
-once.
+When **Regenerate world** appears on a course page, use it to rebuild the saved world with
+the current version of ORQWA. You can keep riding the saved version until then.
+Incompatible saved worlds rebuild automatically.
 
-Kept worlds stay when you update ORQWA. If an update changes how worlds look, a course with a
-kept world shows **Regenerate world** on its page: it builds the world with the new version and
-keeps it in place of the old one. Until you press it, the course rides at once in the world
-kept before. Now and then an update cannot use the kept worlds at all; then each course is
-built again on its next ride and kept as before.
-
-A kept world goes when you delete its course, also on another computer sharing your courses,
-and they all go when you turn this off.
+Deleting a course removes its saved world. Turning this setting off removes all saved worlds;
+course files and recorded rides are kept.
 
 ![The settings: courses](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/settings-courses.png)
+
+## Sound
+
+**Play a chime with the ride's moments** plays two short bell notes whenever a card tells of a
+[moment of the ride](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#moments), also in
+the overlay. It is on by default and applies to every rider on this installation; **Play the
+chime** lets you hear it. The rider's [voice](https://github.com/ORQWA/ORQWA/wiki/Riders#profile)
+set to off also silences it. Wind, bicycle and video sound are chosen for each ride in its
+options.
 
 ## About
 
@@ -87,11 +88,17 @@ tells you on the start page, or once your ride is over:
 - **On Windows**, **Update now** downloads the installer, closes ORQWA, installs the new
   version and starts it again. Windows asks for permission, as ORQWA is installed for all users.
   Your rides and settings stay as they are.
-- **On macOS, Linux and Android**, **Open the release page** shows the new version to download.
+- **On Android**, **Update now** downloads the new version and installs it over ORQWA, which
+  Android then closes; open ORQWA again. The first time, Android asks you to allow ORQWA to
+  **install unknown apps**: allow it and go back. Android may also ask you to confirm the
+  update. Your rides and settings stay as they are.
+  If **Advanced Protection** or an administrator blocks installation, see
+  [Android installation](https://github.com/ORQWA/ORQWA/wiki/Getting-started#on-an-android-tablet).
+- **On macOS and Linux**, **Open the release page** shows the new version to download.
 - **What's new** opens the release notes; **Later** asks again the next time ORQWA starts.
 
 **Look for updates when ORQWA starts** turns this off for this computer; **Check for updates**
-looks right away. Builds started from the Godot editor never look on their own.
+looks right away.
 
 ORQWA is free software under the GNU General Public License, version 3, with its source code
 on [GitHub](https://github.com/ORQWA/ORQWA). The list below shows the licence of

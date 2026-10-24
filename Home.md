@@ -21,9 +21,10 @@ This wiki helps you get set up, find your first course and make the most of your
 ## Your first ride
 
 1. **[Download ORQWA](https://github.com/ORQWA/ORQWA/releases)** for macOS, Windows, Linux or Android, then follow the [installation guide](https://github.com/ORQWA/ORQWA/wiki/Getting-started#install).
-2. **[Connect your trainer](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#devices)** under *Devices*. See [supported trainers, including Tacx NEO 2 Smart](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#supported-trainers) (hardware check pending).
+2. **[Connect your trainer](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#devices)** under *Devices*. See [tested devices](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#tested-devices).
 3. **[Set up your rider](https://github.com/ORQWA/ORQWA/wiki/Riders)**: weight, FTP, maximum heart rate.
 4. **[Ride the sample course](https://github.com/ORQWA/ORQWA/wiki/Courses#the-sample-course)**, or [import a GPX route](https://github.com/ORQWA/ORQWA/wiki/Courses#import-a-course) or a [ride video](https://github.com/ORQWA/ORQWA/wiki/Video-courses), then press **Ride**.
+5. Press **P** to pause. Choose **Finish & save**, then **Done** to keep the ride.
 
 ## Why ORQWA?
 
@@ -57,23 +58,20 @@ We know it sounds a little **orqward**. We originally called it **Torqa**, but w
       <a href="https://github.com/ORQWA/ORQWA/wiki/Overlay">Overlay</a>
     </td>
     <td>
+      <a href="https://github.com/ORQWA/ORQWA/wiki/Ride-history#quick-summary">Finish summary</a><br>
       <a href="https://github.com/ORQWA/ORQWA/wiki/Ride-history">Ride history</a><br>
       <a href="https://github.com/ORQWA/ORQWA/wiki/Analysis">Analysis</a><br>
-      <a href="https://github.com/ORQWA/ORQWA/wiki/Uploading-rides">Uploading rides</a>
+      <a href="https://github.com/ORQWA/ORQWA/wiki/Uploading-rides">Uploading rides</a><br>
+      <a href="https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices">Syncing between devices</a>
     </td>
   </tr>
 </table>
 
-Graphics, full screen, keeping courses ready to ride, ORQWA's version and its licences are in
-the [settings](https://github.com/ORQWA/ORQWA/wiki/Settings), behind the cog at the top right.
-Read about the [3D world, forests and ferns](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#the-3d-world).
-Explore the [city ground, sidewalks, benches and building surroundings](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets).
+Open [Settings](https://github.com/ORQWA/ORQWA/wiki/Settings) with the cog at the top right
+to change graphics, keep courses ready to ride or check for updates.
 Browse the [screenshot gallery](https://github.com/ORQWA/ORQWA/blob/main/docs/screenshots.md)
-for current app screens, workouts, cities, woodland and mountain routes.
+to see ORQWA in use.
 
 For testers: the [command-line tool](https://github.com/ORQWA/ORQWA/wiki/Command-line-tool) rides a trainer without the app.
-
-Choose your [language and inspect error details](https://github.com/ORQWA/ORQWA/wiki/Riders#language-and-error-details)
-in ORQWA; technical details remain available after notifications disappear.
 
 [Project overview](https://github.com/ORQWA/ORQWA/blob/main/README.md) · [Development](https://github.com/ORQWA/ORQWA/blob/main/docs/development.md) · [Translating](https://github.com/ORQWA/ORQWA/blob/main/docs/translating.md)

@@ -1,7 +1,30 @@
 # Ride history
 
-After every ride its **summary** appears: name the ride, upload it, then keep it with **Done**
-or **Discard ride**. Kept rides are on the **History** tab.
+## Quick summary
+
+Reaching the finish opens a **Ride summary** dialog over the ride automatically.
+**Finish & save** opens the same dialog when you finish early or end a workout.
+It shows time, distance and climbing, plus average power, heart rate and cadence where
+recorded, in your chosen units. New power records appear beneath those figures with a **★**.
+
+Above them, one line in your [voice](https://github.com/ORQWA/ORQWA/wiki/Riders#profile)
+(plain facts when it is off) says whether this was your first ride on the course, or else how
+far into your week you are, Monday to Sunday: the rides so far, or against the number you
+[plan](https://github.com/ORQWA/ORQWA/wiki/Riders#profile). A single ride with no plan, and
+rides simulated with the fake trainer, get no line.
+
+![The quick summary dialog](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/summary-quick.png)
+
+Use the pencil to name the ride. **Done** keeps it, returns home and starts any automatic
+uploads you configured. **Discard ride** asks for confirmation before deleting it.
+Closing the dialog with Escape or its close button returns home with the saved ride kept,
+without starting automatic uploads. Aborting a ride without saving shows no summary.
+
+## Full details
+
+Choose **View details** for charts, records, export and manual uploads, then keep the ride with
+**Done** or **Discard ride**. Kept rides are also on the **History** tab, where the same line
+heads every ride's details.
 
 ![A ride's summary](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/summary.png)
 
@@ -43,12 +66,15 @@ ORQWA finds the climbs on every route and rates them by length × gradient:
 | HC | 80 000 | Alpe d'Huez |
 
 While riding, a panel shows the climb's category, distance to the top and your time against
-your best. At each summit and at the finish you see whether it is a **personal record** (★).
+your best. At each summit a [card](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#moments)
+tells you whether it is a **personal record** (★); the finish's record is in the summary.
 Records count per rider and per course.
 
 ## Where the rides live
 
-Each ride is a FIT file with a small JSON file beside it, under `profiles/<rider>/rides/` in
-the data directory. To list hundreds of rides without opening each file, ORQWA keeps an index
-of them in its cache folder; it follows the files by itself and can be deleted at any time.
+Back up `profiles/<rider>/` in the data directory to keep the rider's rides and settings.
+Use **Export FIT file** to save an individual ride elsewhere.
+
+To keep history on another computer, see
+[Syncing between devices](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices).
 

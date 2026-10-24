@@ -34,11 +34,9 @@ VO2max 5 × 3. **Import…** adds workout files:
 
 With an intervals.icu account connected
 ([Uploading rides](https://github.com/ORQWA/ORQWA/wiki/Uploading-rides#connecting-intervalsicu)),
-the tab shows **Planned for today**: the workouts on your intervals.icu calendar for the day,
-read each time the tab opens. **Choose** puts one into the structured-workout chooser; **Start**
-rides it like any other. The plan stays on intervals.icu: ORQWA keeps nothing of it and plans
-nothing itself. A planned ride without steps is not listed, and without internet the section
-says so while the library stays.
+the tab shows today's structured workouts under **Planned for today**.
+Press **Choose**, then **Start** to ride one. This section needs internet;
+workouts already in your library work offline.
 
 ![Today's planned workouts from intervals.icu on the Workouts tab](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/workouts/planned.png)
 
@@ -68,7 +66,8 @@ heart-rate holds keep their powers and steps.
 | **20-minute test** | Warm-up, then 20 minutes all out | 95 % of the 20 minutes | 59 min |
 | **2 × 8-minute test** | Warm-up, two 8-minute efforts | 90 % of their average | 51 min |
 
-The summary shows the FTP found, with a button to use it. During the all-out parts of the
+Choose **View details** on the finish summary to see the FTP found, with a button to use it.
+During the all-out parts of the
 20-minute and 2 × 8 tests the trainer rides like a flat road: you set the pace with your gears.
 The ramp test ends by itself when your cadence stays below 50 rpm for 10 s. It suits beginners.
 
@@ -76,9 +75,8 @@ The ramp test ends by itself when your cadence stays below 50 rpm for 10 s. It s
 
 ## Holding a heart rate
 
-Heart rate lags power by 30–60 s, so ORQWA changes the power gently: it starts at your **lowest
-power** (your warm-up), rises by at most 30 W a minute and never exceeds your **highest
-power**. Expect to reach the target after 5–10 minutes.
+Set your target heart rate or zone and the **lowest power** and **highest power** allowed.
+ORQWA starts at the lowest power and adjusts gradually. Allow 5–10 minutes to reach the target.
 
 ![Holding zone 3 on its own: the heart rate settles on the dashed target line](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/workouts/heart-rate-hold.png)
 

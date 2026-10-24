@@ -6,9 +6,8 @@
 - [Courses](https://github.com/ORQWA/ORQWA/wiki/Courses)
 - [Video courses](https://github.com/ORQWA/ORQWA/wiki/Video-courses)
 - [Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding)
-- [Supported trainers and Tacx NEO 2 Smart](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#supported-trainers)
-- [3D world, forests and ferns](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#the-3d-world)
-- [Cities, streets and benches](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#cities-and-streets)
+- [Tested devices](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#tested-devices)
+- [Music controls](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#music)
 - [Remote for phone or tablet](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#remote)
 - [Ghosts and pacers](https://github.com/ORQWA/ORQWA/wiki/Ghosts-and-pacers)
 
@@ -19,9 +18,11 @@
 - [Overlay](https://github.com/ORQWA/ORQWA/wiki/Overlay)
 
 **📈 After the ride**
+- [Finish summary](https://github.com/ORQWA/ORQWA/wiki/Ride-history#quick-summary)
 - [Ride history](https://github.com/ORQWA/ORQWA/wiki/Ride-history)
 - [Analysis](https://github.com/ORQWA/ORQWA/wiki/Analysis)
 - [Uploading rides](https://github.com/ORQWA/ORQWA/wiki/Uploading-rides)
+- [Syncing between devices](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices)
 
 **🛠 More**
 - [Screenshot gallery](https://github.com/ORQWA/ORQWA/blob/main/docs/screenshots.md)
