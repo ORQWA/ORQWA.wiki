@@ -1,8 +1,8 @@
 # Settings
 
 The cog at the top right of the start page opens the settings: **Graphics** for how ORQWA
-looks on this computer, **Courses** for keeping them ready to ride, and **About** for which
-ORQWA you have and its licences. Changes apply as you make them; **Done** closes the settings.
+looks on this computer, **Courses** for keeping them ready to ride, **Sound** for ORQWA's own
+sounds, and **About** for which ORQWA you have and its licences. Changes apply as you make them; **Done** closes the settings.
 
 Riders, zones, language and the HUD are each rider's own, in [Rider settings](https://github.com/ORQWA/ORQWA/wiki/Riders);
 during a ride, the ride bar's cog opens the [ride settings](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#during-a-ride).
@@ -64,6 +64,15 @@ Deleting a course removes its saved world. Turning this setting off removes all 
 course files and recorded rides are kept.
 
 ![The settings: courses](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/settings-courses.png)
+
+## Sound
+
+**Play a chime with the ride's moments** plays two short bell notes whenever a card tells of a
+[moment of the ride](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#moments), also in
+the overlay. It is on by default and applies to every rider on this installation; **Play the
+chime** lets you hear it. The rider's [voice](https://github.com/ORQWA/ORQWA/wiki/Riders#profile)
+set to off also silences it. Wind, bicycle and video sound are chosen for each ride in its
+options.
 
 ## About
 

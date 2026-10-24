@@ -96,7 +96,10 @@ Video rides use the video's own sound; workouts without a course have no riding 
 ### Moments
 
 ORQWA tells you when something happens on the ride. A card slides in at the top for a few
-seconds, its figure large and a line below:
+seconds with a short burst of color and a chime (see [Settings](https://github.com/ORQWA/ORQWA/wiki/Settings#sound)),
+its figure large and a line below:
+
+![A climb record told on its card](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride-moment.png)
 
 | Moment | For example |
 |---|---|
