@@ -56,6 +56,10 @@ Enable **Keep courses ready to ride** to save prepared worlds on this computer a
 repeat rides faster. It is off by default and uses about **1 GB per 100 km** of course;
 the tab shows total disk usage.
 
+Under **Kept worlds**, the tab lists each saved world by course name with its size. To free
+disk space without deleting the course, select the bin beside a world. The course stays in
+your library, and its next ride waits while the world is rebuilt and saved again.
+
 When **Regenerate world** appears on a course page, use it to rebuild the saved world with
 the current version of ORQWA. You can keep riding the saved version until then.
 Incompatible saved worlds rebuild automatically.
