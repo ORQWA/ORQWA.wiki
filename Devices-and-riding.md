@@ -93,6 +93,27 @@ For 3D rides, adjust **Wind sound** and **Bicycle sound** in the course's ride o
 or during a ride under **S → Ride**. Set either to **0%** to mute it.
 Video rides use the video's own sound; workouts without a course have no riding sound.
 
+### Moments
+
+ORQWA tells you when something happens on the ride. A card slides in at the top for a few
+seconds, its figure large and a line below:
+
+| Moment | For example |
+|---|---|
+| A climb topped | Climb 2 is done and it averaged 8.0 %. Well climbed! |
+| A climb faster than ever | 14:02 on climb 2 is your best time up there yet! |
+| Halfway | You're halfway there and going really well! |
+| 1 km to go | Just 1 km to go, give it everything you have left! |
+| Every 25 km | 50 km done and you're still going strong! |
+| Your first ride on a course | Your first ride on Gurten, so enjoy the new roads! |
+
+In miles, the milestones come every 25 miles and with 1 mile to go. The **voice** in your
+[profile](https://github.com/ORQWA/ORQWA/wiki/Riders#profile) chooses how they are told:
+**casual and cheering** (the default, with a few lines to vary), **plain facts** ("Climb 2
+topped, 8.0 % average.") or **off**. Rides sped up or jumped with the
+[fake trainer](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#trying-courses-with-the-fake-trainer)
+set no records. The finish is told by the ride's summary.
+
 ### Music
 
 **M**, **.** and **,** control the music app you listen to:

@@ -26,6 +26,7 @@ unfolded card lists them all.
 | Language | The computer's, or one you choose |
 | Rider on the bike | Choose a female or male rider |
 | Ride map | The minimap during rides: colored, or dark like the course cards |
+| Voice | How ORQWA tells you of the [moments of a ride](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#moments): casual and cheering (the default), plain facts, or off |
 | Drivetrain | A single cog with [virtual gears](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#virtual-gears) (the default for new riders), or a cassette |
 | Chainring, cog | With a single cog: the teeth of your chainring and of the cog on the trainer |
 | HUD | The figures on the ride screen, the default or your own (see [Ride HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD)) |
@@ -59,7 +60,7 @@ opens the settings. Every change is kept in your profile and the ride follows it
 - **FTP**: the powers of a structured [workout](https://github.com/ORQWA/ORQWA/wiki/Workouts),
   from the step you are in; an FTP test keeps the FTP it started with.
 - **Zones**: the HUD's colors and a heart-rate zone you hold.
-- **Units**, **language**, **rider on the bike** and **ride map**: the ride screen.
+- **Units**, **language**, **rider on the bike**, **ride map** and **voice**: the ride screen.
 
 ![The ride settings' Profile tab](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride-profile.png)
 
