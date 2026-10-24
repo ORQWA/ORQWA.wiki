@@ -27,6 +27,7 @@ unfolded card lists them all.
 | Rider on the bike | Choose a female or male rider |
 | Ride map | The minimap during rides: colored, or dark like the course cards |
 | Voice | How ORQWA tells you of the [moments of a ride](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#moments): casual and cheering (the default), plain facts, or off |
+| Rides planned per week | Optional: the [summary](https://github.com/ORQWA/ORQWA/wiki/Ride-history#quick-summary) counts your rides this week against it; 0 if you plan no number. ORQWA plans no training for you |
 | Drivetrain | A single cog with [virtual gears](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#virtual-gears) (the default for new riders), or a cassette |
 | Chainring, cog | With a single cog: the teeth of your chainring and of the cog on the trainer |
 | HUD | The figures on the ride screen, the default or your own (see [Ride HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD)) |

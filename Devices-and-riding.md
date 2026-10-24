@@ -103,6 +103,7 @@ seconds, its figure large and a line below:
 | A climb topped | Climb 2 is done and it averaged 8.0 %. Well climbed! |
 | A climb faster than ever | 14:02 on climb 2 is your best time up there yet! |
 | Your best power over 5 s, 1, 5, 20 or 60 minutes | 412 W for 5 s is a new best for you! |
+| A hard [workout](https://github.com/ORQWA/ORQWA/wiki/Workouts) step held on target | You held that step right on target, nicely done! |
 | Halfway | You're halfway there and going really well! |
 | 1 km to go | Just 1 km to go, give it everything you have left! |
 | Every 25 km | 50 km done and you're still going strong! |
@@ -114,7 +115,10 @@ In miles, the milestones come every 25 miles and with 1 mile to go. The **voice*
 topped, 8.0 % average.") or **off**. Rides sped up or jumped with the
 [fake trainer](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#trying-courses-with-the-fake-trainer)
 set no records. A power record is told once the effort tops out, and only once you have
-earlier rides to beat. The finish is told by the ride's summary.
+earlier rides to beat. A workout step counts as held from a minute at 75 % of your FTP or
+more, ridden to its end with your average power within 5 % of its target. The finish is told
+by the ride's [summary](https://github.com/ORQWA/ORQWA/wiki/Ride-history#quick-summary), with
+the ride's highlights.
 
 ### Music
 
