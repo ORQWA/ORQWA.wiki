@@ -30,6 +30,7 @@ These devices have been tried with ORQWA:
 |---|---|
 | Wahoo KICKR CORE 2 | Trainer control, power and cadence |
 | Tacx NEO 2 Smart | Trainer control, power and cadence |
+| Elite Direto X | Trainer control, power and cadence |
 | Zwift Click (original) | Virtual shifting |
 | Zwift Click v2 | Virtual shifting and button controls with both pods |
 
