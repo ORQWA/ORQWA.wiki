@@ -78,14 +78,18 @@ look like asphalt. To get the real road surfaces of the places you ride:
    smaller part downloads faster.
 3. Wait until the region shows a date under **Regions**. ORQWA downloads it and then reads
    it, which takes from seconds to a few minutes.
-4. Import your GPX route. Courses you prepare from then on use the region; courses prepared
-   before stay as they were — delete and import one again to update it.
+4. Open or import a course in that region. A course already in your library takes the
+   region's detail the next time you open it, and its saved world is rebuilt on that ride;
+   there is nothing to delete or import again.
 
 A course takes the detail it uses along in its file, so it looks the same on any computer,
-also without the region. Beside each region, the download button fetches a newer version (or
-says it is up to date) and the bin deletes it. The stop button beside a download's progress pauses
-it; adding the region again goes on where it stopped. Turning **Download map detail** off asks first, then deletes
-all regions.
+also without the region. After you download a newer version of a region, courses take it the
+same way the next time you open them.
+
+Beside each region, the download button fetches a newer version (or says it is up to date)
+and the bin deletes it. The stop button beside a download's progress pauses it; adding the
+region again goes on where it stopped. Turning **Download map detail** off asks first, then
+deletes all regions.
 
 ![The settings: courses](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/settings-courses.png)
 
