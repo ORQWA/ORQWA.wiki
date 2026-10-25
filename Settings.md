@@ -67,6 +67,26 @@ Incompatible saved worlds rebuild automatically.
 Deleting a course removes its saved world. Turning this setting off removes all saved worlds;
 course files and recorded rides are kept.
 
+### Map detail
+
+The maps ORQWA downloads for a course only tell paved from unpaved roads, so cobbled streets
+look like asphalt. To get the real road surfaces of the places you ride:
+
+1. Enable **Download map detail**. It is off by default.
+2. Select **Add a region…**, choose a country (or, for a large country, one of its parts),
+   check its size and select **Download**. A country takes from half a gigabyte to five; a
+   smaller part downloads faster.
+3. Wait until the region shows a date under **Regions**. ORQWA downloads it and then reads
+   it, which takes from seconds to a few minutes.
+4. Import your GPX route. Courses you prepare from then on use the region; courses prepared
+   before stay as they were — delete and import one again to update it.
+
+A course takes the detail it uses along in its file, so it looks the same on any computer,
+also without the region. Beside each region, the download button fetches a newer version (or
+says it is up to date) and the bin deletes it. The stop button beside a download's progress pauses
+it; adding the region again goes on where it stopped. Turning **Download map detail** off asks first, then deletes
+all regions.
+
 ![The settings: courses](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/settings-courses.png)
 
 ## Sound

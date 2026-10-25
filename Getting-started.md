@@ -89,6 +89,7 @@ to ride before you import anything. ORQWA goes online only for:
 | Riding a video course in 3D for the first time | Its file holds only the route's data, not the world around it | Ride it along the video |
 | Connecting to and uploading to intervals.icu or Strava | They are online services | Upload later from the history |
 | Opening the Workouts tab with an intervals.icu account | Reads the workouts planned for today on your calendar | The section says so; the library's workouts stay |
+| Adding or updating a region under [Settings → Courses](https://github.com/ORQWA/ORQWA/wiki/Settings#map-detail), if you turned map detail on | Downloads the region from Geofabrik | Courses are prepared without its road surfaces |
 | Starting ORQWA, unless turned off under [Settings → About](https://github.com/ORQWA/ORQWA/wiki/Settings#updates) | Asks GitHub whether a newer version is out; on Windows and Android, **Update now** downloads its installer | ORQWA starts as always and asks again next time |
 
 Importing a `.tqc` course file or a workout file needs no internet. Map and terrain requests
@@ -103,6 +104,7 @@ These are all the servers ORQWA contacts, e.g. to allow them in a firewall:
 | `s3.amazonaws.com` | Terrain heights where Mapterhorn has none (AWS Terrain Tiles) |
 | `intervals.icu` | Uploads and today's planned workouts, once connected |
 | `www.strava.com` | Uploads, once connected; logging in opens it in your browser |
+| `download.geofabrik.de` | Map detail: the regions you add under Settings → Courses |
 | `api.github.com` | Whether a newer version of ORQWA is out |
 | `github.com`, `release-assets.githubusercontent.com` | The new version's installer, when you choose **Update now** (Windows, Android) |
 
