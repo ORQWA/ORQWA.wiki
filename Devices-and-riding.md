@@ -67,6 +67,10 @@ sensor lets go of the sensor chosen before.
 Your figures are on the left; map, elevation profile, climbs and ghosts on the right; controls
 at the bottom left.
 
+Click or tap the **Full screen** icon beside **Overlay** in the control bar to fill the screen;
+click it again to return to a window. The icon changes to show how to leave full screen.
+The chevron folds the controls away and opens them again; keyboard shortcuts work either way.
+
 The map shows the land around the whole route, also on video courses and offline. **Close**
 follows you, heading up, with the roads and buildings along the route; click it for the whole
 **Route**, north up. Each rider draws it colored or dark (see
