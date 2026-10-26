@@ -106,7 +106,8 @@ with a Nextcloud server, use FolderSync with your Nextcloud account.
 3. Set up sync as on a computer (steps 2–5 above): choose one starting copy; if it is not the
    tablet's, back up what is in the tablet's `ORQWA` folder and empty it. Connect the `ORQWA`
    folder to the **same remote folder** as the computers, syncing both ways.
-4. Open ORQWA once the first sync has finished.
+4. Open ORQWA once the first sync has finished. From Android 16, a synced video course asks for
+   **Photos and videos**: tap **Allow videos** and choose **Allow all**.
 
 If there is no `ORQWA` folder after the update, ORQWA could not move its data, usually for lack
 of room for a second copy. Free up storage and open ORQWA again.

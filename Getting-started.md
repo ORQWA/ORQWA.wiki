@@ -36,6 +36,8 @@ ORQWA is not in the Play Store. Phones are untested; Android starts with Low gra
 - **Bluetooth:** at the first start ORQWA asks for **Nearby devices**, to find and connect your
   trainer and sensors. Before Android 12, Android calls that permission **Location**; ORQWA
   never reads your location.
+- **Photos and videos:** from Android 16, ORQWA needs it for course videos a sync app put in its
+  folder. Tap **Allow videos** on the course page when it appears, then choose **Allow all**.
 - **Updating:** ORQWA tells you when a newer version is out, and **Update now** installs it
   ([Settings → About](https://github.com/ORQWA/ORQWA/wiki/Settings#updates)).
   You can also open a newer `.apk` to update manually and keep your rides.
