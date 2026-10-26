@@ -1,7 +1,9 @@
 # Courses
 
-A course is a GPX route prepared once into a single `.tqc` file with its terrain and map data.
-After that it rides **fully offline**, on any computer.
+For a 3D course, the `.tqc` file contains all route, terrain and map data needed to ride
+**fully offline** on any device. Share or sync this file; no further downloads are needed.
+
+For a video course, copy its video file too.
 
 ## The sample course
 
