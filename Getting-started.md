@@ -41,7 +41,9 @@ ORQWA is not in the Play Store. Phones are untested; Android starts with Low gra
   You can also open a newer `.apk` to update manually and keep your rides.
 - **Uninstalling removes your rides, riders and courses with the app**, as Android deletes an
   app's own storage. Export the rides you want to keep from the
-  [history](https://github.com/ORQWA/ORQWA/wiki/Ride-history) first.
+  [history](https://github.com/ORQWA/ORQWA/wiki/Ride-history) first. If you
+  [sync ORQWA's data](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices#android-tablets),
+  stop syncing its folder first.
 
 ### Opening it the first time
 

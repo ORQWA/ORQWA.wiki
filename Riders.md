@@ -69,7 +69,7 @@ opens the settings. Every change is kept in your profile and the ride follows it
 
 Rider settings and rides are in `profiles/<rider>/` in ORQWA's data directory.
 Back up that folder to keep a rider's data. A synced data directory lets riders and rides
-follow you between computers; graphics settings and prepared worlds stay on each computer.
+follow you between computers and tablets; graphics settings and prepared worlds stay on each one.
 
 See [Syncing between devices](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices)
 for setup with a file-sync client such as Nextcloud.

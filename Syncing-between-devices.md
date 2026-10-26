@@ -1,7 +1,7 @@
 # Syncing between devices
 
 Use a file-sync client such as Nextcloud to keep your rides, courses and rider settings on
-multiple computers. ORQWA has no built-in sync service or data-folder picker.
+multiple computers and Android tablets. ORQWA has no built-in sync service or data-folder picker.
 
 ## Find your data folder
 
@@ -13,6 +13,7 @@ paste the path into File Explorer's address bar.
 | macOS | `~/Library/Application Support/ORQWA` |
 | Windows | `%APPDATA%\ORQWA` |
 | Linux | `~/.local/share/orqwa`, or `$XDG_DATA_HOME/orqwa` if set |
+| Android | `Android/media/org.orqwa.bike/ORQWA` in the tablet's internal storage |
 
 This folder contains `profiles/`, `courses/` and `settings.toml`.
 If ORQWA still uses an old `Torqa` folder (`torqa` on Linux), use that folder instead.
@@ -95,9 +96,20 @@ Open ORQWA and select the copied rider. Repeat the transfer for later changes.
 
 ## Android tablets
 
-Android's app-private storage is not available to ordinary folder-sync clients, so this
-desktop setup does not work on Android.
-Instead, [export a FIT file from History](https://github.com/ORQWA/ORQWA/wiki/Ride-history)
-and copy it into the computer's `profiles/<rider>/rides/` folder. This transfers the recording,
-not the complete ride metadata, rider settings or course library. Export rides before
-uninstalling ORQWA; uninstalling deletes its app data.
+On Android, only sync apps allowed **All files access** reach ORQWA's data folder, such as
+Syncthing or FolderSync. Nextcloud's Android app does not keep a folder in two-way sync; to sync
+with a Nextcloud server, use FolderSync with your Nextcloud account.
+
+1. Update ORQWA and open it once. It moves your riders, rides and courses into
+   `Android/media/org.orqwa.bike/ORQWA`. Then close it from the recent apps.
+2. Install the sync app and allow it **All files access** when it asks.
+3. Set up sync as on a computer (steps 2–5 above): choose one starting copy; if it is not the
+   tablet's, back up what is in the tablet's `ORQWA` folder and empty it. Connect the `ORQWA`
+   folder to the **same remote folder** as the computers, syncing both ways.
+4. Open ORQWA once the first sync has finished.
+
+If there is no `ORQWA` folder after the update, ORQWA could not move its data, usually for lack
+of room for a second copy. Free up storage and open ORQWA again.
+
+Before uninstalling ORQWA, stop syncing its folder. Uninstalling deletes the folder, and the
+sync app could pass that deletion on to your other devices.
