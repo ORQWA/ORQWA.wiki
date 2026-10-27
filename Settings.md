@@ -83,9 +83,10 @@ look like asphalt. To get the real road surfaces of the places you ride:
    region's detail the next time you open it, and its saved world is rebuilt on that ride;
    there is nothing to delete or import again.
 
-A course takes the detail it uses along in its file, so it looks the same on any computer,
-also without the region. After you download a newer version of a region, courses take it the
-same way the next time you open them.
+After downloading a region, open a course to save its map detail in the `.tqc` file. The
+`.tqc` includes that detail, so share or sync it to ride on another device without downloading
+the Geofabrik region again. After you download a newer version of a region, courses take it
+the same way the next time you open them.
 
 Beside each region, the download button fetches a newer version (or says it is up to date)
 and the bin deletes it. The stop button beside a download's progress pauses it; adding the
