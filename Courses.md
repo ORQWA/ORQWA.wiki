@@ -1,7 +1,9 @@
 # Courses
 
-A course is a GPX route prepared once into a single `.tqc` file with its terrain and map data.
-After that it rides **fully offline**, on any computer.
+For a 3D course, the `.tqc` file contains all route, terrain and map data needed to ride
+**fully offline** on any device. Share or sync this file; no further downloads are needed.
+
+For a video course, copy its video file too.
 
 ## The sample course
 
@@ -62,6 +64,11 @@ Course files are ordinary files: send them by mail, cloud or USB stick. The reci
 | macOS | `~/Library/Application Support/ORQWA/courses` |
 | Windows | `%APPDATA%\ORQWA\courses` |
 | Linux | `~/.local/share/orqwa/courses` |
+
+When you open a course after downloading [map detail](https://github.com/ORQWA/ORQWA/wiki/Settings#map-detail),
+the detail is saved in the `.tqc` file. Share or sync that prepared file: it already includes
+the downloaded detail, so another device can ride offline without downloading the Geofabrik
+region again. Send the `.tqc`, rather than just the original GPX, to include that detail.
 
 Keep a video course and its video file together in the same folder.
 

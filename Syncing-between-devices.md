@@ -61,6 +61,12 @@ computer. To sync only their rides, keep the matching `.fit` and `.json` files t
 Leave ORQWA's cache folder out of sync. Graphics, full screen, update preferences,
 phone-remote setup and prepared worlds stay on each computer.
 
+Map detail used by a course is saved in its `.tqc` file and travels with `courses/`.
+You do not need to sync the Geofabrik downloads or download those regions again on another
+device to ride the synced courses. On the device with the region downloaded,
+[open the course first](https://github.com/ORQWA/ORQWA/wiki/Settings#map-detail) so its file
+includes the detail, then let sync finish before riding it elsewhere.
+
 ### Keep account credentials local
 
 `profiles/<rider>/accounts.toml` contains plaintext API keys and tokens. Syncing it sends
