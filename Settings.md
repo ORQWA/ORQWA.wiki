@@ -21,8 +21,11 @@ details both:
 
 To have ORQWA choose for this computer, select **Benchmark graphics**. Keep its window in
 front while it tests the presets; it takes about 30 seconds and works offline, without a
-trainer or a course. It selects the highest preset that meets its smooth **60 fps** target,
-sets every detail to **Auto**, and saves the result for the next ride on this computer.
+trainer or a course. Watch the **live fps** beside the preset under test to see its
+performance. It selects the highest preset that meets its smooth **60 fps** target, sets
+every detail to **Auto**, and saves the result for the next ride on this computer.
+When it finishes, the settings show the chosen preset, measured **fps** and tested pixel
+resolution. A cancelled test shows no new score and keeps your previous settings.
 **Cancel** or **Escape** keeps your previous settings. Switching to another app or resizing
 the main window also cancels the test.
 
@@ -30,6 +33,8 @@ Run it at the window size and power mode you use for riding, and again after cha
 display. Some courses can be more demanding than the test. If riding is still slow or jerky,
 choose a lower preset and leave details on **Auto**. If even Low tests below 60 fps, try a
 smaller window and run it again.
+
+![The benchmark with live fps](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/graphics-benchmark/preview.jpg)
 
 ### Graphics details
 
