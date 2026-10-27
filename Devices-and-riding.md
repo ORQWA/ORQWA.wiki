@@ -111,6 +111,7 @@ them again.
 
 For 3D rides, adjust **Wind sound** and **Bicycle sound** in the course's ride options
 or during a ride under **S → Ride**. Set either to **0%** to mute it.
+With **Weather → Rain**, **Wind sound** also controls the rain's volume.
 Video rides use the video's own sound; workouts without a course have no riding sound.
 
 ### Moments
