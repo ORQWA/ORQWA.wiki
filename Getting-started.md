@@ -26,6 +26,9 @@ Download `ORQWA-<version>-android-arm64.apk` from the
 [Releases page](https://github.com/ORQWA/ORQWA/releases) on the tablet and open it.
 ORQWA is not in the Play Store. Phones are untested; Android starts with Low graphics.
 
+Swipe up or down on a page to scroll, including over course cards, ride entries and buttons.
+Lift your finger without swiping to open a course, choose a ride or press a button.
+
 - **Installing:** Android asks you to allow your browser (or file manager) to
   **install unknown apps**; allow it, go back and tap **Install**. Google Play Protect may warn
   about an app it does not know: tap **More details → Install anyway**. With Android's
