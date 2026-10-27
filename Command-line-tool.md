@@ -17,6 +17,27 @@ releases, use a successful [CI run on main](https://github.com/ORQWA/ORQWA/actio
 | Windows | `orqwa-cli-<version>-windows-x86_64.zip` | Run `.\orqwa-cli.exe` in PowerShell; Bluetooth must be on |
 | Linux | `orqwa-cli-<version>-linux-<arch>.tar.gz` | glibc 2.35+; the `bluetooth` service running, adapter on (`bluetoothctl power on`) |
 
+## Check group-ride networking
+
+Run discovery explicitly; ordinary rides do not contact these servers:
+
+```sh
+./orqwa-cli net-check
+./orqwa-cli net-check --lan --no-stun
+./orqwa-cli net-check --loopback
+./orqwa-cli net-check --interface en0
+```
+
+The first command asks Google and Cloudflare's public STUN services what UDP address they see.
+`--no-stun` skips those requests, `--lan` permits private addresses for riders on one local
+network, and `--loopback` checks only this computer without contacting STUN. Use an OS interface
+name with `--interface` to choose a network instead of the default one; only that interface's
+addresses are considered. No command configures router port forwarding.
+
+Discovery reports what those servers observed; it cannot guarantee that another rider can
+connect. A firewall or restrictive NAT may prevent a direct connection. The sockets close when
+the command exits. See [internet and firewall details](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet).
+
 ## Find devices
 
 ```sh
