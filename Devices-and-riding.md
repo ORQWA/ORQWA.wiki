@@ -92,7 +92,7 @@ follows you, heading up, with the roads and buildings along the route; click it 
 | **F11** or **Alt** + **Enter** | Full screen |
 
 **Settings** changes the ride while it keeps going: camera, trainer difficulty, descents, time
-of day, weather, the [workout](https://github.com/ORQWA/ORQWA/wiki/Workouts) and your
+of day, weather, season, the [workout](https://github.com/ORQWA/ORQWA/wiki/Workouts) and your
 [HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD). **Profile** changes your
 [profile](https://github.com/ORQWA/ORQWA/wiki/Riders#during-a-ride) during the ride, for
 example a forgotten drivetrain, your weight or your FTP. **Devices** shows whether your trainer,
@@ -106,6 +106,10 @@ them again.
 
 **Trainer difficulty** is the share of the road's gradient you feel (50 % by default, set per
 [rider](https://github.com/ORQWA/ORQWA/wiki/Riders)). Speed always uses the real gradient.
+
+For 3D rides, choose **Season** alongside **Weather** and **Time of day** on the course
+page or under **S → Ride** during the ride. It starts on **Summer** and remembers your
+selection on this computer. Weather and time of day can be chosen separately.
 
 ### Wind and bicycle sound
 

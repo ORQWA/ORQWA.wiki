@@ -25,6 +25,9 @@ Preparation can take several minutes for a long course; the page shows progress.
 
 For videos, see [Video courses](https://github.com/ORQWA/ORQWA/wiki/Video-courses).
 
+Choose **Season** beside **Weather** and **Time of day** in a 3D course's ride options.
+You can change it during the ride too; the selection is remembered on this computer.
+
 For cameras, sound and ride controls, see
 [Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#during-a-ride).
 
