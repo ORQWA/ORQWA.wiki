@@ -65,10 +65,10 @@ Course files are ordinary files: send them by mail, cloud or USB stick. The reci
 | Windows | `%APPDATA%\ORQWA\courses` |
 | Linux | `~/.local/share/orqwa/courses` |
 
-Any [map detail](https://github.com/ORQWA/ORQWA/wiki/Settings#map-detail) used by the course is
-saved in its `.tqc` file too. Sharing or syncing that file lets another device ride it offline
-without downloading the Geofabrik region again. Send the prepared `.tqc`, rather than just
-the original GPX, to include that detail.
+When you open a course after downloading [map detail](https://github.com/ORQWA/ORQWA/wiki/Settings#map-detail),
+the detail is saved in the `.tqc` file. Share or sync that prepared file: it already includes
+the downloaded detail, so another device can ride offline without downloading the Geofabrik
+region again. Send the `.tqc`, rather than just the original GPX, to include that detail.
 
 Keep a video course and its video file together in the same folder.
 
