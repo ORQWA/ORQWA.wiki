@@ -73,5 +73,7 @@ Browse the [screenshot gallery](https://github.com/ORQWA/ORQWA/blob/main/docs/sc
 to see ORQWA in use.
 
 For testers: the [command-line tool](https://github.com/ORQWA/ORQWA/wiki/Command-line-tool) rides a trainer without the app.
+Its [group ride workflow](https://github.com/ORQWA/ORQWA/wiki/Command-line-tool#ride-with-others)
+connects up to eight riders by privately exchanged codes, each keeping their own trainer and activity.
 
 [Project overview](https://github.com/ORQWA/ORQWA/blob/main/README.md) · [Development](https://github.com/ORQWA/ORQWA/blob/main/docs/development.md) · [Translating](https://github.com/ORQWA/ORQWA/blob/main/docs/translating.md)
