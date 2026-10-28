@@ -31,3 +31,4 @@
 - [Language and error details](https://github.com/ORQWA/ORQWA/wiki/Riders#language-and-error-details)
 - [Command-line tool](https://github.com/ORQWA/ORQWA/wiki/Command-line-tool)
 - [Group rides in the CLI](https://github.com/ORQWA/ORQWA/wiki/Command-line-tool#ride-with-others)
+- [Voice chat in the CLI](https://github.com/ORQWA/ORQWA/wiki/Command-line-tool#voice-chat)

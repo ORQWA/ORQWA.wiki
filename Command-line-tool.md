@@ -15,7 +15,7 @@ releases, use a successful [CI run on main](https://github.com/ORQWA/ORQWA/actio
 |---|---|---|
 | macOS | `orqwa-cli-<version>-macos-arm64.tar.gz` | Unsigned: run `xattr -d com.apple.quarantine orqwa-cli`, and allow your terminal Bluetooth access |
 | Windows | `orqwa-cli-<version>-windows-x86_64.zip` | Run `.\orqwa-cli.exe` in PowerShell; Bluetooth must be on |
-| Linux | `orqwa-cli-<version>-linux-<arch>.tar.gz` | glibc 2.35+; the `bluetooth` service running, adapter on (`bluetoothctl power on`) |
+| Linux | `orqwa-cli-<version>-linux-<arch>.tar.gz` | glibc 2.35+ and the ALSA runtime (`libasound.so.2`); the `bluetooth` service running, adapter on (`bluetoothctl power on`) |
 
 ## Check group-ride networking
 
@@ -178,6 +178,51 @@ network.
 For a local trial, use two terminals with the same GPX and add `--loopback --fake --offline`
 to both commands. For a ride on one local network, both riders use `--lan --no-stun`.
 Group riding is currently available through this command-line workflow.
+
+## Voice chat
+
+Add `--voice` to the group command on each computer that wants to listen:
+
+```sh
+./orqwa-cli ride-together --route shared.gpx --name Anna --voice
+./orqwa-cli ride-together --route shared.gpx --name Ben --voice --join 'orqwa:…'
+```
+
+Wait for **Voice ready; microphone muted**. **Use headphones:** speaker echo cancellation
+and automatic background-noise removal are not available. Voice works while waiting in the
+lobby as well as during the ride. Type commands and press Enter:
+
+| Command | Effect |
+|---|---|
+| `mic on` | Open the microphone and transmit to the group |
+| `mic off` | Stop microphone transmission and close capture |
+| `deafen` | Silence all group speech and mute your microphone |
+| `undeafen` | Listen again; the microphone stays muted |
+| `mute 2` / `unmute 2` | Silence/restore that rider locally; voice rider IDs print when people join |
+| `volume 0.5` | Set voice volume from 0 to 1; default 0.6 |
+| `q` or Ctrl+C | Leave, close voice and save your own activity |
+
+The microphone starts **off**, including when `--voice` is present. It opens only after
+`mic on`, which may ask for OS microphone permission. Check the terminal/CLI's microphone
+access in macOS or Windows privacy settings if it fails. Ordinary rides and group commands
+without `--voice` do not open audio devices.
+
+To choose a headset or microphone, run `./orqwa-cli voice-devices`, copy the appropriate
+device ID, then add `--voice-input 'ID'` and/or `--voice-output 'ID'`. Otherwise the OS default
+devices are used. If a device disconnects or voice stops, the local ride keeps running.
+Check the chosen device and permissions before the next group session. If the CLI cannot
+start on Linux because `libasound.so.2` is missing, install your distribution's ALSA runtime.
+
+Voice goes through the ride host over the existing encrypted connections. It contacts no
+voice service and needs no extra firewall ports or router forwarding. The host forwards
+speech even without enabling local listening. **The host can access forwarded speech, and
+any admitted rider who opts into voice can listen.** Share invites only with intended riders.
+ORQWA does not record, transcribe, upload or put voice into FIT activities.
+
+Voice ends if the host leaves; the local ride continues. Speech may break up under congestion:
+try headphones, a stable network and less competing traffic, especially on the host's upload.
+Everyone needs the same build. After updating from an older group build, create fresh invite
+and reply codes.
 
 ## Ride a workout
 
