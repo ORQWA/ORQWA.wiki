@@ -38,6 +38,29 @@ Discovery reports what those servers observed; it cannot guarantee that another 
 connect. A firewall or restrictive NAT may prevent a direct connection. The sockets close when
 the command exits. See [internet and firewall details](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet).
 
+To test a connection with another person, one runs:
+
+```sh
+./orqwa-cli net-ping host
+```
+
+Send the printed invite through a private channel where you know the recipient. That person
+runs `./orqwa-cli net-ping join 'orqwa:…'` with the entire invite in quotes and sends the
+printed reply back privately. Paste the reply into the host's terminal and press Enter.
+The joiner must finish connecting within one minute of starting; otherwise create a fresh
+reply. A successful check prints ten ping times. Type `q` and Enter at the host to close it.
+
+Both people add `--lan --no-stun` when on the same local network, or `--loopback` when
+testing in two terminals on one computer. The discovery flags above work with `net-ping`
+too. Permit outbound and return UDP traffic to the other person's advertised addresses;
+there is no relay fallback and some routers cannot connect directly.
+
+Invites reveal the host name, course label and advertised addresses. Replies also carry a
+one-use admission secret: do not post either code publicly or include them in logs or bug
+reports. Only paste replies from people you intend to admit. After sixteen reply attempts,
+including expired replies, restart the host for a fresh invite. Ctrl+C also closes either
+command. This checks networking only; it does not start a trainer or record a ride.
+
 ## Find devices
 
 ```sh
