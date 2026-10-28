@@ -3,34 +3,35 @@
 Ride a 3D course or a structured workout with up to **eight riders**, including the host.
 Everyone needs the same ORQWA build. Exchange fresh codes after updating.
 
-![The group lobby](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/lobby-en.png)
+![Create or join a ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/home-en.png)
 
-The private code is shortened in this picture.
+## Start a ride and invite friends
 
-## Create a lobby
+1. Open **Group rides** and press **Create a ride**.
+2. Under **Invite friends**, press **Copy invitation** and send it privately to your friends.
+3. Each friend sends you a join request. Press **Add a friend…**, paste their request and
+   press **Add friend**. Requests expire after one minute; ask them to try again if needed.
+4. Under **What are we riding?**, choose a **course**, a **workout**, or both. Check the
+   course's map, elevation and distance, and the workout's power chart and duration.
+   Press **Use this activity** to share your choice. Everyone gets a copy automatically.
 
-1. Open **Group rides**. Leave **Use public address discovery (STUN)** on for an internet
-   ride. On the same home network, enable **Allow local network peers**; you can switch
-   public discovery off when everyone is on that network.
-2. Press **Create lobby**, then **Copy private code**. Send the invitation through a private
-   channel to each intended participant.
-3. Each participant sends you a reply code. Paste one into the host's reply field and press
-   **Admit rider**. They must complete admission within one minute of generating their reply;
-   if it expires, exchange fresh codes.
-4. Choose a **course**, a **workout**, or both, then press **Select activity**. Video courses
-   are excluded. The workout picker contains structured workouts from your library and plan.
+![Choosing a course and workout](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/lobby-en.png)
+
+Video courses are excluded. The workout picker contains structured workouts from your
+library and plan. **Free ride · no workout** lets everyone pedal at their own pace on a course;
+**No course · workout only** runs just the structured workout.
 
 You can select the activity before or after others join. Changing it clears everyone's
-readiness. **Remove** disconnects an unavailable participant so they do not hold up the start.
+readiness. The cross beside a friend's name removes them from the group.
 
 ## Join and get ready
 
-1. Paste the host's invitation into **Group rides**, choose the appropriate network options
-   and press **Join lobby**.
-2. Copy your private reply and send it to the host. Wait for admission.
+1. Open **Group rides**, press **Join a ride…**, paste the invitation and press **Join ride**.
+2. Press **Copy join request**, send it privately to the organizer and keep the page open.
+   They add your request to let you in. If the request expires, repeat with a fresh invitation.
 3. The selected course and workout download automatically from the host. Stay in the lobby
-   while the download and local course preparation finish. You can visit **Devices** meanwhile.
-4. Connect your trainer under **Devices**, return to **Group rides**, then press **Ready**.
+   while preparation finishes; the previews show your received activity when it is ready.
+4. Press **Connect your trainer…** if needed, return to **Group rides**, then press **I'm ready**.
    The host presses **Start group ride** once everyone is ready; the countdown lasts five seconds.
 
 Received courses stay in **Courses**, and received workouts stay in **Workouts** for later
@@ -50,24 +51,32 @@ their own activity and heart rate.
 
 ## Voice
 
-Use headphones. Enable **Voice chat** to listen, then explicitly enable **Microphone** when
-you want to speak. Enabling voice starts with the microphone **off**. **Deafen** stops both
+Open **Voice chat** and enable **Join voice chat** to listen. Use headphones. Enable
+**Microphone on** when you want to speak. Joining voice starts with the microphone **off**.
+**Mute all sound** stops both
 listening and microphone transmission; turning it off leaves the microphone muted.
-**Mute locally** silences one participant only on your computer. The slider sets voice volume.
+**Mute** beside a friend silences them only on your computer. The slider sets voice volume.
 
-To change devices, switch voice off, press **Refresh audio devices**, choose the microphone
-and speakers, then enable voice again. The OS defaults work without refreshing the list.
-If a device disconnects, turn voice off and choose an available device before enabling it again.
+Open **Audio settings…** to choose a microphone or speakers, including during voice chat.
+An active voice connection restarts automatically with the microphone off; enable
+**Microphone on** again when you want to speak. Volume and individual rider mutes are kept.
+The OS defaults work without choosing devices. If a device disconnects, choose an available
+device and enable **Join voice chat** again if it stopped.
 Voice failure does not stop riding.
 
 macOS, Windows or Android may require microphone permission. On Android, approve the request,
-then enable **Microphone** again. If access was denied, allow it in the system's app permissions.
+then enable **Microphone on** again. If access was denied, allow it in the system's app permissions.
 There is no echo cancellation or automatic noise suppression in this version.
 
 The host forwards voice and **can hear/access it**. Any admitted participant who enables voice
 can listen. ORQWA does not record, transcribe, upload or include speech in FIT files.
 
 ## Connection troubleshooting and privacy
+
+Before creating or joining a ride, open **Connection settings…** if you need different
+network options. Leave **Find my internet address automatically** on for friends on separate
+home networks. On the same home network, both riders enable **Allow friends on my local network**;
+you can turn automatic address discovery off for that ride.
 
 Codes reveal connection addresses; replies contain secret admission credentials. Exchange
 them privately and admit only people you intended to invite. Do not post codes publicly.
