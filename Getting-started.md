@@ -96,6 +96,7 @@ to ride before you import anything. ORQWA goes online only for:
 | Adding or updating a region under [Settings → Courses](https://github.com/ORQWA/ORQWA/wiki/Settings#map-detail), if you turned map detail on | Downloads the region from Geofabrik | Courses are prepared without its road surfaces |
 | Starting ORQWA, unless turned off under [Settings → About](https://github.com/ORQWA/ORQWA/wiki/Settings#updates) | Asks GitHub whether a newer version is out; on Windows and Android, **Update now** downloads its installer | ORQWA starts as always and asks again next time |
 | Explicitly running the CLI's `net-check`, `net-ping` or `ride-together` | Asks public STUN services for the UDP address they see; connection checks and group rides contact the people exchanging codes. Optional `--voice` also sends speech through the ride host, with the mic muted until enabled | Use `--no-stun` to skip discovery services; a group ride on one LAN uses `--lan --no-stun`, a local trial `--loopback` |
+| Creating or joining a lobby under **Group rides** | With public address discovery enabled, asks the same STUN services; contacts admitted riders directly and downloads the selected course/workout from the host. Opt-in voice uses these connections, initially microphone-muted | Turn **Use public address discovery (STUN)** off to skip those services. Enable **Allow local network peers** for a LAN ride. **Leave group** closes group networking and voice |
 
 Importing a `.tqc` course file or a workout file needs no internet. Map and terrain requests
 reveal only the area of the route; ORQWA has no account, server or tracking of its own.
@@ -112,7 +113,7 @@ These are all the servers ORQWA contacts, e.g. to allow them in a firewall:
 | `download.geofabrik.de` | Map detail: the regions you add under Settings → Courses |
 | `api.github.com` | Whether a newer version of ORQWA is out |
 | `github.com`, `release-assets.githubusercontent.com` | The new version's installer, when you choose **Update now** (Windows, Android) |
-| `stun.l.google.com:19302`, `stun.cloudflare.com:3478` (UDP) | Public address discovery, only when a networking CLI command is explicitly run; `--no-stun` skips it. `--stun host:port` instead uses the servers you choose |
+| `stun.l.google.com:19302`, `stun.cloudflare.com:3478` (UDP) | Public address discovery when explicitly creating/joining an app lobby with STUN enabled, or running a networking CLI command. Switch STUN off in **Group rides**, or use `--no-stun` in the CLI. CLI `--stun host:port` uses your chosen servers instead |
 | Peer addresses from exchanged invite/reply codes (UDP, ports 1024–65535) | Encrypted connection checks and group rides. Optional voice uses the same host connections, with no additional server or external relay. Participants must permit peer UDP traffic |
 
 While you log in to Strava, ORQWA briefly listens on `127.0.0.1` (your own computer only) for the

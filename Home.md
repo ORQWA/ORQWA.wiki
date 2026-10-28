@@ -36,6 +36,8 @@ We know it sounds a little **orqward**. We originally called it **Torqa**, but w
 
 ## Guides
 
+Ride with friends using [Group rides and voice](https://github.com/ORQWA/ORQWA/wiki/Group-rides).
+
 <table>
   <tr>
     <th width="33%">🚴 Ride</th>
