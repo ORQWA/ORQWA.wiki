@@ -1,4 +1,4 @@
-# Group rides
+# Group Rides
 
 Ride a 3D course or a structured workout with up to **eight riders**, including the host.
 Everyone needs the same ORQWA build. Exchange fresh codes after updating.
@@ -7,7 +7,7 @@ Everyone needs the same ORQWA build. Exchange fresh codes after updating.
 
 ## Start a ride and invite friends
 
-1. Open **Group rides** and press **Create a ride**.
+1. Open **Group Rides** and press **Create a ride**.
 2. Under **Invite friends**, press **Copy invitation** and send it privately to your friends.
 3. Each friend sends you a join request. Press **Add a friend…**, paste their request and
    press **Add friend**. Requests expire after one minute; ask them to try again if needed.
@@ -26,12 +26,12 @@ readiness. The cross beside a friend's name removes them from the group.
 
 ## Join and get ready
 
-1. Open **Group rides**, press **Join a ride…**, paste the invitation and press **Join ride**.
+1. Open **Group Rides**, press **Join a ride…**, paste the invitation and press **Join ride**.
 2. Press **Copy join request**, send it privately to the organizer and keep the page open.
    They add your request to let you in. If the request expires, repeat with a fresh invitation.
 3. The selected course and workout download automatically from the host. Stay in the lobby
    while preparation finishes; the previews show your received activity when it is ready.
-4. Press **Connect your trainer…** if needed, return to **Group rides**, then press **I'm ready**.
+4. Press **Connect your trainer…** if needed, return to **Group Rides**, then press **I'm ready**.
    The host presses **Start group ride** once everyone is ready; the countdown lasts five seconds.
 
 Received courses stay in **Courses**, and received workouts stay in **Workouts** for later
@@ -44,7 +44,7 @@ pause/resume and step skips currently remain personal.
 
 ## During the ride
 
-Press **Group rides** in the ride view for the participant list, distance gaps, voice controls
+Press **Group Rides** in the ride view for the participant list, distance gaps, voice controls
 and **Leave group**. Leaving or losing the group does not finish, discard or save your local
 ride; use the normal ride controls when you want to finish and save. Each rider records only
 their own activity and heart rate.

@@ -177,7 +177,7 @@ network.
 
 For a local trial, use two terminals with the same GPX and add `--loopback --fake --offline`
 to both commands. For a ride on one local network, both riders use `--lan --no-stun`.
-The app also offers [Group rides and voice](https://github.com/ORQWA/ORQWA/wiki/Group-rides),
+The app also offers [Group Rides and voice](https://github.com/ORQWA/ORQWA/wiki/Group-rides),
 with automatic course/workout downloads. This CLI workflow still uses a shared local GPX.
 
 ## Voice chat

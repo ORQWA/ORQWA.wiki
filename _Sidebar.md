@@ -4,7 +4,7 @@
 **🚴 Ride**
 - [Getting started](https://github.com/ORQWA/ORQWA/wiki/Getting-started)
 - [Courses](https://github.com/ORQWA/ORQWA/wiki/Courses)
-- [Group rides and voice](https://github.com/ORQWA/ORQWA/wiki/Group-rides)
+- [Group Rides and voice](https://github.com/ORQWA/ORQWA/wiki/Group-rides)
 - [Video courses](https://github.com/ORQWA/ORQWA/wiki/Video-courses)
 - [Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding)
 - [Tested devices](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#tested-devices)
