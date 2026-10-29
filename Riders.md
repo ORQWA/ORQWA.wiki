@@ -83,5 +83,7 @@ Choose **Language** in your rider settings to change the interface and error exp
 When something fails, expand **Technical details** at the bottom right for the diagnostic
 to include in a bug report. Recent errors remain available after notifications disappear;
 opening them does not pause the ride. **Dismiss** clears the list.
+The same controls cover group downloads, voice and Android installer errors. A dismissed
+error stays hidden until another failure occurs.
 
 ![German error explanation and original diagnostic](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/error-details-de.png)

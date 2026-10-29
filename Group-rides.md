@@ -54,6 +54,13 @@ Received courses stay in **Courses**, and received workouts stay in **Workouts**
 rides. Identical content is reused. If a transfer fails, use **Retry download**; if the host's
 own selection fails, the host selects it again. A failed download does not replace a library file.
 
+Group download and voice errors use the same **Technical details** and **Dismiss** controls
+as the rest of ORQWA, at the bottom right. Expand the details for the original device or
+storage error. Dismissing the message does not leave the group or cancel a retry.
+If a download and voice both fail, **Retry download** remains available independently of voice.
+
+![Group errors with Technical details and Dismiss](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/errors-en.png)
+
 Join before the countdown: joining during a ride is not available yet. The host remains the
 host for this ride. Everyone starts the workout together, using their own FTP and intensity;
 pause/resume and step skips currently remain personal.
