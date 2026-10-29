@@ -24,6 +24,22 @@ library and plan. **Free ride · no workout** lets everyone pedal at their own p
 You can select the activity before or after others join. Changing it clears everyone's
 readiness. The cross beside a friend's name removes them from the group.
 
+### Choose how the group stays together
+
+The organizer can change two settings before starting. Both are on initially:
+
+- **Drafting** saves effort when you ride close behind another group rider.
+- **Keep together** gently helps riders catch the organizer and slows riders who get ahead.
+  Keep pedaling for the help to apply; it does not pedal for you.
+
+Everyone sees the same settings. Changing either clears readiness, so everyone confirms
+again; the downloaded activity stays ready. The settings lock when the countdown starts.
+Turn both off for an unassisted ride.
+
+If either setting is on, the summary labels the ride **Assisted group ride**. Your measured
+power and workout targets stay your own, and the ride counts for training and power records.
+It does not set course or climb speed records, even if you leave the group partway through.
+
 ## Join and get ready
 
 1. Open **Group Rides**, press **Join a ride…**, paste the invitation and press **Join ride**.
@@ -44,7 +60,16 @@ pause/resume and step skips currently remain personal.
 
 ## During the ride
 
-Press **Group Rides** in the ride view for the participant list, distance gaps, voice controls
+On a course, friends appear as named riders on the road and colored dots on the map and
+elevation profile. The **Group Rides** panel beside the map shows how far ahead or behind
+each rider is. It also appears during a workout without a course. A rider whose connection
+stops disappears after a short gap; **No signal** in the participant list means their
+position is no longer updating. Assistance from a missing rider stops too.
+In a small window or a full group, scroll the right-hand panels to see every rider.
+
+![Group riders and distance gaps](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/riders.jpg)
+
+Press **Group Rides** in the ride view for the participant list, shared settings, voice controls
 and **Leave group**. Leaving or losing the group does not finish, discard or save your local
 ride; use the normal ride controls when you want to finish and save. Each rider records only
 their own activity and heart rate.

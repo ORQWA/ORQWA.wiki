@@ -7,6 +7,13 @@ Reaching the finish opens a **Ride summary** dialog over the ride automatically.
 It shows time, distance and climbing, plus average power, heart rate and cadence where
 recorded, in your chosen units. New power records appear beneath those figures with a **★**.
 
+A group ride started with Drafting or Keep together enabled is labeled **Assisted group ride**
+in the summary and history. It counts for training and measured-power records, while course
+and climb speed records are excluded. Your FIT file keeps your own measured power, cadence
+and heart rate.
+
+![An assisted group ride with a measured-power record](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/assisted-summary.png)
+
 Above them, one line in your [voice](https://github.com/ORQWA/ORQWA/wiki/Riders#profile)
 (plain facts when it is off) says whether this was your first ride on the course, or else how
 far into your week you are, Monday to Sunday: the rides so far, or against the number you

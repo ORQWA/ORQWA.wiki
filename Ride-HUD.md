@@ -7,6 +7,9 @@ The figures on the left of the ride screen are yours to choose, per rider. Edit 
 - **Drag** figures within the HUD to reorder them, or back to the list to remove them.
 - The **first** figure is shown large. Up to 13 figures in total.
 
+The map, elevation, climb and group panels sit on the right during a ride. If the window
+cannot fit them all, scroll that column; the riding controls stay available below it.
+
 ![The HUD editor in the ride settings, a figure being dragged into the HUD](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/hud-editor.jpg)
 
 ## Figures
