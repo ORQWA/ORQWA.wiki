@@ -61,9 +61,22 @@ If a download and voice both fail, **Retry download** remains available independ
 
 ![Group errors with Technical details and Dismiss](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/errors-en.png)
 
-Join before the countdown: joining during a ride is not available yet. The host remains the
-host for this ride. Everyone starts the workout together, using their own FTP and intensity;
-pause/resume and step skips currently remain personal.
+### Join friends who are already riding
+
+Use the same invitation and join-request steps. The organizer opens **Group Rides** during
+the ride and presses **Add a friend…** to admit your request. The course and workout download
+and prepare while everyone else keeps riding.
+
+Connect your trainer, then press **Join ride now**. You enter near the organizer at their
+current workout step, using your own FTP. Your time and recorded distance start from zero;
+the skipped part is not added to your recording and cannot set course or climb speed records.
+Entire climbs you ride after entry remain eligible when assistance is off.
+If the organizer has paused or is not riding yet, wait for them to ride and try again.
+
+![Ready to join an ongoing ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/late-join-en.png)
+
+The host remains the host for this ride. Workout pause/resume and step skips currently remain
+personal; late entry uses the organizer's current step when you press **Join ride now**.
 
 ## During the ride
 
