@@ -7,7 +7,10 @@ Everyone needs the same ORQWA build. Exchange fresh codes after updating.
 
 ## Start a ride and invite friends
 
-1. Open **Group Rides** and press **Create a ride**.
+1. Open **Group Rides** and press **Create a ride**. Choose where everyone will ride in the
+   popup, then press **Create ride**. **Separate homes** is for meeting friends online,
+   even though each of you is riding at home. Use **Same home Wi-Fi** when everyone shares
+   one Wi-Fi or router, or **Some together, some elsewhere** for a mixture.
 2. Under **Invite friends**, press **Copy invitation** and send it privately to your friends.
 3. Each friend sends you a join request. Press **Add a friend…**, paste their request and
    press **Add friend**. Requests expire after one minute; ask them to try again if needed.
@@ -42,7 +45,10 @@ It does not set course or climb speed records, even if you leave the group partw
 
 ## Join and get ready
 
-1. Open **Group Rides**, press **Join a ride…**, paste the invitation and press **Join ride**.
+1. Open **Group Rides**, press **Join a ride…**, paste the invitation and press **Continue**.
+   Choose where the group is riding in the popup, then press **Join ride**. For invitations
+   that include home-network connections, choose a home-network option explicitly.
+   **Back** returns to the invitation without losing what you pasted.
 2. Press **Copy join request**, send it privately to the organizer and keep the page open.
    They add your request to let you in. If the request expires, repeat with a fresh invitation.
 3. The selected course and workout download automatically from the host. Stay in the lobby
@@ -172,10 +178,24 @@ can listen. ORQWA does not record, transcribe, upload or include speech in FIT f
 
 ## Connection troubleshooting and privacy
 
-Before creating or joining a ride, open **Connection settings…** if you need different
-network options. Leave **Find my internet address automatically** on for friends on separate
-home networks. On the same home network, both riders enable **Allow friends on my local network**;
-you can turn automatic address discovery off for that ride.
+The connection popup appears when creating a ride and after pasting an invitation. It explains
+each choice before any group connection or address lookup starts. **Cancel** creates no ride;
+**Back** when joining keeps the invitation so you can change your choice.
+
+- **Separate homes** is the usual choice when meeting friends online. Each rider uses their
+  own home internet connection; connections to home-network addresses stay disabled.
+- **Same home Wi-Fi** is for everyone connected to one Wi-Fi or router. It allows home-network
+  connections and needs no public internet address lookup. Both organizer and joining riders
+  choose this for a ride together in one home.
+- **Some together, some elsewhere** allows home-network and internet connections for a group
+  with both kinds of riders.
+
+![Choose how the group connects](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/connection-create-en.png)
+
+Under **More connection options**, **Find my internet address automatically** helps friends
+in other homes reach you. It contacts the listed public lookup services without sending
+ride data or voice to them. Leave it on unless you know you can connect without that lookup.
+It is not used for **Same home Wi-Fi**. Opening or cancelling the popup contacts no service.
 
 Codes reveal connection addresses; replies contain secret admission credentials. Exchange
 them privately and admit only people you intended to invite. Do not post codes publicly.
@@ -188,5 +208,5 @@ Switching discovery off avoids those servers. Merely opening the tab starts no n
 
 Some home, guest, VPN and mobile networks cannot make a direct connection. There is no relay
 fallback or automatic router forwarding. Check both riders' network settings and firewall,
-then try a different network. On one LAN, both riders need to allow local network peers.
+then try a different network. On one home network, both riders choose **Same home Wi-Fi**.
 After admission failure, leave the lobby and start again with fresh codes.
