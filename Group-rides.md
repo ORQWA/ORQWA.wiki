@@ -76,8 +76,8 @@ try again. A pause of the shared workout still lets you enter and pedal freely.
 
 ![Ready to join an ongoing ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/late-join-en.png)
 
-The host remains the host for this ride. Late entry follows the current group workout step,
-including when the organizer has paused the workout for everyone.
+Late entry follows the current group workout step, including when the organizer has paused
+the workout for everyone. After an organizer change, ask the new organizer for a fresh invitation.
 
 ## Follow a shared workout
 
@@ -105,6 +105,34 @@ Leaving the group or losing its connection lets your workout continue independen
 the step reached. If the shared workout was paused, it returns to independent timing.
 
 ## During the ride
+
+### Let a friend organize
+
+The current organizer can open **Group Rides**, press **Change organizer…** and choose a
+friend who has prepared and joined the ride. That friend sees a request and chooses
+**Accept organizer duties** or **Decline**. Accept only if you want to control the shared
+workout and welcome new riders. The group connects automatically; nobody needs to paste
+another join request for this change.
+
+Accepting shares connection addresses within this group. Your existing connection settings
+still apply: handing over does not enable local-network access or automatic discovery if
+you had disabled them. Everyone must be able to connect directly to the new organizer.
+Keep riding while the change connects. Workout controls and new invitations wait briefly.
+The current organizer or the chosen friend can press **Cancel organizer change** before
+it finishes. If connecting fails or times out, the current organizer keeps the ride.
+
+![Accepting organizer duties](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/handover-en.png)
+
+When the change finishes, **Organizer** moves to the new person's name. Your course position,
+workout step, personal intensity and recording continue. Voice reconnects with the microphone
+off; enable **Microphone on** again when you want to speak. Listening volume, device choices
+and individual mutes stay yours. The new organizer can hear and forward group voice.
+Ask the new organizer for a fresh invitation when inviting more friends; old invitations end.
+
+If the organizer disconnects unexpectedly, ORQWA ends group networking and voice while your
+local ride continues. Choose a new organizer before leaving if you want the group to continue.
+
+### See and leave your group
 
 On a course, friends appear as named riders on the road and colored dots on the map and
 elevation profile. The **Group Rides** panel beside the map shows how far ahead or behind
