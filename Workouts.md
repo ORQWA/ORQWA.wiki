@@ -55,6 +55,11 @@ Press **I** / **L** for 5 % more or less intensity and **N** for the next step. 
 [Shimano Di2 or Zwift Click](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#virtual-gears)
 shifter, its buttons can do the same: **Workout intensity +5 %** / **−5 %** and **Workout: skip step**.
 Intensity scales every power of a structured or constant-power workout, from 50 to 150 %.
+In a [group ride](https://github.com/ORQWA/ORQWA/wiki/Group-rides#follow-a-shared-workout),
+the organizer's skip acts for everyone; other riders cannot skip the shared step. Intensity
+stays personal. Use **Group Rides** for the organizer's shared workout pause/resume controls.
+The ride's normal **Pause** remains local and resumes at the current group step.
+
 Skipping goes straight to the next step; skipping the last one ends the workout. FTP tests and
 heart-rate holds keep their powers and steps.
 

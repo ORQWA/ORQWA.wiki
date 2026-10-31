@@ -71,12 +71,38 @@ Connect your trainer, then press **Join ride now**. You enter near the organizer
 current workout step, using your own FTP. Your time and recorded distance start from zero;
 the skipped part is not added to your recording and cannot set course or climb speed records.
 Entire climbs you ride after entry remain eligible when assistance is off.
-If the organizer has paused or is not riding yet, wait for them to ride and try again.
+If the organizer has paused their own ride or is not riding yet, wait for them to ride and
+try again. A pause of the shared workout still lets you enter and pedal freely.
 
 ![Ready to join an ongoing ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/late-join-en.png)
 
-The host remains the host for this ride. Workout pause/resume and step skips currently remain
-personal; late entry uses the organizer's current step when you press **Join ride now**.
+The host remains the host for this ride. Late entry follows the current group workout step,
+including when the organizer has paused the workout for everyone.
+
+## Follow a shared workout
+
+The organizer opens **Group Rides** during the ride to control the workout for everyone:
+
+- **Pause workout for everyone** holds the current step and releases workout resistance.
+  You can pedal freely and keep recording your own ride.
+- **Resume workout for everyone** continues the shared step.
+- **Next step for everyone** skips to the next part for the group, including while the
+  workout is paused. The organizer's normal skip-step key or shifter action does the same.
+
+![Shared workout controls](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/workout-timing-en.png)
+
+Workout targets still use your own FTP and intensity. Press **I** / **L** for 5 % more or less
+intensity, or use your assigned shifter controls; these changes affect only you.
+The selected plan stays fixed while you are in the group; its replacement controls are hidden
+in Ride settings. Open **Group Rides** for shared workout controls.
+
+The ride's normal **Pause** button, key and shifter action remain your personal safety pause:
+your recording and virtual rider stop, and your trainer is freed. Friends keep going.
+When you resume, your workout follows the current group step; skipped time and distance are
+not added to your recording.
+
+Leaving the group or losing its connection lets your workout continue independently from
+the step reached. If the shared workout was paused, it returns to independent timing.
 
 ## During the ride
 
