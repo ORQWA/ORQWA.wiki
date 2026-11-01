@@ -183,6 +183,10 @@ Open **Voice chat** and enable **Join voice chat** to listen. Use headphones. En
 listening and microphone transmission; turning it off leaves the microphone muted.
 **Mute** beside a friend silences them only on your computer. The slider sets voice volume.
 
+When checking a new setup, first join voice on both computers with both microphones off.
+Then turn **Microphone on** on one computer and speak while the other listens. Check the other
+microphone separately before enabling both for conversation.
+
 Open **Audio settings…** to choose a microphone or speakers, including during voice chat.
 An active voice connection restarts automatically with the microphone off; enable
 **Microphone on** again when you want to speak. Volume and individual rider mutes are kept.
@@ -222,8 +226,9 @@ Voice failure does not stop riding.
 
 If a friend disappears just after **Join voice chat**, leave the microphone off and check
 **Technical details** on both computers before leaving the group. If you started ORQWA from
-a terminal, also keep the **group networking failed** message. Include both computers' operating
-systems, ORQWA build IDs and selected speakers when reporting the problem. A disconnected
+a terminal, also keep the **group networking failed** message. When reporting the problem,
+include both computers' operating systems, ORQWA build IDs, selected devices and whether it
+began while listening or after enabling **Microphone on**. A disconnected
 organizer or friend is removed from your live participant list; your local ride can continue.
 
 Windows or Android may require microphone permission. On Android, approve the request,
