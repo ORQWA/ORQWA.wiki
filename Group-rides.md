@@ -187,11 +187,23 @@ Open **Audio settings…** to choose a microphone or speakers, including during 
 An active voice connection restarts automatically with the microphone off; enable
 **Microphone on** again when you want to speak. Volume and individual rider mutes are kept.
 
-Choose **Test microphone** in **Audio settings…**, then speak and watch the level bar. This
+Choose **Test microphone** in **Audio settings…**, then speak and watch the level bar and
+**Voice detected** indicator. After the check, its result stays visible; **No voice detected**
+means you should check the selected microphone and its input level in the system settings.
+The indicator estimates speech activity, so other sounds can also trigger it. This
 tests your selected microphone for ten seconds on your computer only: you will not hear your
 own voice, and friends hear none of the test. **Stop microphone test** or closing the dialog
 ends it early. Voice chat pauses during the test; if you had joined it, listening returns
 afterwards with your microphone off. Turn **Microphone on** again when ready to speak.
+
+Under **Speakers**, choose the output, adjust **Voice volume** and press **Test speakers**.
+Listen for two short tones. The test stops after two seconds; **Stop speaker test** or closing
+the dialog ends it earlier. It keeps the microphone off and needs no microphone permission.
+Microphone and speaker tests run one at a time. Voice chat pauses during either test and
+returns microphone-off if you had already joined. If you hear nothing, check the selected
+output and the system's output volume too.
+
+![Speaker check](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/speakers-test-en.png)
 
 **Prevent speaker echo** is on by default. While a friend is audible, your microphone sends
 no speech, including a brief pause afterwards, so their voice is not sent back through your
