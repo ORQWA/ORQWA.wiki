@@ -72,7 +72,10 @@ It does not set course or climb speed records, even if you leave the group partw
 2. Press **Copy join request**, send it privately to the organizer and keep the page open.
    They add your request to let you in. If the request expires, repeat with a fresh invitation.
 3. The selected course and workout download automatically from the host. Stay in the lobby
-   while preparation finishes; the previews show your received activity when it is ready.
+   while preparation finishes: a spinner turns and a bar shows how far your world is built,
+   and the previews show your received activity when it is ready. **Your group** shows how
+   far everyone else has got, e.g. *Downloading · 40 %* or *Building the world · 70 %*,
+   until they are ready.
 4. Press **Connect your trainer…** if needed, return to **Group Rides**, then press **I'm ready**.
    The host presses **Start group ride** once everyone is ready; the countdown lasts five seconds.
 
