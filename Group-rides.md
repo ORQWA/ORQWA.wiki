@@ -170,10 +170,11 @@ In a small window or a full group, scroll the right-hand panels to see every rid
 
 ![Group riders and distance gaps](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/riders.jpg)
 
-Press **Group Rides** in the ride view for the participant list, shared settings, voice controls
-and **Leave group**. Leaving or losing the group does not finish, discard or save your local
-ride; use the normal ride controls when you want to finish and save. Each rider records only
-their own activity and heart rate.
+Press the **Group Rides** icon, two riders, in the control bar at the bottom left of the ride
+view for the participant list, shared settings, voice controls and **Leave group**. The icon
+shows while you are in a group. Leaving or losing the group does not finish, discard or save
+your local ride; use the normal ride controls when you want to finish and save. Each rider
+records only their own activity and heart rate.
 
 ## Voice
 
