@@ -134,11 +134,12 @@ the step reached. If the shared workout was paused, it returns to independent ti
 
 ### Let a friend organize
 
-The current organizer can open **Group Rides**, press **Change organizer…** and choose a
-friend who has prepared and joined the ride. That friend sees a request and chooses
-**Accept organizer duties** or **Decline**. Accept only if you want to control the shared
-workout and welcome new riders. The group connects automatically; nobody needs to paste
-another join request for this change.
+The current organizer can open **Group Rides**, press **Change organizer…** and choose a friend
+who has prepared and joined the ride. That friend hears a chime and sees the request above the
+ride's control bar, with any warning about reaching them, and chooses **Accept organizer
+duties** or **Decline** right there; their ride goes on meanwhile. Accept only if you want to
+control the shared workout and welcome new riders. The group connects automatically; nobody
+needs to paste another join request for this change.
 
 Accepting shares connection addresses within this group. Your existing connection settings
 still apply: handing over does not enable local-network access or automatic discovery if
@@ -148,7 +149,7 @@ Keep riding while the change connects. Workout controls and new invitations wait
 The current organizer or the chosen friend can press **Cancel organizer change** before
 it finishes. If connecting fails or times out, the current organizer keeps the ride.
 
-![Accepting organizer duties](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/handover-en.png)
+![The request to organize the ride, over the ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/handover-offer.jpg)
 
 When the change finishes, **Organizer** moves to the new person's name. Your course position,
 workout step, personal intensity and recording continue. Voice reconnects with the microphone
