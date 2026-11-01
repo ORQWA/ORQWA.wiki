@@ -165,9 +165,24 @@ off; enable **Microphone on** again when you want to speak. Listening volume, de
 and individual mutes stay yours. The new organizer can hear and forward group voice.
 Ask the new organizer for a fresh invitation when inviting more friends; old invitations end.
 
-If the organizer's connection is lost, ORQWA reconnects for up to five minutes while the
-organizer's ORQWA stays open. Otherwise group networking and voice end while your local ride
-continues. Choose a new organizer before leaving if you want the group to continue.
+### A fallback organizer
+
+While you ride, ORQWA keeps a fallback organizer ready in case the organizer's connection is
+lost. The organizer's ORQWA asks the first friend who joined and can be reached from other
+homes; that friend hears a chime and sees **Stand in as organizer** or **Decline** above the
+ride's control bar. Accepting shares connection addresses within this group, as for
+organizing; you are asked once per group, and on **Decline** the next friend is asked.
+**Fallback organizer** then shows beside that name in the participant list. The organizer can
+press **Choose fallback organizer…** to ask someone else.
+
+If the organizer's connection stays lost for about a minute, and none of you still reaches
+the organizer, the fallback takes over and everyone rides on together; so does the group when
+the organizer leaves. Course position, workout step and recordings continue, and voice
+reconnects with the microphone off. The new organizer asks for the next fallback right away.
+If the old organizer's ORQWA is still open when their connection returns, they rejoin as a
+rider. Without a fallback, ORQWA reconnects to the organizer for up to five minutes while the
+organizer's ORQWA stays open; otherwise group networking and voice end while your local ride
+continues.
 
 ### See and leave your group
 
