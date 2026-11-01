@@ -161,8 +161,7 @@ it finishes. If connecting fails or times out, the current organizer keeps the r
 
 When the change finishes, **Organizer** moves to the new person's name. Your course position,
 workout step, personal intensity and recording continue. Voice reconnects with the microphone
-off; enable **Microphone on** again when you want to speak. Listening volume, device choices
-and individual mutes stay yours. The new organizer can hear and forward group voice.
+on or off as it was. Listening volume, device choices and individual mutes stay yours. The new organizer can hear and forward group voice.
 Ask the new organizer for a fresh invitation when inviting more friends; old invitations end.
 
 ### A fallback organizer
@@ -178,7 +177,7 @@ press **Choose fallback organizer…** to ask someone else.
 If the organizer's connection stays lost for about a minute, and none of you still reaches
 the organizer, the fallback takes over and everyone rides on together; so does the group when
 the organizer leaves. Course position, workout step and recordings continue, and voice
-reconnects with the microphone off. The new organizer asks for the next fallback right away.
+reconnects with the microphone as it was. The new organizer asks for the next fallback right away.
 If the old organizer's ORQWA is still open when their connection returns, they rejoin as a
 rider. Without a fallback, ORQWA reconnects to the organizer for up to five minutes while the
 organizer's ORQWA stays open; otherwise group networking and voice end while your local ride
@@ -210,8 +209,8 @@ your distance, speed, power and cadence. Your heart rate stays on your computer.
 If your connection to the organizer is lost, ORQWA reconnects by itself for up to five
 minutes, without new codes. **Group Rides** shows *Connection lost. Reconnecting…* with the
 time left; press **Reconnect now** to try at once, for example when your Wi-Fi is back. Your
-ride, recording and workout go on meanwhile, and your microphone turns off: enable
-**Microphone on** again once reconnected. Friends see *Reconnecting…* beside your name.
+ride, recording and workout go on meanwhile, and your microphone stays on or off as it was;
+friends hear you again once reconnected. They see *Reconnecting…* beside your name.
 Before the start, the organizer waits for you or removes you from the group.
 
 Once back, you keep your place in the group and what you received stays ready; a download
@@ -228,8 +227,8 @@ listening and microphone transmission; turning it off leaves the microphone mute
 **Mute** beside a friend silences them only on your computer. The slider sets voice volume.
 
 Open **Audio settings…** to choose a microphone or speakers, including during voice chat.
-An active voice connection restarts automatically with the microphone off; enable
-**Microphone on** again when you want to speak. Volume and individual rider mutes are kept.
+An active voice connection restarts automatically with the microphone on or off as it was.
+Volume and individual rider mutes are kept.
 The OS defaults work without choosing devices. If a device disconnects, choose an available
 device and enable **Join voice chat** again if it stopped.
 Voice failure does not stop riding.
