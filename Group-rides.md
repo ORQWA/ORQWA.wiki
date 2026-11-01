@@ -209,9 +209,10 @@ output and the system's output volume too.
 
 ![Speaker check](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/speakers-test-en.png)
 
-**Prevent speaker echo** is on by default. While a friend is audible, your microphone sends
-no speech, including a brief pause afterwards, so their voice is not sent back through your
-speakers. Take turns speaking in this mode. When everyone uses headphones, turn it off for
+**Prevent speaker echo** is on by default. While a friend is speaking, your microphone sends
+silence, including a brief pause afterwards, so their voice is not sent back through your
+speakers. Steady background noise such as a fan does not count as speaking, so a noisy room
+at one end does not keep anyone else quiet. Take turns speaking in this mode. When everyone uses headphones, turn it off for
 simultaneous conversation. If you hear your own voice, ask the other riders to enable it or
 use headphones; also check that your OS is not monitoring its own microphone.
 
