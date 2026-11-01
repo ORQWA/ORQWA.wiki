@@ -220,13 +220,28 @@ ORQWA rebuilds streams whose sample rate changes, keeping your voice settings. I
 failing, choose the computer's microphone with the headphones as speakers, then join voice again.
 Voice failure does not stop riding.
 
-macOS, Windows or Android may require microphone permission. On Android, approve the request,
+Windows or Android may require microphone permission. On Android, approve the request,
 then try **Test microphone** or **Microphone on** again. If access was denied, allow it in the system's app permissions.
 Speaker echo prevention pauses outgoing speech; it is not acoustic echo cancellation.
 There is no automatic noise suppression in this version.
 
 The host forwards voice and **can hear/access it**. Any admitted participant who enables voice
 can listen. ORQWA does not record, transcribe, upload or include speech in FIT files.
+
+### macOS microphone permission
+
+In ORQWA, choose **Audio settings… → Test microphone**, or join voice and turn **Microphone on**.
+The first attempt asks macOS for microphone access. Choose **Allow**, then try the microphone
+action again when ready. Approving access does not automatically start a test or unmute you.
+Listening to friends and **Test speakers** need no microphone permission.
+
+ORQWA appears in **System Settings → Privacy & Security → Microphone** after it requests access.
+If ORQWA is missing there, run the updated downloaded **ORQWA.app**, then choose **Test microphone**
+to trigger the request. Opening Audio settings alone does not trigger it.
+If you previously denied access, enable ORQWA in that macOS list and restart the app.
+If macOS restricts access through a managed device policy, ask the device administrator.
+
+![Microphone permission recovery in Audio settings](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/macos-microphone-en.png)
 
 ### Linux audio and headsets
 

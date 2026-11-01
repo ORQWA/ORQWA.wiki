@@ -5,6 +5,7 @@
 - [Getting started](https://github.com/ORQWA/ORQWA/wiki/Getting-started)
 - [Courses](https://github.com/ORQWA/ORQWA/wiki/Courses)
 - [Group Rides and voice](https://github.com/ORQWA/ORQWA/wiki/Group-rides)
+- [macOS microphone permission](https://github.com/ORQWA/ORQWA/wiki/Group-rides#macos-microphone-permission)
 - [Linux audio and headsets](https://github.com/ORQWA/ORQWA/wiki/Group-rides#linux-audio-and-headsets)
 - [Video courses](https://github.com/ORQWA/ORQWA/wiki/Video-courses)
 - [Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding)
