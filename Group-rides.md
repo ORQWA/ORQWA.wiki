@@ -213,8 +213,10 @@ in other homes reach you. It contacts the listed public lookup services without 
 ride data or voice to them. Leave it on unless you know you can connect without that lookup.
 It is not used for **Same home Wi-Fi**. Opening or cancelling the popup contacts no service.
 
-Codes reveal connection addresses; replies contain secret admission credentials. Exchange
-them privately and admit only people you intended to invite. Do not post codes publicly.
+Codes reveal names and connection addresses, so exchange them privately and admit only
+people you intended to invite. Do not post codes publicly. A join request works only from
+the computer that created it: someone who copies it still cannot take your place. Send the
+invitation through a messenger you trust, so nobody can swap it for their own on the way.
 No group account or third-party voice service is needed.
 
 Allow ORQWA's incoming and outgoing **UDP** traffic in your firewall. Group content and voice

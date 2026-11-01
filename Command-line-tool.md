@@ -55,9 +55,9 @@ testing in two terminals on one computer. The discovery flags above work with `n
 too. Permit outbound and return UDP traffic to the other person's advertised addresses;
 there is no relay fallback and some routers cannot connect directly.
 
-Invites reveal the host name, course label and advertised addresses. Replies also carry a
-one-use admission secret: do not post either code publicly or include them in logs or bug
-reports. Only paste replies from people you intend to admit. After sixteen reply attempts,
+Invites reveal the host name, course label and advertised addresses, and replies the
+joiner's addresses: do not post either code publicly or include them in logs or bug reports.
+A reply works only from the computer that created it, so a copied reply admits nobody else. Only paste replies from people you intend to admit. After sixteen reply attempts,
 including expired replies, restart the host for a fresh invite. Ctrl+C also closes either
 command. This checks networking only; it does not start a trainer or record a ride.
 
