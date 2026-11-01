@@ -220,6 +220,12 @@ ORQWA rebuilds streams whose sample rate changes, keeping your voice settings. I
 failing, choose the computer's microphone with the headphones as speakers, then join voice again.
 Voice failure does not stop riding.
 
+If a friend disappears just after **Join voice chat**, leave the microphone off and check
+**Technical details** on both computers before leaving the group. If you started ORQWA from
+a terminal, also keep the **group networking failed** message. Include both computers' operating
+systems, ORQWA build IDs and selected speakers when reporting the problem. A disconnected
+organizer or friend is removed from your live participant list; your local ride can continue.
+
 Windows or Android may require microphone permission. On Android, approve the request,
 then try **Test microphone** or **Microphone on** again. If access was denied, allow it in the system's app permissions.
 Speaker echo prevention pauses outgoing speech; it is not acoustic echo cancellation.
