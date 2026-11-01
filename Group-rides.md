@@ -224,7 +224,9 @@ ORQWA rebuilds streams whose sample rate changes, keeping your voice settings. I
 failing, choose the computer's microphone with the headphones as speakers, then join voice again.
 Voice failure does not stop riding.
 
-If a friend disappears just after **Join voice chat**, leave the microphone off and check
+Brief audio dropouts should recover with current speech without leaving and rejoining voice.
+Keep riding and check that both computers still show the participants. If a friend disappears
+just after **Join voice chat**, leave the microphone off and check
 **Technical details** on both computers before leaving the group. If you started ORQWA from
 a terminal, also keep the **group networking failed** message. When reporting the problem,
 include both computers' operating systems, ORQWA build IDs, selected devices and whether it
