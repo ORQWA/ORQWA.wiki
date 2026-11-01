@@ -186,6 +186,21 @@ listening and microphone transmission; turning it off leaves the microphone mute
 Open **Audio settings…** to choose a microphone or speakers, including during voice chat.
 An active voice connection restarts automatically with the microphone off; enable
 **Microphone on** again when you want to speak. Volume and individual rider mutes are kept.
+
+Choose **Test microphone** in **Audio settings…**, then speak and watch the level bar. This
+tests your selected microphone for ten seconds on your computer only: you will not hear your
+own voice, and friends hear none of the test. **Stop microphone test** or closing the dialog
+ends it early. Voice chat pauses during the test; if you had joined it, listening returns
+afterwards with your microphone off. Turn **Microphone on** again when ready to speak.
+
+**Prevent speaker echo** is on by default. While a friend is audible, your microphone sends
+no speech, including a brief pause afterwards, so their voice is not sent back through your
+speakers. Take turns speaking in this mode. When everyone uses headphones, turn it off for
+simultaneous conversation. If you hear your own voice, ask the other riders to enable it or
+use headphones; also check that your OS is not monitoring its own microphone.
+
+![Local microphone test and speaker echo setting](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/audio-test-en.png)
+
 The OS defaults work without choosing devices. If a device disconnects, choose an available
 device and enable **Join voice chat** again if it stopped.
 Bluetooth headphones can briefly change audio quality or go quiet when their microphone opens.
@@ -194,8 +209,9 @@ failing, choose the computer's microphone with the headphones as speakers, then 
 Voice failure does not stop riding.
 
 macOS, Windows or Android may require microphone permission. On Android, approve the request,
-then enable **Microphone on** again. If access was denied, allow it in the system's app permissions.
-There is no echo cancellation or automatic noise suppression in this version.
+then try **Test microphone** or **Microphone on** again. If access was denied, allow it in the system's app permissions.
+Speaker echo prevention pauses outgoing speech; it is not acoustic echo cancellation.
+There is no automatic noise suppression in this version.
 
 The host forwards voice and **can hear/access it**. Any admitted participant who enables voice
 can listen. ORQWA does not record, transcribe, upload or include speech in FIT files.
