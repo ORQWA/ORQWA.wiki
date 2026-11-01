@@ -112,7 +112,7 @@ These are all the servers ORQWA contacts, e.g. to allow them in a firewall:
 | `www.strava.com` | Uploads, once connected; logging in opens it in your browser |
 | `download.geofabrik.de` | Map detail: the regions you add under Settings → Courses |
 | `api.github.com` | Whether a newer version of ORQWA is out |
-| `github.com`, `release-assets.githubusercontent.com` | The new version's installer, when you choose **Update now** (Windows, Android) |
+| `github.com`, `release-assets.githubusercontent.com` | The new version's installer, when you choose **Update now** (Windows, Android); **How to check** in Group Rides opens the usage guide there in your browser |
 | `stun.l.google.com:19302`, `stun.cloudflare.com:3478` (UDP) | Public address discovery after confirming an app lobby's connection popup with automatic lookup enabled, or running a networking CLI command; a 20-byte keep-alive every 15 seconds while a lobby waits for its first friend. Choose **Same home Wi-Fi**, or switch **Find my internet address automatically** off under **More connection options** in that popup, to skip these services. Use `--no-stun` in the CLI; CLI `--stun host:port` uses your chosen servers instead |
 | Peer addresses from exchanged invite/reply codes (UDP, ports 1024–65535) | Encrypted connection checks and group rides. Optional voice uses the same host connections, with no additional server or external relay. Participants must permit peer UDP traffic |
 

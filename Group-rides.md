@@ -20,6 +20,11 @@ with the public IPv4 address shown there. You are behind CGNAT if the router's a
 between `100.64.0.0` and `100.127.255.255`, or if the two differ and you have no second
 router of your own. Some providers give you a public IPv4 address on request.
 
+After you create a ride, ORQWA also warns under **Invite friends** when its own address
+lookup suggests that friends at other homes probably cannot reach you; **How to check**
+opens this section. A friend offered organizer duties sees the same warning before accepting.
+No warning does not guarantee a connection: a firewall can still block it.
+
 ## Start a ride and invite friends
 
 1. Open **Group Rides** and press **Create a ride**. Choose where everyone will ride in the
