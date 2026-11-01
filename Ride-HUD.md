@@ -29,7 +29,9 @@ The figures on the left of the ride screen are yours to choose, per rider. Edit 
 **Time to go** assumes 75 % of your FTP at first and your average power once you have ridden a
 while.
 
-A thin bar left of each power and heart-rate figure shows the zone of that figure's value, in
-the colours of your [power and heart-rate zones](https://github.com/ORQWA/ORQWA/wiki/Riders#zones):
-Power 3 s by the last 3 seconds, Avg power by the ride's average, W/kg and Power % FTP by your
-power right now. Without an FTP or a maximum heart rate there is no bar.
+A thin bar left of each power and heart-rate figure below the large one shows the zone of that
+figure's value, in the colours of your
+[power and heart-rate zones](https://github.com/ORQWA/ORQWA/wiki/Riders#zones): Power 3 s by
+the last 3 seconds, Avg power by the ride's average, W/kg and Power % FTP by your power right
+now. Under a large power figure, the line with W/kg, % FTP and zone takes the zone's colour
+instead. Without an FTP or a maximum heart rate there is no bar.
