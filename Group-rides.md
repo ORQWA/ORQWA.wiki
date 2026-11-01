@@ -75,13 +75,17 @@ It does not set course or climb speed records, even if you leave the group partw
    while preparation finishes: a spinner turns and a bar shows how far your world is built,
    and the previews show your received activity when it is ready. **Your group** shows how
    far everyone else has got, e.g. *Downloading · 40 %* or *Building the world · 70 %*,
-   until they are ready.
+   until they are ready. If the course is already in your **Courses**, for example because
+   the organizer sent you its `.tqc` beforehand, ORQWA uses your copy, whatever you named
+   it, and downloads nothing.
 4. Press **Connect your trainer…** if needed, return to **Group Rides**, then press **I'm ready**.
    The host presses **Start group ride** once everyone is ready; the countdown lasts five seconds.
 
-Received courses stay in **Courses**, and received workouts stay in **Workouts** for later
-rides. Identical content is reused. If a transfer fails, use **Retry download**; if the host's
-own selection fails, the host selects it again. A failed download does not replace a library file.
+Received courses stay in **Courses**, and received workouts stay in **Workouts**, so a later
+ride with them downloads nothing. A received course that has changed since, e.g. by taking
+your region's map detail, stays as it is; the new download is saved next to it.
+If a transfer fails, use **Retry download**; if the host's own selection fails, the host
+selects it again. A failed download does not replace a library file.
 
 Group download and voice errors use the same **Technical details** and **Dismiss** controls
 as the rest of ORQWA, at the bottom right. Expand the details for the original device or
