@@ -188,6 +188,9 @@ An active voice connection restarts automatically with the microphone off; enabl
 **Microphone on** again when you want to speak. Volume and individual rider mutes are kept.
 The OS defaults work without choosing devices. If a device disconnects, choose an available
 device and enable **Join voice chat** again if it stopped.
+Bluetooth headphones can briefly change audio quality or go quiet when their microphone opens.
+ORQWA rebuilds streams whose sample rate changes, keeping your voice settings. If this keeps
+failing, choose the computer's microphone with the headphones as speakers, then join voice again.
 Voice failure does not stop riding.
 
 macOS, Windows or Android may require microphone permission. On Android, approve the request,
