@@ -136,7 +136,8 @@ The CLI can ride with up to seven other people. Everyone needs exactly the same 
 locally and their own trainer. Pass the file separately before starting; the command does
 not send it to the others.
 
-The host runs:
+The host runs the following; as in the app, the host must not be behind carrier-grade NAT
+([how to check](https://github.com/ORQWA/ORQWA/wiki/Group-rides#who-should-create-the-ride)):
 
 ```sh
 ./orqwa-cli ride-together --route shared.gpx --name Anna

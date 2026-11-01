@@ -5,6 +5,21 @@ Everyone needs the same ORQWA build. Exchange fresh codes after updating.
 
 ![Create or join a ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/home-en.png)
 
+## Who should create the ride
+
+Friends connect to the organizer's computer, so its internet connection must accept them.
+**Do not create a ride, or accept organizer duties, behind carrier-grade NAT (CGNAT)**,
+where your provider shares one public IPv4 address among many customers: friends cannot
+reach you from other homes. Mobile and hotspot connections almost always use it. You can
+still join a ride from behind CGNAT; let a friend without it create the ride. A ride on
+**Same home Wi-Fi** is not affected.
+
+To check, open your router's status page and note its **internet (WAN) IPv4 address**. Then
+open [test-ipv6.com](https://test-ipv6.com/), run by the non-profit APNIC Labs, and compare it
+with the public IPv4 address shown there. You are behind CGNAT if the router's address lies
+between `100.64.0.0` and `100.127.255.255`, or if the two differ and you have no second
+router of your own. Some providers give you a public IPv4 address on request.
+
 ## Start a ride and invite friends
 
 1. Open **Group Rides** and press **Create a ride**. Choose where everyone will ride in the
@@ -122,7 +137,8 @@ another join request for this change.
 
 Accepting shares connection addresses within this group. Your existing connection settings
 still apply: handing over does not enable local-network access or automatic discovery if
-you had disabled them. Everyone must be able to connect directly to the new organizer.
+you had disabled them. Everyone must be able to connect directly to the new organizer:
+do not accept from behind CGNAT ([Who should create the ride](https://github.com/ORQWA/ORQWA/wiki/Group-rides#who-should-create-the-ride)).
 Keep riding while the change connects. Workout controls and new invitations wait briefly.
 The current organizer or the chosen friend can press **Cancel organizer change** before
 it finishes. If connecting fails or times out, the current organizer keeps the ride.
@@ -207,6 +223,8 @@ use the group connections, without an extra voice port. Public discovery uses th
 Switching discovery off avoids those servers. Merely opening the tab starts no networking.
 
 Some home, guest, VPN and mobile networks cannot make a direct connection. There is no relay
-fallback or automatic router forwarding. Check both riders' network settings and firewall,
+fallback or automatic router forwarding. If nobody can join you, check whether you are behind
+CGNAT ([Who should create the ride](https://github.com/ORQWA/ORQWA/wiki/Group-rides#who-should-create-the-ride))
+and let a friend without it create the ride. Check both riders' network settings and firewall,
 then try a different network. On one home network, both riders choose **Same home Wi-Fi**.
 After admission failure, leave the lobby and start again with fresh codes.
