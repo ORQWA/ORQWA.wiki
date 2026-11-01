@@ -228,6 +228,23 @@ There is no automatic noise suppression in this version.
 The host forwards voice and **can hear/access it**. Any admitted participant who enables voice
 can listen. ORQWA does not record, transcribe, upload or include speech in FIT files.
 
+### Linux audio and headsets
+
+Connect a Bluetooth headset in your desktop's Bluetooth settings first. In the desktop's
+**Sound** settings, select it as the output and choose the microphone you want to use.
+In ORQWA's **Audio settings…**, choose **Default speakers** and **Default microphone**, then
+try **Test speakers** and **Test microphone** before enabling voice.
+
+The device list may show **PipeWire** or **PulseAudio** routes and sound-card names instead
+of the headset's name. Those desktop audio routes use the devices selected in your system's
+Sound settings. If the headset works in other desktop apps, keep ORQWA on the defaults rather
+than choosing a raw sound-card entry. Use the computer's microphone if enabling the headset's
+microphone reduces playback quality or its microphone is unavailable in the selected profile.
+
+Pair audio headsets through the desktop, not ORQWA's **Devices** tab, which finds trainers,
+sensors and shifters. If that tab reports **no Bluetooth adapter found**, follow
+[Linux Bluetooth troubleshooting](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#linux-bluetooth).
+
 ## Connection troubleshooting and privacy
 
 The connection popup appears when creating a ride and after pasting an invitation. It explains

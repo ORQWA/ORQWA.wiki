@@ -22,6 +22,26 @@ the ride's controls.
 
 ![What a scan found](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/devices-found.png)
 
+### Linux Bluetooth
+
+If **Search** reports **no Bluetooth adapter found**, open your desktop's Bluetooth settings
+and check that Bluetooth is enabled and an adapter is available. In a terminal,
+`bluetoothctl list` lists controllers exposed by Linux's Bluetooth service.
+
+If no controller is listed, check the computer's wireless switch or airplane mode, the
+adapter's connection and whether the Bluetooth service is running (`systemctl status bluetooth`).
+`rfkill list` shows whether the radio is blocked. A Linux VM or container needs access to a
+Bluetooth controller of its own; an adapter visible to its host is not automatically available
+inside it. Follow your distribution's Bluetooth troubleshooting if the desktop cannot see it.
+
+If the desktop and `bluetoothctl list` see a controller but ORQWA does not, include those
+results, your ORQWA build, distro and whether it is running in a VM/container with the report.
+Keep any **Technical details** from ORQWA too.
+
+Audio headsets are connected in the desktop's Bluetooth settings. Choose them for voice in
+[Group Rides audio settings](https://github.com/ORQWA/ORQWA/wiki/Group-rides#linux-audio-and-headsets);
+ORQWA's device searches are for trainers, sensors and shifters.
+
 ### Tested devices
 
 These devices have been tried with ORQWA:
