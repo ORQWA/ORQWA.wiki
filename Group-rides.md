@@ -162,9 +162,10 @@ local ride continues. Choose a new organizer before leaving if you want the grou
 
 ### See and leave your group
 
-On a course, friends appear as named riders on the road and colored dots on the map and
-elevation profile. The **Group Rides** panel beside the map shows how far ahead or behind
-each rider is. It also appears during a workout without a course. A rider whose connection
+On a course, friends appear on the road as the rider they chose in their profile, with their
+name, power and W/kg above them, and as colored dots on the map and elevation profile. The
+**Group Rides** panel beside the map shows each rider's power and W/kg and how far ahead or
+behind they are. It also appears during a workout without a course. A rider whose connection
 stops disappears after a short gap; **No signal** in the participant list means their
 position is no longer updating. Assistance from a missing rider stops too.
 In a small window or a full group, scroll the right-hand panels to see every rider.
@@ -176,6 +177,9 @@ view for the participant list, shared settings, voice controls and **Leave group
 shows while you are in a group. Leaving or losing the group does not finish, discard or save
 your local ride; use the normal ride controls when you want to finish and save. Each rider
 records only their own activity and heart rate.
+
+The group sees your name, the rider you chose, your weight and your bike's, and while riding
+your distance, speed, power and cadence. Your heart rate stays on your computer.
 
 ## Voice
 
