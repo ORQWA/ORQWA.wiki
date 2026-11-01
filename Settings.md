@@ -60,7 +60,7 @@ independently for better performance. The default frame rate limit is **60 fps**
 V-Sync can limit it further to the screen's refresh rate.
 
 Toggle **Full screen** here, with **F11** / **Alt + Enter**, or with the full-screen icon beside
-**Overlay** in the ride's control bar. Graphics and full-screen
+**Overlay** in the ride's control bar; **Esc** leaves full screen. Graphics and full-screen
 settings are remembered for this computer.
 To make text and buttons larger, change your system's display scaling.
 
