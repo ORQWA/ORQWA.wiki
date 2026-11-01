@@ -33,5 +33,5 @@ A thin bar left of each power and heart-rate figure below the large one shows th
 figure's value, in the colours of your
 [power and heart-rate zones](https://github.com/ORQWA/ORQWA/wiki/Riders#zones): Power 3 s by
 the last 3 seconds, Avg power by the ride's average, W/kg and Power % FTP by your power right
-now. Under a large power figure, the line with W/kg, % FTP and zone takes the zone's colour
-instead. Without an FTP or a maximum heart rate there is no bar.
+now. The large figure has a coloured line instead: W/kg, % FTP and zone under power, % of your
+maximum and zone under heart rate. Without an FTP or a maximum heart rate there is no bar.
