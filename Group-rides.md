@@ -134,8 +134,9 @@ your recording and virtual rider stop, and your trainer is freed. Friends keep g
 When you resume, your workout follows the current group step; skipped time and distance are
 not added to your recording.
 
-Leaving the group or losing its connection lets your workout continue independently from
-the step reached. If the shared workout was paused, it returns to independent timing.
+Leaving the group lets your workout continue independently from the step reached; so does a
+lost connection while it reconnects, and once back the workout follows the group's current
+step again. If the shared workout was paused, it returns to independent timing.
 
 ## During the ride
 
@@ -164,8 +165,9 @@ off; enable **Microphone on** again when you want to speak. Listening volume, de
 and individual mutes stay yours. The new organizer can hear and forward group voice.
 Ask the new organizer for a fresh invitation when inviting more friends; old invitations end.
 
-If the organizer disconnects unexpectedly, ORQWA ends group networking and voice while your
-local ride continues. Choose a new organizer before leaving if you want the group to continue.
+If the organizer's connection is lost, ORQWA reconnects for up to five minutes while the
+organizer's ORQWA stays open. Otherwise group networking and voice end while your local ride
+continues. Choose a new organizer before leaving if you want the group to continue.
 
 ### See and leave your group
 
@@ -187,6 +189,20 @@ records only their own activity and heart rate.
 
 The group sees your name, the rider you chose, your weight and your bike's, and while riding
 your distance, speed, power and cadence. Your heart rate stays on your computer.
+
+### If your connection drops
+
+If your connection to the organizer is lost, ORQWA reconnects by itself for up to five
+minutes, without new codes. **Group Rides** shows *Connection lost. Reconnecting…* with the
+time left; press **Reconnect now** to try at once, for example when your Wi-Fi is back. Your
+ride, recording and workout go on meanwhile, and your microphone turns off: enable
+**Microphone on** again once reconnected. Friends see *Reconnecting…* beside your name.
+Before the start, the organizer waits for you or removes you from the group.
+
+Once back, you keep your place in the group and what you received stays ready; a download
+the drop interrupted starts again. A shared workout continues at the group's current step.
+**Leave group** gives your place up at once. After five minutes the group connection ends and
+your local ride continues alone.
 
 ## Voice
 
