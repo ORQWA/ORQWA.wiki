@@ -200,7 +200,9 @@ Use headphones. Open **Voice chat** and enable **Join voice chat** to listen, th
 **Microphone on** when you want to speak; joining voice starts with the microphone **off**.
 **Mute all sound** stops both listening and your microphone; turning it off leaves the
 microphone muted. **Mute** beside a friend silences them only on your computer. The slider
-sets voice volume.
+sets voice volume. A small speaker beside a name, in the participant list and in the
+**Group Rides** panel, shows who is speaking; beside your own name, it shows that friends hear
+you.
 
 Speech goes through the organizer, who can hear it, as can every rider who joins voice chat.
 ORQWA does not record, transcribe or upload speech, nor put it into FIT files.
