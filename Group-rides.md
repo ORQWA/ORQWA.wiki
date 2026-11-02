@@ -35,7 +35,8 @@ firewall can still block it.
 3. Each friend sends you a join request. Press **Add a friend…**, paste their request and
    press **Add friend**. Requests expire after one minute; ask them to try again if needed.
 4. Under **What are we riding?**, choose a **course**, a **workout**, or both. Check the
-   course's map, elevation and distance, and the workout's power chart and duration.
+   course's map, elevation and distance, and the workout's power chart and duration. Your
+   friends see the same preview while you choose, so you can talk it over before deciding.
    Press **Use this activity** to share your choice. Everyone gets a copy automatically.
 
 ![Choosing a course and workout](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/lobby-en.png)
@@ -70,14 +71,19 @@ It does not set course or climb speed records, even if you leave the group partw
    to the invitation without losing what you pasted.
 2. Press **Copy join request**, send it privately to the organizer and keep the page open.
    They add your request to let you in. If the request expires, repeat with a fresh invitation.
-3. The selected course and workout download automatically from the host. Stay in the lobby
+3. While the organizer chooses, **Course preview** and **Workout preview** show what they are
+   looking at: the course's map, elevation and distance, and the workout's power chart and
+   duration. Nothing downloads until they share it.
+4. The shared course and workout download automatically from the host. Stay in the lobby
    while they are prepared: a bar shows how far your world is built, and the previews show
    your activity when it is ready. **Your group** shows how far everyone else has got, e.g.
    *Downloading · 40 %* or *Building the world · 70 %*. If the course is already in your
    **Courses**, for example because the organizer sent you its `.tqc` beforehand, ORQWA uses
    your copy, whatever you named it, and downloads nothing.
-4. Press **Connect your trainer…** if needed, return to **Group Rides**, then press **I'm ready**.
+5. Press **Connect your trainer…** if needed, return to **Group Rides**, then press **I'm ready**.
    The host presses **Start group ride** once everyone is ready; the countdown lasts five seconds.
+
+![A friend sees what the organizer is choosing](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/preview-en.png)
 
 Received courses stay in **Courses**, and received workouts in **Workouts**, so a later ride
 with them downloads nothing. If you have changed a received course since, for example by
