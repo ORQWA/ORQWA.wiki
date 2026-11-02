@@ -46,7 +46,7 @@ library and plan. **Free ride · no workout** lets everyone pedal at their own p
 **No course · workout only** runs just the structured workout.
 
 You can select the activity before or after others join. Changing it clears everyone's
-readiness. The cross beside a friend's name removes them from the group.
+readiness. The red bin beside a friend removes them from the group.
 
 ### Choose how the group stays together
 
@@ -202,75 +202,77 @@ your own ride continues alone.
 
 ## Voice
 
-Use headphones. Open **Voice chat** and enable **Join voice chat** to listen, then
-**Microphone on** when you want to speak; joining voice starts with the microphone **off**.
-**Mute all sound** stops both listening and your microphone; turning it off leaves the
-microphone muted. **Mute** beside a friend silences them only on your computer. The slider
-sets voice volume. A small speaker beside a name, in the participant list and in the
-**Group Rides** panel, shows who is speaking; beside your own name, it shows that friends hear
-you.
+Press **Join voice chat** in the **Voice chat** card. ORQWA asks every time you join:
+
+1. **How are you listening?** Choose **Headphones** when you wear them: everyone can talk at
+   the same time. Choose **Speakers** when friends come out of speakers: while a friend
+   speaks, and briefly after, your microphone sends silence so their voice does not come back
+   to them, so take turns speaking.
+2. Check your sound. **Play test sound** plays two short tones through the headphones or
+   speakers chosen; the slider sets your friends' volume. To talk right away, set
+   **Microphone** to **On**, speak and watch the level bar show **Voice detected**; nobody
+   hears you yet. With **Off** you only listen, and can turn the microphone on later.
+3. Press **Join voice**.
+
+![How are you listening?](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/voice-join-en.png)
+
+![Checking the sound before joining](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/voice-check-en.png)
+
+In voice, the card switches between **Headphones** and **Speakers**, sets the **Volume** and
+turns your **Microphone on** or off. **Mute all** silences your friends and your microphone.
+**Audio devices…** chooses another microphone or speakers; voice then restarts with your
+microphone on or off as it was. **Leave voice** stops voice chat.
+
+Beside each rider in the participant list, a button shows their voice. A friend's speaker
+turns green while they speak; click it to mute them on your computer only, and it is struck
+through in red. Your own microphone turns green while friends hear you and is struck through
+in red while off; click it to switch. During a ride, the microphone button in the control bar
+does the same, and **Voice chat** in the ride's settings sets the volume beside the wind and
+bicycle sounds.
+
+![The voice card and voice buttons in the lobby](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/voice-en.png)
 
 Speech goes through the organizer, who can hear it, as can every rider who joins voice chat.
 ORQWA does not record, transcribe or upload speech, nor put it into FIT files.
 
-### Check your microphone and speakers
-
-Open **Audio settings…** to choose a microphone or speakers, also during voice chat. Voice
-then restarts with the microphone on or off as it was. The system's default devices work
-without choosing.
-
-Press **Test microphone**, speak and watch the level bar and **Voice detected**. The test runs
-for ten seconds on your computer only: you do not hear yourself, and friends hear nothing.
-**No voice detected** means you should check the selected microphone and its input level in
-the system settings. Press **Test speakers** and listen for two short tones; if you hear
-nothing, check the selected output and the system volume. Voice chat pauses during either test
-and comes back with your microphone off.
-
-![Speaker check](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/speakers-test-en.png)
-
-**Prevent speaker echo** is on by default: while a friend speaks, and briefly after, your
-microphone sends silence, so their voice does not come back to them through your speakers.
-Steady noise such as a fan does not count as speaking. Take turns speaking in this mode; when
-everyone uses headphones, turn it off to talk at the same time. If you hear your own voice,
-ask the others to turn it on or use headphones, and check that your system is not playing
-back its own microphone.
-
-![Local microphone test and speaker echo setting](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/audio-test-en.png)
-
 ### If voice fails
 
-If a device disconnects, choose an available one and enable **Join voice chat** again if it
-stopped. Voice failure does not stop riding. Bluetooth headphones can sound worse or go quiet
-when their microphone opens; if that keeps happening, use the computer's microphone with the
-headphones as speakers, then join voice again.
+If the level bar stays still, check the selected microphone and its input level in the system
+settings. If you hear no tones, check the selected output and the system volume. If you hear
+your own voice, ask the others to choose **Speakers** or use headphones, and check that your
+system is not playing back its own microphone.
+
+If a device disconnects, choose an available one under **Audio devices…**, or join voice again
+if it stopped. Voice failure does not stop riding. Bluetooth headphones can sound worse or go
+quiet when their microphone opens; if that keeps happening, use the computer's microphone with
+the headphones as speakers, then join voice again.
 
 Short dropouts recover by themselves. If a friend disappears from the participant list just
 after joining voice, keep the microphone off and open **Technical details** on both computers;
 include them, both operating systems and ORQWA versions in a bug report.
 
 Windows and Android may ask for microphone permission. On Android, approve the request, then
-try **Test microphone** or **Microphone on** again. If access was denied, allow it in the
-system's app permissions.
+turn the microphone on again. If access was denied, allow it in the system's app permissions.
 
 ### macOS microphone permission
 
-In ORQWA, choose **Audio settings… → Test microphone**, or join voice and turn **Microphone on**.
-The first attempt asks macOS for microphone access. Choose **Allow**, then try again.
-Listening to friends and **Test speakers** need no microphone permission.
+The first time you set **Microphone** to **On**, or turn your microphone on in voice, macOS
+asks for microphone access. Choose **Allow**, then try again. Listening to friends and
+**Play test sound** need no microphone permission.
 
 If you denied access before, enable ORQWA under **System Settings → Privacy & Security →
 Microphone** and restart ORQWA. If ORQWA is missing from that list, start the downloaded
-**ORQWA.app** and choose **Test microphone** to ask again. On a managed Mac, ask its
+**ORQWA.app** and turn the microphone on to ask again. On a managed Mac, ask its
 administrator.
 
-![Microphone permission recovery in Audio settings](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/macos-microphone-en.png)
+![Microphone permission recovery while joining voice](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/macos-microphone-en.png)
 
 ### Linux audio and headsets
 
 Connect a Bluetooth headset in your desktop's Bluetooth settings first, then select it as
-the output and microphone in the desktop's **Sound** settings. In ORQWA's **Audio settings…**,
-choose **Default speakers** and **Default microphone**, then try **Test speakers** and
-**Test microphone** before joining voice.
+the output and microphone in the desktop's **Sound** settings. When joining voice in ORQWA,
+choose **Default speakers** and **Default microphone**, then try **Play test sound** and the
+microphone before pressing **Join voice**.
 
 The device list may show **PipeWire** or **PulseAudio** entries and sound-card names instead
 of the headset's name; if the headset works in other apps, keep ORQWA on the defaults. Use the
