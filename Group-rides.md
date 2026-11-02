@@ -72,13 +72,20 @@ It does not set course or climb speed records, even if you leave the group partw
 2. Press **Copy join request**, send it privately to the organizer and keep the page open.
    They add your request to let you in. If the request expires, repeat with a fresh invitation.
 3. The selected course and workout download automatically from the host. Stay in the lobby
-   while preparation finishes; the previews show your received activity when it is ready.
+   while preparation finishes: a spinner turns and a bar shows how far your world is built,
+   and the previews show your received activity when it is ready. **Your group** shows how
+   far everyone else has got, e.g. *Downloading · 40 %* or *Building the world · 70 %*,
+   until they are ready. If the course is already in your **Courses**, for example because
+   the organizer sent you its `.tqc` beforehand, ORQWA uses your copy, whatever you named
+   it, and downloads nothing.
 4. Press **Connect your trainer…** if needed, return to **Group Rides**, then press **I'm ready**.
    The host presses **Start group ride** once everyone is ready; the countdown lasts five seconds.
 
-Received courses stay in **Courses**, and received workouts stay in **Workouts** for later
-rides. Identical content is reused. If a transfer fails, use **Retry download**; if the host's
-own selection fails, the host selects it again. A failed download does not replace a library file.
+Received courses stay in **Courses**, and received workouts stay in **Workouts**, so a later
+ride with them downloads nothing. A received course that has changed since, e.g. by taking
+your region's map detail, stays as it is; the new download is saved next to it.
+If a transfer fails, use **Retry download**; if the host's own selection fails, the host
+selects it again. A failed download does not replace a library file.
 
 Group download and voice errors use the same **Technical details** and **Dismiss** controls
 as the rest of ORQWA, at the bottom right. Expand the details for the original device or
@@ -127,18 +134,20 @@ your recording and virtual rider stop, and your trainer is freed. Friends keep g
 When you resume, your workout follows the current group step; skipped time and distance are
 not added to your recording.
 
-Leaving the group or losing its connection lets your workout continue independently from
-the step reached. If the shared workout was paused, it returns to independent timing.
+Leaving the group lets your workout continue independently from the step reached; so does a
+lost connection while it reconnects, and once back the workout follows the group's current
+step again. If the shared workout was paused, it returns to independent timing.
 
 ## During the ride
 
 ### Let a friend organize
 
-The current organizer can open **Group Rides**, press **Change organizer…** and choose a
-friend who has prepared and joined the ride. That friend sees a request and chooses
-**Accept organizer duties** or **Decline**. Accept only if you want to control the shared
-workout and welcome new riders. The group connects automatically; nobody needs to paste
-another join request for this change.
+The current organizer can open **Group Rides**, press **Change organizer…** and choose a friend
+who has prepared and joined the ride. That friend hears a chime and sees the request above the
+ride's control bar, with any warning about reaching them, and chooses **Accept organizer
+duties** or **Decline** right there; their ride goes on meanwhile. Accept only if you want to
+control the shared workout and welcome new riders. The group connects automatically; nobody
+needs to paste another join request for this change.
 
 Accepting shares connection addresses within this group. Your existing connection settings
 still apply: handing over does not enable local-network access or automatic discovery if
@@ -148,7 +157,7 @@ Keep riding while the change connects. Workout controls and new invitations wait
 The current organizer or the chosen friend can press **Cancel organizer change** before
 it finishes. If connecting fails or times out, the current organizer keeps the ride.
 
-![Accepting organizer duties](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/handover-en.png)
+![The request to organize the ride, over the ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/handover-offer.jpg)
 
 When the change finishes, **Organizer** moves to the new person's name. Your course position,
 workout step, personal intensity and recording continue. Voice reconnects with the microphone
@@ -156,24 +165,44 @@ off; enable **Microphone on** again when you want to speak. Listening volume, de
 and individual mutes stay yours. The new organizer can hear and forward group voice.
 Ask the new organizer for a fresh invitation when inviting more friends; old invitations end.
 
-If the organizer disconnects unexpectedly, ORQWA ends group networking and voice while your
-local ride continues. Choose a new organizer before leaving if you want the group to continue.
+If the organizer's connection is lost, ORQWA reconnects for up to five minutes while the
+organizer's ORQWA stays open. Otherwise group networking and voice end while your local ride
+continues. Choose a new organizer before leaving if you want the group to continue.
 
 ### See and leave your group
 
-On a course, friends appear as named riders on the road and colored dots on the map and
-elevation profile. The **Group Rides** panel beside the map shows how far ahead or behind
-each rider is. It also appears during a workout without a course. A rider whose connection
+On a course, friends appear on the road as the rider they chose in their profile, with their
+name, power and W/kg above them, and as colored dots on the map and elevation profile. The
+**Group Rides** panel beside the map shows each rider's power and W/kg and how far ahead or
+behind they are. It also appears during a workout without a course. A rider whose connection
 stops disappears after a short gap; **No signal** in the participant list means their
 position is no longer updating. Assistance from a missing rider stops too.
 In a small window or a full group, scroll the right-hand panels to see every rider.
 
 ![Group riders and distance gaps](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/riders.jpg)
 
-Press **Group Rides** in the ride view for the participant list, shared settings, voice controls
-and **Leave group**. Leaving or losing the group does not finish, discard or save your local
-ride; use the normal ride controls when you want to finish and save. Each rider records only
-their own activity and heart rate.
+Press the **Group Rides** icon, two riders, in the control bar at the bottom left of the ride
+view for the participant list, shared settings, voice controls and **Leave group**. The icon
+shows while you are in a group. Leaving or losing the group does not finish, discard or save
+your local ride; use the normal ride controls when you want to finish and save. Each rider
+records only their own activity and heart rate.
+
+The group sees your name, the rider you chose, your weight and your bike's, and while riding
+your distance, speed, power and cadence. Your heart rate stays on your computer.
+
+### If your connection drops
+
+If your connection to the organizer is lost, ORQWA reconnects by itself for up to five
+minutes, without new codes. **Group Rides** shows *Connection lost. Reconnecting…* with the
+time left; press **Reconnect now** to try at once, for example when your Wi-Fi is back. Your
+ride, recording and workout go on meanwhile, and your microphone turns off: enable
+**Microphone on** again once reconnected. Friends see *Reconnecting…* beside your name.
+Before the start, the organizer waits for you or removes you from the group.
+
+Once back, you keep your place in the group and what you received stays ready; a download
+the drop interrupted starts again. A shared workout continues at the group's current step.
+**Leave group** gives your place up at once. After five minutes the group connection ends and
+your local ride continues alone.
 
 ## Voice
 
