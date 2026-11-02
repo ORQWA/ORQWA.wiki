@@ -95,8 +95,8 @@ to ride before you import anything. ORQWA goes online only for:
 | Opening the Workouts tab with an intervals.icu account | Reads the workouts planned for today on your calendar | The section says so; the library's workouts stay |
 | Adding or updating a region under [Settings → Courses](https://github.com/ORQWA/ORQWA/wiki/Settings#map-detail), if you turned map detail on | Downloads the region from Geofabrik | Courses are prepared without its road surfaces |
 | Starting ORQWA, unless turned off under [Settings → About](https://github.com/ORQWA/ORQWA/wiki/Settings#updates) | Asks GitHub whether a newer version is out; on Windows and Android, **Update now** downloads its installer | ORQWA starts as always and asks again next time |
-| Explicitly running the CLI's `net-check`, `net-ping` or `ride-together` | Asks public STUN services for the UDP address they see, and a waiting host repeats a tiny keep-alive to one of them every 15 seconds; connection checks and group rides contact the people exchanging codes. Optional `--voice` also sends speech through the ride host, with the mic muted until enabled | Use `--no-stun` to skip discovery services; a group ride on one LAN uses `--lan --no-stun`, a local trial `--loopback` |
-| Confirming **Create ride** or **Join ride** in the **Group Rides** connection popup | With public address discovery enabled, asks the same STUN services, and while a lobby waits for its first friend sends that service a tiny keep-alive every 15 seconds; contacts admitted riders directly and downloads the selected course/workout from the host. Opt-in voice uses these connections, initially microphone-muted | Choose **Same home Wi-Fi** for everyone on one router, with no public address lookup. For other choices, **More connection options** lets you turn **Find my internet address automatically** off. Opening or cancelling the popup starts no group networking. **Leave group** closes group networking and voice |
+| Running the CLI's `net-check`, `net-ping` or `ride-together` | Asks public address lookup services (STUN) which internet address they see for you; connection checks and group rides also connect directly to the people you exchange codes with, and `--voice` sends speech over those connections | `--no-stun` skips the lookup; on one home network use `--lan --no-stun`, for a trial on one computer `--loopback` |
+| Confirming **Create ride** or **Join ride** under **Group Rides** | Asks the same STUN services which internet address they see for you, connects directly to the other riders, and downloads the chosen course and workout from the organizer; voice chat uses the same connections | Choose **Same home Wi-Fi**, or turn off **Find my internet address automatically** under **More connection options**, to skip the lookup. **Leave group** ends all group connections |
 
 Importing a `.tqc` course file or a workout file needs no internet. Map and terrain requests
 reveal only the area of the route; ORQWA has no account, server or tracking of its own.
@@ -112,9 +112,9 @@ These are all the servers ORQWA contacts, e.g. to allow them in a firewall:
 | `www.strava.com` | Uploads, once connected; logging in opens it in your browser |
 | `download.geofabrik.de` | Map detail: the regions you add under Settings → Courses |
 | `api.github.com` | Whether a newer version of ORQWA is out |
-| `github.com`, `release-assets.githubusercontent.com` | The new version's installer, when you choose **Update now** (Windows, Android); **How to check** in Group Rides opens the usage guide there in your browser |
-| `stun.l.google.com:19302`, `stun.cloudflare.com:3478` (UDP) | Public address discovery after confirming an app lobby's connection popup with automatic lookup enabled, or running a networking CLI command; a 20-byte keep-alive every 15 seconds while a lobby waits for its first friend. Choose **Same home Wi-Fi**, or switch **Find my internet address automatically** off under **More connection options** in that popup, to skip these services. Use `--no-stun` in the CLI; CLI `--stun host:port` uses your chosen servers instead |
-| Peer addresses from exchanged invite/reply codes (UDP, ports 1024–65535) | Encrypted connection checks and group rides. Optional voice uses the same host connections, with no additional server or external relay. Participants must permit peer UDP traffic |
+| `github.com`, `release-assets.githubusercontent.com` | The new version's installer, when you choose **Update now** (Windows, Android); **How to check** in Group Rides opens this guide in your browser |
+| `stun.l.google.com:19302`, `stun.cloudflare.com:3478` (UDP) | Looking up your internet address when you create or join a group ride, or run the CLI's networking commands; repeated every 15 seconds while a new ride waits for its first friend. **Same home Wi-Fi**, or **Find my internet address automatically** off under **More connection options**, skips it; in the CLI, `--no-stun` skips it and `--stun host:port` uses servers you choose |
+| Other riders' addresses, from the codes you exchange (UDP, ports 1024–65535) | Group rides, their voice chat and the CLI's connection checks, made directly without any server in between. Everyone's firewall must allow this UDP traffic |
 
 While you log in to Strava, ORQWA briefly listens on `127.0.0.1` (your own computer only) for the
 browser to hand back the login.
@@ -142,9 +142,11 @@ this computer, and About, with ORQWA's version and licences.
 
 You can also go through ORQWA with the keyboard: the arrow keys move between the tabs, the
 courses and the buttons, Enter presses, and Escape goes back, from a course to the gallery or
-from a ride's summary to the start page. A blue ring shows where you are. The
+from a ride's summary to the start page; in full screen, the first Escape returns to a window.
+A blue ring shows where you are. The
 [remote](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#remote)'s pad on
-a phone or tablet does the same, so you can start a ride from the bike.
+a phone or tablet does the same, its Back staying in full screen, so you can start a ride from
+the bike.
 
 ![A course reached with the keyboard or the remote](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/courses-focus.png)
 

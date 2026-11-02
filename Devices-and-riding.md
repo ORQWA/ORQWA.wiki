@@ -22,6 +22,24 @@ the ride's controls.
 
 ![What a scan found](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/devices-found.png)
 
+### Linux Bluetooth
+
+If **Search** reports **no Bluetooth adapter found**, check in your desktop's Bluetooth
+settings that Bluetooth is on and an adapter is available. In a terminal, `bluetoothctl list`
+shows the adapters Linux sees.
+
+If none is listed, check the computer's wireless switch or airplane mode, the adapter's
+connection and whether the Bluetooth service is running (`systemctl status bluetooth`);
+`rfkill list` shows whether the radio is blocked. A virtual machine or container needs its own
+access to a Bluetooth adapter. Otherwise, follow your distribution's Bluetooth troubleshooting.
+
+If the desktop and `bluetoothctl list` see the adapter but ORQWA does not, report it with
+those results, your ORQWA version and distribution, and ORQWA's **Technical details**.
+
+Pair audio headsets in the desktop's Bluetooth settings and choose them for voice in
+[Group Rides audio settings](https://github.com/ORQWA/ORQWA/wiki/Group-rides#linux-audio-and-headsets);
+ORQWA's device search is for trainers, sensors and shifters.
+
 ### Tested devices
 
 These devices have been tried with ORQWA:
@@ -68,7 +86,8 @@ Your figures are on the left; map, elevation profile, climbs and ghosts on the r
 at the bottom left.
 
 Click or tap the **Full screen** icon beside **Overlay** in the control bar to fill the screen;
-click it again to return to a window. The icon changes to show how to leave full screen.
+click it again, or press **Esc**, to return to a window. The icon changes to show how to leave
+full screen.
 The chevron folds the controls away and opens them again; keyboard shortcuts work either way.
 
 The map shows the land around the whole route, also on video courses and offline. **Close**
@@ -90,6 +109,7 @@ follows you, heading up, with the roads and buildings along the route; click it 
 | **N** | Next step of a structured workout |
 | **M** / **.** / **,** | Music: play/pause, next, previous |
 | **F11** or **Alt** + **Enter** | Full screen |
+| **Esc** | Leave full screen |
 
 **Settings** changes the ride while it keeps going: camera, trainer difficulty, descents, time
 of day, weather, season, the [workout](https://github.com/ORQWA/ORQWA/wiki/Workouts) and your
