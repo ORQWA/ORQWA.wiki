@@ -44,7 +44,7 @@ firewall can still block it.
 4. Under **What are we riding?**, choose a **course**, a **workout**, or both. Check the
    course's map, elevation and distance, and the workout's power chart and duration. Your
    friends see the same preview while you choose, so you can talk it over before deciding.
-   Press **Use this activity** to share your choice. Everyone gets a copy automatically.
+   Press **Share with the group** to share your choice. Everyone gets a copy automatically.
 
 ![Choosing a course and workout](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/lobby-en.png)
 
@@ -83,17 +83,19 @@ It does not set course or climb speed records, even if you leave the group partw
 
    ![Sending your reply and waiting to be added](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/joining-en.png)
 
-3. While the organizer chooses, **Course preview** and **Workout preview** show what they are
-   looking at: the course's map, elevation and distance, and the workout's power chart and
-   duration. Nothing downloads until they share it.
+3. While the organizer chooses, the left of the page says so, then **Course preview** and
+   **Workout preview** show what they are looking at: the course's map, elevation and
+   distance, and the workout's power chart and duration. Nothing downloads until they share it.
 4. The shared course and workout download automatically from the host. Stay in the lobby
    while they are prepared: a bar shows how far your world is built, and the previews show
    your activity when it is ready. **Your group** shows how far everyone else has got, e.g.
    *Downloading · 40 %* or *Building the world · 70 %*. If the course is already in your
    **Courses**, for example because the organizer sent you its `.tqc` beforehand, ORQWA uses
    your copy, whatever you named it, and downloads nothing.
-5. Press **Connect your trainer…** if needed, return to **Group Rides**, then press **I'm ready**.
-   The host presses **Start group ride** once everyone is ready; the countdown lasts five seconds.
+5. The big button under **Your group** shows your next step: **Connect your trainer** if
+   needed, then **I'm ready** once your ride is prepared; **Not ready** takes it back. The
+   organizer's button turns into **Start group ride**, which works once everyone is ready; the
+   line above it says who the group is waiting for. The countdown lasts five seconds.
 
 ![A friend sees what the organizer is choosing](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/preview-en.png)
 
@@ -192,9 +194,12 @@ right-hand panels to see every rider.
 ![Group riders and distance gaps](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/riders.jpg)
 
 Press the **Group Rides** icon, two riders, in the control bar at the bottom left of the ride
-view for the participant list, shared settings, voice controls and **Leave group**. Leaving or
+view to open the group's window: the riders, shared settings and organizer on the left, voice
+and the shared workout on the right, and **Leave group** at the bottom. Leaving or
 losing the group does not finish, discard or save your own ride; finish and save it with the
 normal ride controls. Each rider records only their own activity.
+
+![The group's window during a ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/window.jpg)
 
 The group sees your name, the rider you chose, your weight and your bike's, and while riding
 your distance, speed, power and cadence. Your heart rate stays on your computer.
