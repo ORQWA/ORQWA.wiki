@@ -166,16 +166,16 @@ For a trial on one computer, run both commands in two terminals with the same GP
 
 ## Voice chat
 
-Add `--voice` to the group command on each computer that wants to listen:
+Add `--voice` on each computer that wants to talk or listen:
 
 ```sh
 ./orqwa-cli ride-together --route shared.gpx --name Anna --voice
 ./orqwa-cli ride-together --route shared.gpx --name Ben --voice --join 'orqwa:…'
 ```
 
-Wait for **Voice ready; microphone muted**. **Use headphones:** speaker echo cancellation
-and automatic background-noise removal are not available. Voice works while waiting in the
-lobby as well as during the ride. Type commands and press Enter:
+Wait for **Voice ready; microphone muted**, then type commands and press Enter. Voice works in
+the lobby and during the ride. Use headphones: ORQWA does not cancel speaker echo or remove
+background noise.
 
 | Command | Effect |
 |---|---|
@@ -187,27 +187,20 @@ lobby as well as during the ride. Type commands and press Enter:
 | `volume 0.5` | Set voice volume from 0 to 1; default 0.6 |
 | `q` or Ctrl+C | Leave, close voice and save your own activity |
 
-The microphone starts **off**, including when `--voice` is present. It opens only after
-`mic on`, which may ask for OS microphone permission. Check the terminal/CLI's microphone
-access in macOS or Windows privacy settings if it fails. Ordinary rides and group commands
-without `--voice` do not open audio devices.
+The microphone stays off until `mic on`, which may ask for microphone permission. If it fails,
+allow your terminal microphone access in the macOS or Windows privacy settings.
 
-To choose a headset or microphone, run `./orqwa-cli voice-devices`, copy the appropriate
-device ID, then add `--voice-input 'ID'` and/or `--voice-output 'ID'`. Otherwise the OS default
-devices are used. If a device disconnects or voice stops, the local ride keeps running.
-Check the chosen device and permissions before the next group session. If the CLI cannot
-start on Linux because `libasound.so.2` is missing, install your distribution's ALSA runtime.
+To use a particular headset or microphone, run `./orqwa-cli voice-devices`, copy its ID and add
+`--voice-input 'ID'` and/or `--voice-output 'ID'`; otherwise the system's default devices are
+used. If a device disconnects or voice stops, your ride keeps running. If the CLI does not start
+on Linux because `libasound.so.2` is missing, install your distribution's ALSA package.
 
-Voice goes through the ride host over the existing encrypted connections. It contacts no
-voice service and needs no extra firewall ports or router forwarding. The host forwards
-speech even without enabling local listening. **The host can access forwarded speech, and
-any admitted rider who opts into voice can listen.** Share invites only with intended riders.
-ORQWA does not record, transcribe, upload or put voice into FIT activities.
+Voice needs no extra firewall ports. Speech goes through the host, who can hear it, as can
+every rider who turns voice on. ORQWA does not record, transcribe or upload speech, nor put it
+into FIT activities. Voice ends if the host leaves; your ride continues. If speech breaks up,
+try a steadier network with less other traffic, especially at the host.
 
-Voice ends if the host leaves; the local ride continues. Speech may break up under congestion:
-try headphones, a stable network and less competing traffic, especially on the host's upload.
-Everyone needs the same build. After updating from an older group build, create fresh invite
-and reply codes.
+Everyone needs the same ORQWA version; after updating, exchange fresh codes.
 
 ## Ride a workout
 

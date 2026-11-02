@@ -95,7 +95,7 @@ to ride before you import anything. ORQWA goes online only for:
 | Opening the Workouts tab with an intervals.icu account | Reads the workouts planned for today on your calendar | The section says so; the library's workouts stay |
 | Adding or updating a region under [Settings → Courses](https://github.com/ORQWA/ORQWA/wiki/Settings#map-detail), if you turned map detail on | Downloads the region from Geofabrik | Courses are prepared without its road surfaces |
 | Starting ORQWA, unless turned off under [Settings → About](https://github.com/ORQWA/ORQWA/wiki/Settings#updates) | Asks GitHub whether a newer version is out; on Windows and Android, **Update now** downloads its installer | ORQWA starts as always and asks again next time |
-| Explicitly running the CLI's `net-check`, `net-ping` or `ride-together` | Asks public STUN services for the UDP address they see; connection checks and group rides contact the people exchanging codes. Optional `--voice` also sends speech through the ride host, with the mic muted until enabled | Use `--no-stun` to skip discovery services; a group ride on one LAN uses `--lan --no-stun`, a local trial `--loopback` |
+| Running the CLI's `net-check`, `net-ping` or `ride-together` | Asks public address lookup services (STUN) which internet address they see for you; connection checks and group rides also connect directly to the people you exchange codes with, and `--voice` sends speech over those connections | `--no-stun` skips the lookup; on one home network use `--lan --no-stun`, for a trial on one computer `--loopback` |
 
 Importing a `.tqc` course file or a workout file needs no internet. Map and terrain requests
 reveal only the area of the route; ORQWA has no account, server or tracking of its own.
@@ -112,8 +112,8 @@ These are all the servers ORQWA contacts, e.g. to allow them in a firewall:
 | `download.geofabrik.de` | Map detail: the regions you add under Settings → Courses |
 | `api.github.com` | Whether a newer version of ORQWA is out |
 | `github.com`, `release-assets.githubusercontent.com` | The new version's installer, when you choose **Update now** (Windows, Android) |
-| `stun.l.google.com:19302`, `stun.cloudflare.com:3478` (UDP) | Public address discovery, only when a networking CLI command is explicitly run; `--no-stun` skips it. `--stun host:port` instead uses the servers you choose |
-| Peer addresses from exchanged invite/reply codes (UDP, ports 1024–65535) | Encrypted connection checks and group rides. Optional voice uses the same host connections, with no additional server or external relay. Participants must permit peer UDP traffic |
+| `stun.l.google.com:19302`, `stun.cloudflare.com:3478` (UDP) | Looking up your internet address, only when you run the CLI's networking commands; `--no-stun` skips it, `--stun host:port` uses servers you choose |
+| Other riders' addresses, from the codes you exchange (UDP, ports 1024–65535) | `net-ping` checks, `ride-together` group rides and their voice chat, made directly without any server in between. Everyone's firewall must allow this UDP traffic |
 
 While you log in to Strava, ORQWA briefly listens on `127.0.0.1` (your own computer only) for the
 browser to hand back the login.
@@ -141,9 +141,11 @@ this computer, and About, with ORQWA's version and licences.
 
 You can also go through ORQWA with the keyboard: the arrow keys move between the tabs, the
 courses and the buttons, Enter presses, and Escape goes back, from a course to the gallery or
-from a ride's summary to the start page. A blue ring shows where you are. The
+from a ride's summary to the start page; in full screen, the first Escape returns to a window.
+A blue ring shows where you are. The
 [remote](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#remote)'s pad on
-a phone or tablet does the same, so you can start a ride from the bike.
+a phone or tablet does the same, its Back staying in full screen, so you can start a ride from
+the bike.
 
 ![A course reached with the keyboard or the remote](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/courses-focus.png)
 
