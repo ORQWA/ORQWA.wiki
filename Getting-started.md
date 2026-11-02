@@ -140,9 +140,11 @@ this computer, and About, with ORQWA's version and licences.
 
 You can also go through ORQWA with the keyboard: the arrow keys move between the tabs, the
 courses and the buttons, Enter presses, and Escape goes back, from a course to the gallery or
-from a ride's summary to the start page. A blue ring shows where you are. The
+from a ride's summary to the start page; in full screen, the first Escape returns to a window.
+A blue ring shows where you are. The
 [remote](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#remote)'s pad on
-a phone or tablet does the same, so you can start a ride from the bike.
+a phone or tablet does the same, its Back staying in full screen, so you can start a ride from
+the bike.
 
 ![A course reached with the keyboard or the remote](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/courses-focus.png)
 
