@@ -95,7 +95,7 @@ to ride before you import anything. ORQWA goes online only for:
 | Opening the Workouts tab with an intervals.icu account | Reads the workouts planned for today on your calendar | The section says so; the library's workouts stay |
 | Adding or updating a region under [Settings → Courses](https://github.com/ORQWA/ORQWA/wiki/Settings#map-detail), if you turned map detail on | Downloads the region from Geofabrik | Courses are prepared without its road surfaces |
 | Starting ORQWA, unless turned off under [Settings → About](https://github.com/ORQWA/ORQWA/wiki/Settings#updates) | Asks GitHub whether a newer version is out; on Windows and Android, **Update now** downloads its installer | ORQWA starts as always and asks again next time |
-| Explicitly running the CLI's `net-check` | Asks public STUN services for the UDP address they see; this sends no ride state | Use `--no-stun` for LAN/IPv6 checks, or `--loopback` for this computer only |
+| Running the CLI's `net-check` | Asks public address lookup services (STUN) which internet address they see for you | `--no-stun` skips them; `--loopback` checks only this computer |
 
 Importing a `.tqc` course file or a workout file needs no internet. Map and terrain requests
 reveal only the area of the route; ORQWA has no account, server or tracking of its own.
@@ -112,7 +112,7 @@ These are all the servers ORQWA contacts, e.g. to allow them in a firewall:
 | `download.geofabrik.de` | Map detail: the regions you add under Settings → Courses |
 | `api.github.com` | Whether a newer version of ORQWA is out |
 | `github.com`, `release-assets.githubusercontent.com` | The new version's installer, when you choose **Update now** (Windows, Android) |
-| `stun.l.google.com:19302`, `stun.cloudflare.com:3478` (UDP) | Public address discovery, only when a networking CLI command is explicitly run; `--no-stun` skips it. `--stun host:port` instead uses the servers you choose |
+| `stun.l.google.com:19302`, `stun.cloudflare.com:3478` (UDP) | Looking up your internet address, only when you run the CLI's `net-check`; `--no-stun` skips it, `--stun host:port` uses servers you choose |
 
 While you log in to Strava, ORQWA briefly listens on `127.0.0.1` (your own computer only) for the
 browser to hand back the login.
