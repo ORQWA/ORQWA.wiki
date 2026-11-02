@@ -126,9 +126,8 @@ afterwards. The ride is saved as a FIT file.
 
 ## Ride with others
 
-The CLI can ride with up to seven other people. Everyone needs exactly the same GPX file
-locally and their own trainer. Pass the file separately before starting; the command does
-not send it to the others.
+Up to eight riders can ride together, each on their own trainer. Everyone needs the same GPX
+file on their computer; the command does not send it to the others.
 
 The host runs:
 
@@ -136,42 +135,34 @@ The host runs:
 ./orqwa-cli ride-together --route shared.gpx --name Anna
 ```
 
-Send the printed invite privately to each intended rider. Each joiner runs this with the
-whole invite in quotes, then sends their printed reply privately to the host:
+Send the printed invite privately to each rider. Each runs the following with the whole invite
+in quotes, then sends the printed reply privately back to the host:
 
 ```sh
 ./orqwa-cli ride-together --route shared.gpx --name Ben --join 'orqwa:…'
 ```
 
-The host pastes each reply and presses Enter. Wait for every rider's **joined** message,
-then type `go` and Enter for a shared ten-second countdown. The host can change it with
-`--countdown 5` (1–60 seconds). Joining must finish within one minute of creating the reply;
-if it expires, rerun the join command for a fresh reply. Nobody can join after the countdown
-begins. After sixteen replies, including failed/expired attempts, restart the host and send
-a fresh invite.
+The host pastes each reply and presses Enter. A reply works for one minute; after that, the
+rider runs the join command again for a fresh one. After sixteen replies, the host starts again
+and sends a fresh invite. Once every rider shows as **joined**, the host types `go` and Enter
+for a ten-second countdown (`--countdown 5` sets 1–60 seconds). Nobody can join after it starts.
 
 During the ride, the terminal shows the others' gaps: positive means ahead of you. You keep
-your own trainer settings, difficulty and physics. There is no drafting. The group exchanges
-names, rider-plus-bike mass, elapsed time, distance, speed, power and cadence; heart rate
-stays local. The host sees joiners' addresses; the other riders receive no peer-address list.
-Keep the codes private and out of bug reports and logs.
+your own trainer settings and difficulty, and there is no drafting. The others see your name,
+rider-plus-bike mass, time, distance, speed, power and cadence; your heart rate stays on your
+computer. Keep the codes private and out of bug reports and logs.
 
-Type `q` and Enter, or Ctrl+C, to leave and save your own FIT activity. `--output mine.fit`
-chooses its path. Losing a rider or the host leaves your local ride running; if the host
-disappears while you are still waiting, type `go` to start alone. Each rider saves only their
-own activity.
+Type `q` and Enter, or press Ctrl+C, to leave and save your own FIT activity; `--output mine.fit`
+chooses where. If a rider or the host drops out, your ride goes on; if the host disappears while
+you are still waiting, type `go` to start alone.
 
-Use `--difficulty 50` for the share of the road gradient you feel (0–100 percent) and
-`--mass 83` for your rider-plus-bike mass (20–300 kg). Trainer, sensor and shifter selection
-works as under **Ride** above. `--offline` prevents route-preparation downloads; it does not
-disable peer networking or STUN. The discovery flags and firewall advice under
-**Check group-ride networking** apply here too. There is no automatic router forwarding or
-relay fallback. A failed direct connection may require LAN mode, public IPv6 or another
-network.
+`--difficulty 50` sets how much of the road gradient you feel (0–100 %) and `--mass 83` your
+rider-plus-bike mass (20–300 kg). Trainer, sensor and shifter selection works as under **Ride**
+above, and the network options as under **Check group-ride networking**. If a rider cannot
+connect, try `--lan --no-stun` on one home network, or another network.
 
-For a local trial, use two terminals with the same GPX and add `--loopback --fake --offline`
-to both commands. For a ride on one local network, both riders use `--lan --no-stun`.
-Group riding is currently available through this command-line workflow.
+For a trial on one computer, run both commands in two terminals with the same GPX and add
+`--loopback --fake --offline`. Group riding is currently available only from the command line.
 
 ## Ride a workout
 
