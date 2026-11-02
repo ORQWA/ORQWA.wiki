@@ -31,9 +31,16 @@ firewall can still block it.
    popup, then press **Create ride**. **Separate homes** is for meeting friends online,
    even though each of you is riding at home. Use **Same home Wi-Fi** when everyone shares
    one Wi-Fi or router, or **Some together, some elsewhere** for a mixture.
-2. Under **Invite friends**, press **Copy invitation** and send it privately to your friends.
-3. Each friend sends you a join request. Press **Add a friend…**, paste their request and
-   press **Add friend**. Requests expire after one minute; ask them to try again if needed.
+2. Under **Invite friends**, press **Copy** and send the invitation to your friends by chat,
+   email or text message; ORQWA does not send it for you. One invitation is for everyone.
+   **Show QR code** shows it for your phone's camera, to send it on from there.
+3. Each friend sends you back a reply. Under **Your group**, paste it into the field beside
+   the **+** and press **Add**. A whole message with the reply in it works too. The friend shows
+   as **Connecting…** until they are in, and the next empty seat appears. A reply works for one
+   minute; if it is too late, ask your friend for a new one.
+
+   ![Inviting friends and adding their replies](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/invite-en.png)
+
 4. Under **What are we riding?**, choose a **course**, a **workout**, or both. Check the
    course's map, elevation and distance, and the workout's power chart and duration. Your
    friends see the same preview while you choose, so you can talk it over before deciding.
@@ -66,11 +73,16 @@ It does not set course or climb speed records, even if you leave the group partw
 
 ## Join and get ready
 
-1. Open **Group Rides**, press **Join a ride…**, paste the invitation and press **Continue**.
-   Choose where the group is riding in the popup, then press **Join ride**. **Back** returns
-   to the invitation without losing what you pasted.
-2. Press **Copy join request**, send it privately to the organizer and keep the page open.
-   They add your request to let you in. If the request expires, repeat with a fresh invitation.
+1. Open **Group Rides**, paste the invitation into the field under **Join friends** and press
+   **Join**. Choose where the group is riding in the popup, then press **Join ride**. **Back**
+   returns to the field without losing what you pasted.
+2. Press **Copy** and send the reply to the organizer by chat, email or text message, or
+   **Show QR code** to send it from your phone. Keep the page open: it counts down the minute
+   the organizer has to add you. If they did not make it, press **New reply** and send that;
+   the same invitation still works.
+
+   ![Sending your reply and waiting to be added](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/joining-en.png)
+
 3. While the organizer chooses, **Course preview** and **Workout preview** show what they are
    looking at: the course's map, elevation and distance, and the workout's power chart and
    duration. Nothing downloads until they share it.
@@ -92,9 +104,9 @@ use **Retry download**; if the host's own selection fails, the host selects it a
 
 ### Join friends who are already riding
 
-Use the same invitation and join-request steps. The organizer opens **Group Rides** during
-the ride and presses **Add a friend…** to admit your request. The course and workout download
-and prepare while everyone else keeps riding.
+Use the same invitation and reply. The organizer opens **Group Rides** during the ride and
+pastes your reply beside the **+**. The course and workout download and prepare while
+everyone else keeps riding.
 
 Connect your trainer, then press **Join ride now**. You enter near the organizer at the
 group's current workout step, using your own FTP. Your time and distance start from zero; the
