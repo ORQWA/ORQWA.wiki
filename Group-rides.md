@@ -298,13 +298,18 @@ Under **More connection options**, leave **Find my internet address automaticall
 you know friends can reach you without it: it helps friends at other homes connect. It is not
 used with **Same home Wi-Fi**.
 
+To use your own STUN servers instead of the public ones shown, enter up to four under
+**STUN servers**, as `name` or `name:port` and separated by commas, then create or join the
+ride. ORQWA keeps them for this computer. Enter at least two, or ORQWA cannot tell whether
+friends can reach you. Empty the field to use the public servers again.
+
 Codes reveal your name and connection addresses: exchange them privately, through a messenger
 you trust, never publicly, and add only friends you invited. No account is needed.
 
 Allow ORQWA's **UDP** traffic, incoming and outgoing, in your firewall; voice needs no extra
 port. The address lookup contacts the servers listed in
-[When ORQWA needs the internet](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet);
-turning it off avoids them.
+[When ORQWA needs the internet](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet),
+or the STUN servers you entered; turning it off avoids them.
 
 Some home, guest, VPN and mobile networks cannot connect riders directly. If nobody can join
 you, check whether you are behind CGNAT

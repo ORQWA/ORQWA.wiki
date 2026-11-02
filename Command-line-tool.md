@@ -32,8 +32,9 @@ contact none of these services.
 The first asks public address lookup services (STUN) which internet address they see for you.
 `--lan --no-stun` checks for riders on one home network without asking them, `--loopback`
 checks only this computer, and `--interface` uses one network connection, by its system name,
-instead of the default. A result does not guarantee that a friend can connect: a firewall can
-still block it. See [when ORQWA needs the internet](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet).
+instead of the default. `--stun stun.example.org` asks your own STUN server instead of the
+public ones, as `name` or `name:port`; repeat it for up to four. A result does not guarantee
+that a friend can connect: a firewall can still block it. See [when ORQWA needs the internet](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet).
 
 To test a connection with a friend, one of you runs:
 
