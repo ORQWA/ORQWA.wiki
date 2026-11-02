@@ -1,7 +1,7 @@
 # Group Rides
 
 Ride a 3D course or a structured workout with up to **eight riders**, including the host.
-Everyone needs the same ORQWA build. Exchange fresh codes after updating.
+Everyone needs the same ORQWA version; exchange fresh codes after updating.
 
 ![Create or join a ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/home-en.png)
 
@@ -20,10 +20,10 @@ with the public IPv4 address shown there. You are behind CGNAT if the router's a
 between `100.64.0.0` and `100.127.255.255`, or if the two differ and you have no second
 router of your own. Some providers give you a public IPv4 address on request.
 
-After you create a ride, ORQWA also warns under **Invite friends** when its own address
-lookup suggests that friends at other homes probably cannot reach you; **How to check**
-opens this section. A friend offered organizer duties sees the same warning before accepting.
-No warning does not guarantee a connection: a firewall can still block it.
+After you create a ride, ORQWA warns under **Invite friends** if friends at other homes
+probably cannot reach you; **How to check** opens this section. A friend asked to organize
+sees the same warning before accepting. No warning does not guarantee a connection: a
+firewall can still block it.
 
 ## Start a ride and invite friends
 
@@ -66,33 +66,23 @@ It does not set course or climb speed records, even if you leave the group partw
 ## Join and get ready
 
 1. Open **Group Rides**, press **Join a ride…**, paste the invitation and press **Continue**.
-   Choose where the group is riding in the popup, then press **Join ride**. For invitations
-   that include home-network connections, choose a home-network option explicitly.
-   **Back** returns to the invitation without losing what you pasted.
+   Choose where the group is riding in the popup, then press **Join ride**. **Back** returns
+   to the invitation without losing what you pasted.
 2. Press **Copy join request**, send it privately to the organizer and keep the page open.
    They add your request to let you in. If the request expires, repeat with a fresh invitation.
 3. The selected course and workout download automatically from the host. Stay in the lobby
-   while preparation finishes: a spinner turns and a bar shows how far your world is built,
-   and the previews show your received activity when it is ready. **Your group** shows how
-   far everyone else has got, e.g. *Downloading · 40 %* or *Building the world · 70 %*,
-   until they are ready. If the course is already in your **Courses**, for example because
-   the organizer sent you its `.tqc` beforehand, ORQWA uses your copy, whatever you named
-   it, and downloads nothing.
+   while they are prepared: a bar shows how far your world is built, and the previews show
+   your activity when it is ready. **Your group** shows how far everyone else has got, e.g.
+   *Downloading · 40 %* or *Building the world · 70 %*. If the course is already in your
+   **Courses**, for example because the organizer sent you its `.tqc` beforehand, ORQWA uses
+   your copy, whatever you named it, and downloads nothing.
 4. Press **Connect your trainer…** if needed, return to **Group Rides**, then press **I'm ready**.
    The host presses **Start group ride** once everyone is ready; the countdown lasts five seconds.
 
-Received courses stay in **Courses**, and received workouts stay in **Workouts**, so a later
-ride with them downloads nothing. A received course that has changed since, e.g. by taking
-your region's map detail, stays as it is; the new download is saved next to it.
-If a transfer fails, use **Retry download**; if the host's own selection fails, the host
-selects it again. A failed download does not replace a library file.
-
-Group download and voice errors use the same **Technical details** and **Dismiss** controls
-as the rest of ORQWA, at the bottom right. Expand the details for the original device or
-storage error. Dismissing the message does not leave the group or cancel a retry.
-If a download and voice both fail, **Retry download** remains available independently of voice.
-
-![Group errors with Technical details and Dismiss](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/errors-en.png)
+Received courses stay in **Courses**, and received workouts in **Workouts**, so a later ride
+with them downloads nothing. If you have changed a received course since, for example by
+adding your region's map detail, a new download is saved next to it. If a transfer fails,
+use **Retry download**; if the host's own selection fails, the host selects it again.
 
 ### Join friends who are already riding
 
@@ -100,17 +90,15 @@ Use the same invitation and join-request steps. The organizer opens **Group Ride
 the ride and presses **Add a friend…** to admit your request. The course and workout download
 and prepare while everyone else keeps riding.
 
-Connect your trainer, then press **Join ride now**. You enter near the organizer at their
-current workout step, using your own FTP. Your time and recorded distance start from zero;
-the skipped part is not added to your recording and cannot set course or climb speed records.
-Entire climbs you ride after entry remain eligible when assistance is off.
+Connect your trainer, then press **Join ride now**. You enter near the organizer at the
+group's current workout step, using your own FTP. Your time and distance start from zero; the
+part you missed is not added to your recording and cannot set course or climb speed records.
 If the organizer has paused their own ride or is not riding yet, wait for them to ride and
-try again. A pause of the shared workout still lets you enter and pedal freely.
+try again.
 
 ![Ready to join an ongoing ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/late-join-en.png)
 
-Late entry follows the current group workout step, including when the organizer has paused
-the workout for everyone. After an organizer change, ask the new organizer for a fresh invitation.
+After an organizer change, ask the new organizer for a fresh invitation.
 
 ## Follow a shared workout
 
@@ -125,18 +113,16 @@ The organizer opens **Group Rides** during the ride to control the workout for e
 ![Shared workout controls](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/workout-timing-en.png)
 
 Workout targets still use your own FTP and intensity. Press **I** / **L** for 5 % more or less
-intensity, or use your assigned shifter controls; these changes affect only you.
-The selected plan stays fixed while you are in the group; its replacement controls are hidden
-in Ride settings. Open **Group Rides** for shared workout controls.
+intensity, or use your shifter controls; these changes affect only you. While you are in the
+group, the workout cannot be swapped in Ride settings.
 
-The ride's normal **Pause** button, key and shifter action remain your personal safety pause:
-your recording and virtual rider stop, and your trainer is freed. Friends keep going.
-When you resume, your workout follows the current group step; skipped time and distance are
-not added to your recording.
+The ride's normal **Pause** stays your personal safety pause: your recording stops and your
+trainer is freed while friends keep going. When you resume, your workout follows the group's
+current step.
 
-Leaving the group lets your workout continue independently from the step reached; so does a
-lost connection while it reconnects, and once back the workout follows the group's current
-step again. If the shared workout was paused, it returns to independent timing.
+If you leave the group, your workout continues on its own from the step reached. If your
+connection drops, it also continues on its own, and follows the group's step again once you
+are back.
 
 ## During the ride
 
@@ -145,62 +131,52 @@ step again. If the shared workout was paused, it returns to independent timing.
 The current organizer can open **Group Rides**, press **Change organizer…** and choose a friend
 who has prepared and joined the ride. That friend hears a chime and sees the request above the
 ride's control bar, with any warning about reaching them, and chooses **Accept organizer
-duties** or **Decline** right there; their ride goes on meanwhile. Accept only if you want to
-control the shared workout and welcome new riders. The group connects automatically; nobody
-needs to paste another join request for this change.
+duties** or **Decline**; their ride goes on meanwhile. Accept only if you want to control the
+shared workout and welcome new riders, and not from behind CGNAT
+([Who should create the ride](https://github.com/ORQWA/ORQWA/wiki/Group-rides#who-should-create-the-ride)):
+everyone must be able to connect to the new organizer. Nobody needs new codes for the change.
 
-Accepting shares connection addresses within this group. Your existing connection settings
-still apply: handing over does not enable local-network access or automatic discovery if
-you had disabled them. Everyone must be able to connect directly to the new organizer:
-do not accept from behind CGNAT ([Who should create the ride](https://github.com/ORQWA/ORQWA/wiki/Group-rides#who-should-create-the-ride)).
-Keep riding while the change connects. Workout controls and new invitations wait briefly.
-The current organizer or the chosen friend can press **Cancel organizer change** before
-it finishes. If connecting fails or times out, the current organizer keeps the ride.
+Keep riding while the change connects. Either of you can press **Cancel organizer change**
+before it finishes; if it fails, the current organizer keeps the ride.
 
 ![The request to organize the ride, over the ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/handover-offer.jpg)
 
 When the change finishes, **Organizer** moves to the new person's name. Your course position,
-workout step, personal intensity and recording continue. Voice reconnects with the microphone
-off; enable **Microphone on** again when you want to speak. Listening volume, device choices
-and individual mutes stay yours. The new organizer can hear and forward group voice.
+workout step, intensity and recording continue. Voice reconnects with the microphone off;
+enable **Microphone on** again when you want to speak. The new organizer can hear group voice.
 Ask the new organizer for a fresh invitation when inviting more friends; old invitations end.
 
 ### A fallback organizer
 
-While you ride, ORQWA keeps a fallback organizer ready in case the organizer's connection is
-lost. The organizer's ORQWA asks the first friend who joined and can be reached from other
-homes; that friend hears a chime and sees **Stand in as organizer** or **Decline** above the
-ride's control bar. Accepting shares connection addresses within this group, as for
-organizing; you are asked once per group, and on **Decline** the next friend is asked.
-**Fallback organizer** then shows beside that name in the participant list. The organizer can
-press **Choose fallback organizer…** to ask someone else.
+While you ride, ORQWA keeps a friend ready to take over as organizer if the organizer's
+connection is lost. The organizer's ORQWA asks the first friend who joined and can be reached
+from other homes; that friend hears a chime and sees **Stand in as organizer** or **Decline**
+above the ride's control bar. You are asked once per group; on **Decline** the next friend is
+asked. **Fallback organizer** then shows beside that name in the participant list. The
+organizer can press **Choose fallback organizer…** to ask someone else.
 
-If the organizer's connection stays lost for about a minute, and none of you still reaches
-the organizer, the fallback takes over and everyone rides on together; so does the group when
-the organizer leaves. Course position, workout step and recordings continue, and voice
+If the organizer stays unreachable for about a minute, or leaves, the fallback takes over and
+everyone rides on together. Course position, workout step and recordings continue, and voice
 reconnects with the microphone off. The new organizer asks for the next fallback right away.
 If the old organizer's ORQWA is still open when their connection returns, they rejoin as a
 rider. Without a fallback, ORQWA reconnects to the organizer for up to five minutes while the
-organizer's ORQWA stays open; otherwise group networking and voice end while your local ride
-continues.
+organizer's ORQWA stays open; otherwise the group ends and your own ride continues.
 
 ### See and leave your group
 
 On a course, friends appear on the road as the rider they chose in their profile, with their
 name, power and W/kg above them, and as colored dots on the map and elevation profile. The
 **Group Rides** panel beside the map shows each rider's power and W/kg and how far ahead or
-behind they are. It also appears during a workout without a course. A rider whose connection
-stops disappears after a short gap; **No signal** in the participant list means their
-position is no longer updating. Assistance from a missing rider stops too.
-In a small window or a full group, scroll the right-hand panels to see every rider.
+behind they are, also during a workout without a course. **No signal** beside a name means
+that rider's position is no longer updating. In a small window or a full group, scroll the
+right-hand panels to see every rider.
 
 ![Group riders and distance gaps](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/riders.jpg)
 
 Press the **Group Rides** icon, two riders, in the control bar at the bottom left of the ride
-view for the participant list, shared settings, voice controls and **Leave group**. The icon
-shows while you are in a group. Leaving or losing the group does not finish, discard or save
-your local ride; use the normal ride controls when you want to finish and save. Each rider
-records only their own activity and heart rate.
+view for the participant list, shared settings, voice controls and **Leave group**. Leaving or
+losing the group does not finish, discard or save your own ride; finish and save it with the
+normal ride controls. Each rider records only their own activity.
 
 The group sees your name, the rider you chose, your weight and your bike's, and while riding
 your distance, speed, power and cadence. Your heart rate stays on your computer.
@@ -210,72 +186,121 @@ your distance, speed, power and cadence. Your heart rate stays on your computer.
 If your connection to the organizer is lost, ORQWA reconnects by itself for up to five
 minutes, without new codes. **Group Rides** shows *Connection lost. Reconnecting…* with the
 time left; press **Reconnect now** to try at once, for example when your Wi-Fi is back. Your
-ride, recording and workout go on meanwhile, and your microphone turns off: enable
+ride, recording and workout go on meanwhile; your microphone turns off, so enable
 **Microphone on** again once reconnected. Friends see *Reconnecting…* beside your name.
 Before the start, the organizer waits for you or removes you from the group.
 
-Once back, you keep your place in the group and what you received stays ready; a download
-the drop interrupted starts again. A shared workout continues at the group's current step.
+Once back, you keep your place in the group, and anything already downloaded stays ready.
 **Leave group** gives your place up at once. After five minutes the group connection ends and
-your local ride continues alone.
+your own ride continues alone.
 
 ## Voice
 
-Open **Voice chat** and enable **Join voice chat** to listen. Use headphones. Enable
-**Microphone on** when you want to speak. Joining voice starts with the microphone **off**.
-**Mute all sound** stops both
-listening and microphone transmission; turning it off leaves the microphone muted.
-**Mute** beside a friend silences them only on your computer. The slider sets voice volume.
+Use headphones. Open **Voice chat** and enable **Join voice chat** to listen, then
+**Microphone on** when you want to speak; joining voice starts with the microphone **off**.
+**Mute all sound** stops both listening and your microphone; turning it off leaves the
+microphone muted. **Mute** beside a friend silences them only on your computer. The slider
+sets voice volume.
 
-Open **Audio settings…** to choose a microphone or speakers, including during voice chat.
-An active voice connection restarts automatically with the microphone off; enable
-**Microphone on** again when you want to speak. Volume and individual rider mutes are kept.
-The OS defaults work without choosing devices. If a device disconnects, choose an available
-device and enable **Join voice chat** again if it stopped.
-Voice failure does not stop riding.
+Speech goes through the organizer, who can hear it, as can every rider who joins voice chat.
+ORQWA does not record, transcribe or upload speech, nor put it into FIT files.
 
-macOS, Windows or Android may require microphone permission. On Android, approve the request,
-then enable **Microphone on** again. If access was denied, allow it in the system's app permissions.
-There is no echo cancellation or automatic noise suppression in this version.
+### Check your microphone and speakers
 
-The host forwards voice and **can hear/access it**. Any admitted participant who enables voice
-can listen. ORQWA does not record, transcribe, upload or include speech in FIT files.
+Open **Audio settings…** to choose a microphone or speakers, also during voice chat. Voice
+then restarts with the microphone off; enable **Microphone on** again when you want to speak.
+The system's default devices work without choosing.
+
+Press **Test microphone**, speak and watch the level bar and **Voice detected**. The test runs
+for ten seconds on your computer only: you do not hear yourself, and friends hear nothing.
+**No voice detected** means you should check the selected microphone and its input level in
+the system settings. Press **Test speakers** and listen for two short tones; if you hear
+nothing, check the selected output and the system volume. Voice chat pauses during either test
+and comes back with your microphone off.
+
+![Speaker check](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/speakers-test-en.png)
+
+**Prevent speaker echo** is on by default: while a friend speaks, and briefly after, your
+microphone sends silence, so their voice does not come back to them through your speakers.
+Steady noise such as a fan does not count as speaking. Take turns speaking in this mode; when
+everyone uses headphones, turn it off to talk at the same time. If you hear your own voice,
+ask the others to turn it on or use headphones, and check that your system is not playing
+back its own microphone.
+
+![Local microphone test and speaker echo setting](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/audio-test-en.png)
+
+### If voice fails
+
+If a device disconnects, choose an available one and enable **Join voice chat** again if it
+stopped. Voice failure does not stop riding. Bluetooth headphones can sound worse or go quiet
+when their microphone opens; if that keeps happening, use the computer's microphone with the
+headphones as speakers, then join voice again.
+
+Short dropouts recover by themselves. If a friend disappears from the participant list just
+after joining voice, keep the microphone off and open **Technical details** on both computers;
+include them, both operating systems and ORQWA versions in a bug report.
+
+Windows and Android may ask for microphone permission. On Android, approve the request, then
+try **Test microphone** or **Microphone on** again. If access was denied, allow it in the
+system's app permissions.
+
+### macOS microphone permission
+
+In ORQWA, choose **Audio settings… → Test microphone**, or join voice and turn **Microphone on**.
+The first attempt asks macOS for microphone access. Choose **Allow**, then try again.
+Listening to friends and **Test speakers** need no microphone permission.
+
+If you denied access before, enable ORQWA under **System Settings → Privacy & Security →
+Microphone** and restart ORQWA. If ORQWA is missing from that list, start the downloaded
+**ORQWA.app** and choose **Test microphone** to ask again. On a managed Mac, ask its
+administrator.
+
+![Microphone permission recovery in Audio settings](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/macos-microphone-en.png)
+
+### Linux audio and headsets
+
+Connect a Bluetooth headset in your desktop's Bluetooth settings first, then select it as
+the output and microphone in the desktop's **Sound** settings. In ORQWA's **Audio settings…**,
+choose **Default speakers** and **Default microphone**, then try **Test speakers** and
+**Test microphone** before joining voice.
+
+The device list may show **PipeWire** or **PulseAudio** entries and sound-card names instead
+of the headset's name; if the headset works in other apps, keep ORQWA on the defaults. Use the
+computer's microphone if the headset's microphone makes playback worse or is unavailable.
+
+Pair headsets through the desktop, not ORQWA's **Devices** tab, which finds trainers, sensors
+and shifters. If that tab reports **no Bluetooth adapter found**, follow
+[Linux Bluetooth troubleshooting](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#linux-bluetooth).
 
 ## Connection troubleshooting and privacy
 
-The connection popup appears when creating a ride and after pasting an invitation. It explains
-each choice before any group connection or address lookup starts. **Cancel** creates no ride;
-**Back** when joining keeps the invitation so you can change your choice.
+When you create a ride or paste an invitation, ORQWA asks where everyone is riding:
 
-- **Separate homes** is the usual choice when meeting friends online. Each rider uses their
-  own home internet connection; connections to home-network addresses stay disabled.
-- **Same home Wi-Fi** is for everyone connected to one Wi-Fi or router. It allows home-network
-  connections and needs no public internet address lookup. Both organizer and joining riders
-  choose this for a ride together in one home.
-- **Some together, some elsewhere** allows home-network and internet connections for a group
-  with both kinds of riders.
+- **Separate homes**, the usual choice, for friends riding at their own homes.
+- **Same home Wi-Fi** when everyone shares one Wi-Fi or router. Organizer and friends all
+  choose it.
+- **Some together, some elsewhere** for a mixture of both.
+
+**Cancel** creates no ride; **Back** when joining keeps the invitation so you can change your
+choice.
 
 ![Choose how the group connects](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/connection-create-en.png)
 
-Under **More connection options**, **Find my internet address automatically** helps friends
-in other homes reach you. It contacts the listed public lookup services without sending
-ride data or voice to them. Leave it on unless you know you can connect without that lookup.
-It is not used for **Same home Wi-Fi**. Opening or cancelling the popup contacts no service.
+Under **More connection options**, leave **Find my internet address automatically** on unless
+you know friends can reach you without it: it helps friends at other homes connect. It is not
+used with **Same home Wi-Fi**.
 
-Codes reveal names and connection addresses, so exchange them privately and admit only
-people you intended to invite. Do not post codes publicly. A join request works only from
-the computer that created it: someone who copies it still cannot take your place. Send the
-invitation through a messenger you trust, so nobody can swap it for their own on the way.
-No group account or third-party voice service is needed.
+Codes reveal your name and connection addresses: exchange them privately, through a messenger
+you trust, never publicly, and add only friends you invited. No account is needed.
 
-Allow ORQWA's incoming and outgoing **UDP** traffic in your firewall. Group content and voice
-use the group connections, without an extra voice port. Public discovery uses the servers in
-[When ORQWA needs the internet](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet).
-Switching discovery off avoids those servers. Merely opening the tab starts no networking.
+Allow ORQWA's **UDP** traffic, incoming and outgoing, in your firewall; voice needs no extra
+port. The address lookup contacts the servers listed in
+[When ORQWA needs the internet](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet);
+turning it off avoids them.
 
-Some home, guest, VPN and mobile networks cannot make a direct connection. There is no relay
-fallback or automatic router forwarding. If nobody can join you, check whether you are behind
-CGNAT ([Who should create the ride](https://github.com/ORQWA/ORQWA/wiki/Group-rides#who-should-create-the-ride))
-and let a friend without it create the ride. Check both riders' network settings and firewall,
-then try a different network. On one home network, both riders choose **Same home Wi-Fi**.
-After admission failure, leave the lobby and start again with fresh codes.
+Some home, guest, VPN and mobile networks cannot connect riders directly. If nobody can join
+you, check whether you are behind CGNAT
+([Who should create the ride](https://github.com/ORQWA/ORQWA/wiki/Group-rides#who-should-create-the-ride))
+and let a friend without it create the ride. Otherwise check both riders' firewalls, then try a
+different network; on one home network, everyone chooses **Same home Wi-Fi**. If adding a
+friend fails, leave the ride and start again with fresh codes.
