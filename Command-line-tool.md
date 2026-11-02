@@ -35,28 +35,25 @@ checks only this computer, and `--interface` uses one network connection, by its
 instead of the default. A result does not guarantee that a friend can connect: a firewall can
 still block it. See [when ORQWA needs the internet](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet).
 
-To test a connection with another person, one runs:
+To test a connection with a friend, one of you runs:
 
 ```sh
 ./orqwa-cli net-ping host
 ```
 
-Send the printed invite through a private channel where you know the recipient. That person
-runs `./orqwa-cli net-ping join 'orqwa:…'` with the entire invite in quotes and sends the
-printed reply back privately. Paste the reply into the host's terminal and press Enter.
-The joiner must finish connecting within one minute of starting; otherwise create a fresh
-reply. A successful check prints ten ping times. Type `q` and Enter at the host to close it.
+Send the printed invite privately to your friend, who runs `./orqwa-cli net-ping join 'orqwa:…'`
+with the whole invite in quotes and sends the printed reply back privately. Paste the reply
+into the host's terminal and press Enter. A reply works for one minute; after that, your friend
+runs the join again for a fresh one. A working connection prints ten ping times. Type `q` and
+Enter, or press Ctrl+C, to close it.
 
-Both people add `--lan --no-stun` when on the same local network, or `--loopback` when
-testing in two terminals on one computer. The discovery flags above work with `net-ping`
-too. Permit outbound and return UDP traffic to the other person's advertised addresses;
-there is no relay fallback and some routers cannot connect directly.
+On one home network, both add `--lan --no-stun`; in two terminals on one computer, `--loopback`.
+The other options above work with `net-ping` too. Both computers' firewalls must allow ORQWA's
+UDP traffic, and some routers cannot connect directly.
 
-Invites reveal the host name, course label and advertised addresses. Replies also carry a
-one-use admission secret: do not post either code publicly or include them in logs or bug
-reports. Only paste replies from people you intend to admit. After sixteen reply attempts,
-including expired replies, restart the host for a fresh invite. Ctrl+C also closes either
-command. This checks networking only; it does not start a trainer or record a ride.
+Keep invites and replies out of public posts, logs and bug reports: they reveal your name and
+addresses. Only paste replies from people you invited. After sixteen replies, start the host
+again for a fresh invite. The check does not start a trainer or record a ride.
 
 ## Find devices
 
