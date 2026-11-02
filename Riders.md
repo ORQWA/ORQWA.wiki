@@ -80,10 +80,10 @@ Want ORQWA in your language? See [Translating ORQWA](https://github.com/ORQWA/OR
 
 Choose **Language** in your rider settings to change the interface and error explanations.
 
-When something fails, expand **Technical details** at the bottom right for the diagnostic
-to include in a bug report. Recent errors remain available after notifications disappear;
-opening them does not pause the ride. **Dismiss** clears the list.
-The same controls cover group downloads, voice and Android installer errors. A dismissed
-error stays hidden until another failure occurs.
+When something fails, a card with a red edge and a warning sign appears at the bottom right
+and says what went wrong, counting any earlier errors under it. Expand **Technical details**
+for the diagnostic to include in a bug report. Recent errors remain available after
+notifications disappear; opening them does not pause the ride. **Dismiss** clears the list.
+Group ride downloads, voice and Android installer errors appear there too.
 
 ![German error explanation and original diagnostic](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/error-details-de.png)
