@@ -19,7 +19,8 @@ releases, use a successful [CI run on main](https://github.com/ORQWA/ORQWA/actio
 
 ## Check group-ride networking
 
-Run discovery explicitly; ordinary rides do not contact these servers:
+Before riding with others, check the address friends would reach you at. Ordinary rides
+contact none of these services.
 
 ```sh
 ./orqwa-cli net-check
@@ -28,15 +29,11 @@ Run discovery explicitly; ordinary rides do not contact these servers:
 ./orqwa-cli net-check --interface en0
 ```
 
-The first command asks Google and Cloudflare's public STUN services what UDP address they see.
-`--no-stun` skips those requests, `--lan` permits private addresses for riders on one local
-network, and `--loopback` checks only this computer without contacting STUN. Use an OS interface
-name with `--interface` to choose a network instead of the default one; only that interface's
-addresses are considered. No command configures router port forwarding.
-
-Discovery reports what those servers observed; it cannot guarantee that another rider can
-connect. A firewall or restrictive NAT may prevent a direct connection. The sockets close when
-the command exits. See [internet and firewall details](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet).
+The first asks public address lookup services (STUN) which internet address they see for you.
+`--lan --no-stun` checks for riders on one home network without asking them, `--loopback`
+checks only this computer, and `--interface` uses one network connection, by its system name,
+instead of the default. A result does not guarantee that a friend can connect: a firewall can
+still block it. See [when ORQWA needs the internet](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet).
 
 To test a connection with another person, one runs:
 
