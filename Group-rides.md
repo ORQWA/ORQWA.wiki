@@ -1,7 +1,7 @@
 # Group Rides
 
 Ride a 3D course or a structured workout with up to **eight riders**, including the host.
-Everyone needs the same ORQWA build. Exchange fresh codes after updating.
+Everyone needs the same ORQWA version; exchange fresh codes after updating.
 
 ![Create or join a ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/home-en.png)
 
@@ -34,13 +34,13 @@ readiness. The cross beside a friend's name removes them from the group.
 4. Press **Connect your trainer…** if needed, return to **Group Rides**, then press **I'm ready**.
    The host presses **Start group ride** once everyone is ready; the countdown lasts five seconds.
 
-Received courses stay in **Courses**, and received workouts stay in **Workouts** for later
-rides. Identical content is reused. If a transfer fails, use **Retry download**; if the host's
-own selection fails, the host selects it again. A failed download does not replace a library file.
+Received courses stay in **Courses**, and received workouts in **Workouts**, so a later ride
+with them downloads nothing. If a transfer fails, use **Retry download**; if the host's own
+selection fails, the host selects it again.
 
-Join before the countdown: joining during a ride is not available yet. The host remains the
-host for this ride. Everyone starts the workout together, using their own FTP and intensity;
-pause/resume and step skips currently remain personal.
+Join before the countdown: joining during a ride is not available yet. The host stays the host
+for the whole ride. Everyone starts the workout together, each with their own FTP and
+intensity; pausing and skipping steps stay personal.
 
 ## During the ride
 
@@ -51,43 +51,40 @@ their own activity and heart rate.
 
 ## Voice
 
-Open **Voice chat** and enable **Join voice chat** to listen. Use headphones. Enable
-**Microphone on** when you want to speak. Joining voice starts with the microphone **off**.
-**Mute all sound** stops both
-listening and microphone transmission; turning it off leaves the microphone muted.
-**Mute** beside a friend silences them only on your computer. The slider sets voice volume.
+Use headphones: ORQWA does not cancel speaker echo or remove background noise. Open
+**Voice chat** and enable **Join voice chat** to listen, then **Microphone on** when you want to
+speak; joining voice starts with the microphone **off**. **Mute all sound** stops both
+listening and your microphone; turning it off leaves the microphone muted. **Mute** beside a
+friend silences them only on your computer. The slider sets voice volume.
 
-Open **Audio settings…** to choose a microphone or speakers, including during voice chat.
-An active voice connection restarts automatically with the microphone off; enable
-**Microphone on** again when you want to speak. Volume and individual rider mutes are kept.
-The OS defaults work without choosing devices. If a device disconnects, choose an available
-device and enable **Join voice chat** again if it stopped.
-Voice failure does not stop riding.
+Open **Audio settings…** to choose a microphone or speakers, also during voice chat. Voice
+then restarts with the microphone off; enable **Microphone on** again when you want to speak.
+Volume and individual mutes are kept. The system's default devices work without choosing.
+If a device disconnects, choose an available device and enable **Join voice chat** again if it
+stopped. Voice failure does not stop riding.
 
-macOS, Windows or Android may require microphone permission. On Android, approve the request,
+macOS, Windows or Android may ask for microphone permission. On Android, approve the request,
 then enable **Microphone on** again. If access was denied, allow it in the system's app permissions.
-There is no echo cancellation or automatic noise suppression in this version.
 
-The host forwards voice and **can hear/access it**. Any admitted participant who enables voice
-can listen. ORQWA does not record, transcribe, upload or include speech in FIT files.
+Speech goes through the host, who can hear it, as can every rider who joins voice chat.
+ORQWA does not record, transcribe or upload speech, nor put it into FIT files.
 
 ## Connection troubleshooting and privacy
 
 Before creating or joining a ride, open **Connection settings…** if you need different
-network options. Leave **Find my internet address automatically** on for friends on separate
-home networks. On the same home network, both riders enable **Allow friends on my local network**;
-you can turn automatic address discovery off for that ride.
+network options. Leave **Find my internet address automatically** on for friends at other
+homes. On the same home network, both riders enable **Allow friends on my local network**;
+you can then turn the address lookup off for that ride.
 
-Codes reveal connection addresses; replies contain secret admission credentials. Exchange
-them privately and admit only people you intended to invite. Do not post codes publicly.
-No group account or third-party voice service is needed.
+Codes reveal your name and connection addresses and let people in: exchange them privately,
+do not post them publicly, and admit only friends you invited. No account is needed.
 
-Allow ORQWA's incoming and outgoing **UDP** traffic in your firewall. Group content and voice
-use the group connections, without an extra voice port. Public discovery uses the servers in
-[When ORQWA needs the internet](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet).
-Switching discovery off avoids those servers. Merely opening the tab starts no networking.
+Allow ORQWA's **UDP** traffic, incoming and outgoing, in your firewall; voice needs no extra
+port. The address lookup contacts the servers listed in
+[When ORQWA needs the internet](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet);
+switching it off avoids them.
 
-Some home, guest, VPN and mobile networks cannot make a direct connection. There is no relay
-fallback or automatic router forwarding. Check both riders' network settings and firewall,
-then try a different network. On one LAN, both riders need to allow local network peers.
-After admission failure, leave the lobby and start again with fresh codes.
+Some home, guest, VPN and mobile networks cannot connect riders directly. Check both riders'
+network settings and firewall, then try a different network. On one home network, both riders
+allow friends on the local network. If adding a friend fails, leave the ride and start again
+with fresh codes.
