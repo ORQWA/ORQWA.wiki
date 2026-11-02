@@ -159,8 +159,8 @@ a fresh invite.
 
 During the ride, the terminal shows the others' gaps: positive means ahead of you. You keep
 your own trainer settings, difficulty and physics. There is no drafting. The group exchanges
-names, rider-plus-bike mass, elapsed time, distance, speed, power and cadence; heart rate
-stays local. The host sees joiners' addresses; the other riders receive no peer-address list.
+names, rider-plus-bike mass, rider weight, elapsed time, distance, speed, power and cadence;
+heart rate stays local. Others see a CLI rider as the default rider. The host sees joiners' addresses; the other riders receive no peer-address list.
 Keep the codes private and out of bug reports and logs.
 
 Type `q` and Enter, or Ctrl+C, to leave and save your own FIT activity. `--output mine.fit`
@@ -169,7 +169,8 @@ disappears while you are still waiting, type `go` to start alone. Each rider sav
 own activity.
 
 Use `--difficulty 50` for the share of the road gradient you feel (0–100 percent) and
-`--mass 83` for your rider-plus-bike mass (20–300 kg). Trainer, sensor and shifter selection
+`--mass 83` for your rider-plus-bike mass (20–300 kg), and `--weight 75` for your own weight
+without the bike (20 kg up to that mass), from which the others see your W/kg. Trainer, sensor and shifter selection
 works as under **Ride** above. `--offline` prevents route-preparation downloads; it does not
 disable peer networking or STUN. The discovery flags and firewall advice under
 **Check group-ride networking** apply here too. There is no automatic router forwarding or
