@@ -19,7 +19,8 @@ releases, use a successful [CI run on main](https://github.com/ORQWA/ORQWA/actio
 
 ## Check group-ride networking
 
-Run discovery explicitly; ordinary rides do not contact these servers:
+Before riding with others, check the address friends would reach you at. Ordinary rides
+contact none of these services.
 
 ```sh
 ./orqwa-cli net-check
@@ -28,38 +29,31 @@ Run discovery explicitly; ordinary rides do not contact these servers:
 ./orqwa-cli net-check --interface en0
 ```
 
-The first command asks Google and Cloudflare's public STUN services what UDP address they see.
-`--no-stun` skips those requests, `--lan` permits private addresses for riders on one local
-network, and `--loopback` checks only this computer without contacting STUN. Use an OS interface
-name with `--interface` to choose a network instead of the default one; only that interface's
-addresses are considered. No command configures router port forwarding.
+The first asks public address lookup services (STUN) which internet address they see for you.
+`--lan --no-stun` checks for riders on one home network without asking them, `--loopback`
+checks only this computer, and `--interface` uses one network connection, by its system name,
+instead of the default. A result does not guarantee that a friend can connect: a firewall can
+still block it. See [when ORQWA needs the internet](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet).
 
-Discovery reports what those servers observed; it cannot guarantee that another rider can
-connect. A firewall or restrictive NAT may prevent a direct connection. The sockets close when
-the command exits. See [internet and firewall details](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet).
-
-To test a connection with another person, one runs:
+To test a connection with a friend, one of you runs:
 
 ```sh
 ./orqwa-cli net-ping host
 ```
 
-Send the printed invite through a private channel where you know the recipient. That person
-runs `./orqwa-cli net-ping join 'orqwa:…'` with the entire invite in quotes and sends the
-printed reply back privately. Paste the reply into the host's terminal and press Enter.
-The joiner must finish connecting within one minute of starting; otherwise create a fresh
-reply. A successful check prints ten ping times. Type `q` and Enter at the host to close it.
+Send the printed invite privately to your friend, who runs `./orqwa-cli net-ping join 'orqwa:…'`
+with the whole invite in quotes and sends the printed reply back privately. Paste the reply
+into the host's terminal and press Enter. A reply works for one minute; after that, your friend
+runs the join again for a fresh one. A working connection prints ten ping times. Type `q` and
+Enter, or press Ctrl+C, to close it.
 
-Both people add `--lan --no-stun` when on the same local network, or `--loopback` when
-testing in two terminals on one computer. The discovery flags above work with `net-ping`
-too. Permit outbound and return UDP traffic to the other person's advertised addresses;
-there is no relay fallback and some routers cannot connect directly.
+On one home network, both add `--lan --no-stun`; in two terminals on one computer, `--loopback`.
+The other options above work with `net-ping` too. Both computers' firewalls must allow ORQWA's
+UDP traffic, and some routers cannot connect directly.
 
-Invites reveal the host name, course label and advertised addresses. Replies also carry a
-one-use admission secret: do not post either code publicly or include them in logs or bug
-reports. Only paste replies from people you intend to admit. After sixteen reply attempts,
-including expired replies, restart the host for a fresh invite. Ctrl+C also closes either
-command. This checks networking only; it does not start a trainer or record a ride.
+Keep invites and replies out of public posts, logs and bug reports: they reveal your name and
+addresses. Only paste replies from people you invited. After sixteen replies, start the host
+again for a fresh invite. The check does not start a trainer or record a ride.
 
 ## Find devices
 
