@@ -7,6 +7,8 @@ The figures on the left of the ride screen are yours to choose, per rider. Edit 
 - **Drag** figures within the HUD to reorder them, or back to the list to remove them.
 - The **first** figure is shown large. Up to 13 figures in total.
 
+In a small window, scroll the HUD preview or the available figures to reach the rest.
+
 The map, elevation, climb and group panels sit on the right during a ride. If the window
 cannot fit them all, scroll that column; the riding controls stay available below it.
 
