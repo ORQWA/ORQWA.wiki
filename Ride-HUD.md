@@ -28,9 +28,34 @@ cannot fit them all, scroll that column; the riding controls stay available belo
 | Elevation, Climbed, Ascent to go | Altitude, climbing done and still ahead |
 | Grade, Next 500 m | Gradient here, and averaged over the next 500 m |
 | Intensity, TSS, Work | Intensity factor, training stress score, kilojoules |
+| Calories | Estimated calories used during the ride, in kcal |
 
 **Time to go** assumes 75 % of your FTP at first and your average power once you have ridden a
 while.
+
+## Calories
+
+Add **Calories** from the available figures in **Rider settings → HUD**, or **Settings → HUD**
+during a ride. You can keep **Work** beside it: Work shows mechanical work, Calories estimates
+energy used by your body. Calories always uses kcal, whether you choose metric or imperial.
+
+- With power from a trainer or power meter, no extra setup is needed.
+- Without power, connect heart rate and enter **Age for calories** and **Sex for calories**
+  in your rider's **Profile** settings. Both are optional; age 0 means not set, and the
+  heart-rate estimate is for adults. The sex choice is independent of your rider on the bike.
+- Without either, **Without sensors** defaults to **No estimate**. You may choose **Easy
+  effort**, **Moderate effort** or **Hard effort** for a rough estimate from your weight and
+  recorded riding time. This counts time even without pedalling: pause when you stop.
+
+Point at Calories to see what the estimate used. Power takes priority for each second, then
+usable heart rate, then your assumed effort. Zero watts contributes zero rather than using
+heart rate instead. If there is not enough information, the figure shows `--`; if only part
+of the ride could be estimated, its tooltip says so. Paused time adds nothing.
+
+Changing your calorie inputs or weight updates the estimate for the ride so far. This is
+an approximation, not a daily calorie total, and can differ from your watch or another app.
+
+![Calories and Work in the HUD editor](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/calories/hud-en.png)
 
 A thin bar left of each power and heart-rate figure below the large one shows the zone of that
 figure's value, in the colours of your
