@@ -235,8 +235,8 @@ Press **Join voice chat** in the **Voice chat** card. ORQWA asks every time you 
 
 ![Checking the sound before joining](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/voice-check-en.png)
 
-In voice, the card sets the **Volume** and turns your **Microphone on** or off. **Mute all**
-silences your friends and your microphone. **Audio devices…** asks again how you are listening,
+In voice, the card sets the **Volume**; **Mute all** silences your friends and your
+microphone. **Audio devices…** asks again how you are listening,
 then lets you choose another microphone or speakers; voice restarts with your microphone on or
 off as it was. **Leave voice** stops voice chat.
 
@@ -249,7 +249,7 @@ over the ride while the group's window is closed.
 Beside each rider in the participant list, a button shows their voice. A friend's speaker
 turns green while they speak; click it to mute them on your computer only, and it is struck
 through in red. Your own microphone turns green while friends hear you and is struck through
-in red while off; click it to switch. During a ride, the microphone button in the control bar
+in red while off; click it to turn your microphone on or off. During a ride, the microphone button in the control bar
 does the same, and **Voice chat** in the ride's settings sets the volume beside the wind and
 bicycle sounds.
 
