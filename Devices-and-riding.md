@@ -92,7 +92,9 @@ The chevron folds the controls away and opens them again; keyboard shortcuts wor
 
 During a ride or workout with a 3D world or video, the mouse pointer disappears after three
 seconds of inactivity, in a window or full screen. Move the mouse or click to show it again.
-It stays visible in menus, workouts without a course and the overlay.
+It stays visible while any dialog or popup is open, including the group ride's window,
+and in menus, workouts without a course and the overlay. After closing the last dialog,
+the three-second delay starts again.
 
 The map shows the land around the whole route, also on video courses and offline. **Close**
 follows you, heading up, with the roads and buildings along the route; click it for the whole
