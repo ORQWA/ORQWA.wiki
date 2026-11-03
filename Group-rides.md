@@ -34,8 +34,8 @@ firewall can still block it.
 2. Under **Invite friends**, press **Copy** and send the invitation to your friends by chat,
    email or text message; ORQWA does not send it for you. One invitation is for everyone.
    **Show QR code** shows it for your phone's camera, to send it on from there.
-3. Each friend sends you back a reply. Under **Your group**, paste it into the field beside
-   the **+** and press **Add**. A whole message with the reply in it works too. The friend shows
+3. Each friend sends you back a reply. Under **Your group**, paste it into the field of the
+   empty seat, marked with a person and a small plus, and press **Add**. A whole message with the reply in it works too. The friend shows
    as **Connecting…** until they are in, and the next empty seat appears. A reply works for one
    minute; if it is too late, ask your friend for a new one.
 
@@ -107,7 +107,7 @@ use **Retry download**; if the host's own selection fails, the host selects it a
 ### Join friends who are already riding
 
 Use the same invitation and reply. The organizer opens **Group Rides** during the ride and
-pastes your reply beside the **+**. The course and workout download and prepare while
+pastes your reply into the empty seat. The course and workout download and prepare while
 everyone else keeps riding.
 
 Connect your trainer, then press **Join ride now**. You enter near the organizer at the
@@ -235,10 +235,16 @@ Press **Join voice chat** in the **Voice chat** card. ORQWA asks every time you 
 
 ![Checking the sound before joining](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/voice-check-en.png)
 
-In voice, the card switches between **Headphones** and **Speakers**, sets the **Volume** and
-turns your **Microphone on** or off. **Mute all** silences your friends and your microphone.
-**Audio devices…** chooses another microphone or speakers; voice then restarts with your
-microphone on or off as it was. **Leave voice** stops voice chat.
+In voice, the card sets the **Volume** and turns your **Microphone on** or off. **Mute all**
+silences your friends and your microphone. **Audio devices…** asks again how you are listening,
+then lets you choose another microphone or speakers; voice restarts with your microphone on or
+off as it was. **Leave voice** stops voice chat.
+
+If you plug in headphones or connect earbuds while in voice, your friends follow to them, and
+ORQWA asks again whether you listen on **Headphones** or **Speakers**: in the voice card, or
+over the ride while the group's window is closed.
+
+![Asked again after plugging in headphones](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/voice-moved-ride.jpg)
 
 Beside each rider in the participant list, a button shows their voice. A friend's speaker
 turns green while they speak; click it to mute them on your computer only, and it is struck
