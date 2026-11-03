@@ -231,7 +231,8 @@ Press **Join voice chat** in the **Voice chat** card. ORQWA asks every time you 
    speakers chosen; the slider sets your friends' volume. To talk right away, set
    **Microphone** to **On**, speak and watch the level bar show **Voice detected**; nobody
    hears you yet. With **Off** you only listen, and can turn the microphone on later.
-3. Press **Join voice**.
+3. Press **Join voice**. Any sound check stops automatically; your microphone joins on or off
+   as chosen. You can join while waiting or during the ride, even while alone in the group.
 
 ![How are you listening?](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/voice-join-en.png)
 
@@ -261,6 +262,13 @@ Speech goes through the organizer, who can hear it, as can every rider who joins
 ORQWA does not record, transcribe or upload speech, nor put it into FIT files.
 
 ### If voice fails
+
+If ORQWA cannot accept the join, the window stays open so you can try again. Failures appear
+in the voice window or the **Voice chat** card, with **Technical details** and **Dismiss**,
+including while the group ride's window is open. Riding continues while you check your devices
+and retry.
+
+![A voice failure with its details and dismissal controls](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/voice-failure-en.png)
 
 If the level bar stays still, check the selected microphone and its input level in the system
 settings. If you hear no tones, check the selected output and the system volume. If you hear
