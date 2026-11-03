@@ -40,12 +40,15 @@ during a ride. You can keep **Work** beside it: Work shows mechanical work, Calo
 energy used by your body. Calories always uses kcal, whether you choose metric or imperial.
 
 - With power from a trainer or power meter, no extra setup is needed.
-- Without power, connect heart rate and enter **Age for calories** and **Sex for calories**
+- Without power, connect heart rate and enter **Age** and **Sex**
   in your rider's **Profile** settings. Both are optional; age 0 means not set, and the
   heart-rate estimate is for adults. The sex choice is independent of your rider on the bike.
-- Without either, **Without sensors** defaults to **No estimate**. You may choose **Easy
-  effort**, **Moderate effort** or **Hard effort** for a rough estimate from your weight and
-  recorded riding time. This counts time even without pedalling: pause when you stop.
+- Without either, **Calories** in your **Profile** settings defaults to **No estimate**.
+  You may choose **Easy effort**, **Moderate effort** or **Hard effort** for a rough estimate
+  from your weight and recorded riding time. This counts time even without pedalling:
+  pause when you stop.
+
+Point at these settings' labels or controls for an explanation of how they affect calories.
 
 Point at Calories to see what the estimate used. Power takes priority for each second, then
 usable heart rate, then your assumed effort. Zero watts contributes zero rather than using
