@@ -31,13 +31,20 @@ firewall can still block it.
    popup, then press **Create ride**. **Separate homes** is for meeting friends online,
    even though each of you is riding at home. Use **Same home Wi-Fi** when everyone shares
    one Wi-Fi or router, or **Some together, some elsewhere** for a mixture.
-2. Under **Invite friends**, press **Copy invitation** and send it privately to your friends.
-3. Each friend sends you a join request. Press **Add a friend…**, paste their request and
-   press **Add friend**. Requests expire after one minute; ask them to try again if needed.
+2. Under **Invite friends**, press **Copy** and send the invitation to your friends by chat,
+   email or text message; ORQWA does not send it for you. One invitation is for everyone.
+   **Show QR code** shows it for your phone's camera, to send it on from there.
+3. Each friend sends you back a reply. Under **Your group**, paste it into the field of the
+   empty seat, marked with a person and a small plus, and press **Add**. A whole message with the reply in it works too. The friend shows
+   as **Connecting…** until they are in, and the next empty seat appears. A reply works for one
+   minute; if it is too late, ask your friend for a new one.
+
+   ![Inviting friends and adding their replies](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/invite-en.png)
+
 4. Under **What are we riding?**, choose a **course**, a **workout**, or both. Check the
    course's map, elevation and distance, and the workout's power chart and duration. Your
    friends see the same preview while you choose, so you can talk it over before deciding.
-   Press **Use this activity** to share your choice. Everyone gets a copy automatically.
+   Press **Share with the group** to share your choice. Everyone gets a copy automatically.
 
 ![Choosing a course and workout](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/lobby-en.png)
 
@@ -46,7 +53,7 @@ library and plan. **Free ride · no workout** lets everyone pedal at their own p
 **No course · workout only** runs just the structured workout.
 
 You can select the activity before or after others join. Changing it clears everyone's
-readiness. The cross beside a friend's name removes them from the group.
+readiness. The red bin beside a friend removes them from the group.
 
 ### Choose how the group stays together
 
@@ -66,22 +73,29 @@ It does not set course or climb speed records, even if you leave the group partw
 
 ## Join and get ready
 
-1. Open **Group Rides**, press **Join a ride…**, paste the invitation and press **Continue**.
-   Choose where the group is riding in the popup, then press **Join ride**. **Back** returns
-   to the invitation without losing what you pasted.
-2. Press **Copy join request**, send it privately to the organizer and keep the page open.
-   They add your request to let you in. If the request expires, repeat with a fresh invitation.
-3. While the organizer chooses, **Course preview** and **Workout preview** show what they are
-   looking at: the course's map, elevation and distance, and the workout's power chart and
-   duration. Nothing downloads until they share it.
+1. Open **Group Rides**, paste the invitation into the field under **Join friends** and press
+   **Join**. Choose where the group is riding in the popup, then press **Join ride**. **Back**
+   returns to the field without losing what you pasted.
+2. Press **Copy** and send the reply to the organizer by chat, email or text message, or
+   **Show QR code** to send it from your phone. Keep the page open: it counts down the minute
+   the organizer has to add you. If they did not make it, press **New reply** and send that;
+   the same invitation still works.
+
+   ![Sending your reply and waiting to be added](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/joining-en.png)
+
+3. While the organizer chooses, the left of the page says so, then **Course preview** and
+   **Workout preview** show what they are looking at: the course's map, elevation and
+   distance, and the workout's power chart and duration. Nothing downloads until they share it.
 4. The shared course and workout download automatically from the host. Stay in the lobby
    while they are prepared: a bar shows how far your world is built, and the previews show
    your activity when it is ready. **Your group** shows how far everyone else has got, e.g.
    *Downloading · 40 %* or *Building the world · 70 %*. If the course is already in your
    **Courses**, for example because the organizer sent you its `.tqc` beforehand, ORQWA uses
    your copy, whatever you named it, and downloads nothing.
-5. Press **Connect your trainer…** if needed, return to **Group Rides**, then press **I'm ready**.
-   The host presses **Start group ride** once everyone is ready; the countdown lasts five seconds.
+5. Press **Connect your trainer** under **Your group** if needed. Once your ride is prepared,
+   press **I'm ready** beside your name. It turns into a green **Ready**, like your friends'
+   once they are ready; pressing it again takes it back. The organizer presses **Start group
+   ride** once every row says **Ready**. The countdown lasts five seconds.
 
 ![A friend sees what the organizer is choosing](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/preview-en.png)
 
@@ -92,9 +106,9 @@ use **Retry download**; if the host's own selection fails, the host selects it a
 
 ### Join friends who are already riding
 
-Use the same invitation and join-request steps. The organizer opens **Group Rides** during
-the ride and presses **Add a friend…** to admit your request. The course and workout download
-and prepare while everyone else keeps riding.
+Use the same invitation and reply. The organizer opens **Group Rides** during the ride and
+pastes your reply into the empty seat. The course and workout download and prepare while
+everyone else keeps riding.
 
 Connect your trainer, then press **Join ride now**. You enter near the organizer at the
 group's current workout step, using your own FTP. Your time and distance start from zero; the
@@ -180,9 +194,12 @@ right-hand panels to see every rider.
 ![Group riders and distance gaps](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/riders.jpg)
 
 Press the **Group Rides** icon, two riders, in the control bar at the bottom left of the ride
-view for the participant list, shared settings, voice controls and **Leave group**. Leaving or
+view to open the group's window: the riders, shared settings and organizer on the left, voice
+and the shared workout on the right, and **Leave group** at the bottom. Leaving or
 losing the group does not finish, discard or save your own ride; finish and save it with the
 normal ride controls. Each rider records only their own activity.
+
+![The group's window during a ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/window.jpg)
 
 The group sees your name, the rider you chose, your weight and your bike's, and while riding
 your distance, speed, power and cadence. Your heart rate stays on your computer.
@@ -202,75 +219,83 @@ your own ride continues alone.
 
 ## Voice
 
-Use headphones. Open **Voice chat** and enable **Join voice chat** to listen, then
-**Microphone on** when you want to speak; joining voice starts with the microphone **off**.
-**Mute all sound** stops both listening and your microphone; turning it off leaves the
-microphone muted. **Mute** beside a friend silences them only on your computer. The slider
-sets voice volume. A small speaker beside a name, in the participant list and in the
-**Group Rides** panel, shows who is speaking; beside your own name, it shows that friends hear
-you.
+Press **Join voice chat** in the **Voice chat** card. ORQWA asks every time you join:
+
+1. **How are you listening?** Choose **Headphones** when you wear them: everyone can talk at
+   the same time. Choose **Speakers** when friends come out of speakers: while a friend
+   speaks, and briefly after, your microphone sends silence so their voice does not come back
+   to them, so take turns speaking.
+2. Check your sound. **Play test sound** plays two short tones through the headphones or
+   speakers chosen; the slider sets your friends' volume. To talk right away, set
+   **Microphone** to **On**, speak and watch the level bar show **Voice detected**; nobody
+   hears you yet. With **Off** you only listen, and can turn the microphone on later.
+3. Press **Join voice**.
+
+![How are you listening?](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/voice-join-en.png)
+
+![Checking the sound before joining](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/voice-check-en.png)
+
+In voice, the card sets the **Volume**; **Mute all** silences your friends and your
+microphone. **Audio devices…** asks again how you are listening,
+then lets you choose another microphone or speakers; voice restarts with your microphone on or
+off as it was. **Leave voice** stops voice chat.
+
+If you plug in headphones or connect earbuds while in voice, your friends follow to them, and
+ORQWA asks again whether you listen on **Headphones** or **Speakers**: in the voice card, or
+over the ride while the group's window is closed.
+
+![Asked again after plugging in headphones](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/voice-moved-ride.jpg)
+
+Beside each rider in the participant list, a button shows their voice. A friend's speaker
+turns green while they speak; click it to mute them on your computer only, and it is struck
+through in red. Your own microphone turns green while friends hear you and is struck through
+in red while off; click it to turn your microphone on or off. During a ride, the microphone button in the control bar
+does the same, and **Voice chat** in the ride's settings sets the volume beside the wind and
+bicycle sounds.
+
+![The voice card and voice buttons in the lobby](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/voice-en.png)
 
 Speech goes through the organizer, who can hear it, as can every rider who joins voice chat.
 ORQWA does not record, transcribe or upload speech, nor put it into FIT files.
 
-### Check your microphone and speakers
-
-Open **Audio settings…** to choose a microphone or speakers, also during voice chat. Voice
-then restarts with the microphone on or off as it was. The system's default devices work
-without choosing.
-
-Press **Test microphone**, speak and watch the level bar and **Voice detected**. The test runs
-for ten seconds on your computer only: you do not hear yourself, and friends hear nothing.
-**No voice detected** means you should check the selected microphone and its input level in
-the system settings. Press **Test speakers** and listen for two short tones; if you hear
-nothing, check the selected output and the system volume. Voice chat pauses during either test
-and comes back with your microphone off.
-
-![Speaker check](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/speakers-test-en.png)
-
-**Prevent speaker echo** is on by default: while a friend speaks, and briefly after, your
-microphone sends silence, so their voice does not come back to them through your speakers.
-Steady noise such as a fan does not count as speaking. Take turns speaking in this mode; when
-everyone uses headphones, turn it off to talk at the same time. If you hear your own voice,
-ask the others to turn it on or use headphones, and check that your system is not playing
-back its own microphone.
-
-![Local microphone test and speaker echo setting](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/audio-test-en.png)
-
 ### If voice fails
 
-If a device disconnects, choose an available one and enable **Join voice chat** again if it
-stopped. Voice failure does not stop riding. Bluetooth headphones can sound worse or go quiet
-when their microphone opens; if that keeps happening, use the computer's microphone with the
-headphones as speakers, then join voice again.
+If the level bar stays still, check the selected microphone and its input level in the system
+settings. If you hear no tones, check the selected output and the system volume. If you hear
+your own voice, ask the others to choose **Speakers** or use headphones, and check that your
+system is not playing back its own microphone.
+
+If a device disconnects, choose an available one under **Audio devices…**, or join voice again
+if it stopped. Voice failure does not stop riding. Bluetooth headphones can sound worse or go
+quiet when their microphone opens; if that keeps happening, use the computer's microphone with
+the headphones as speakers, then join voice again.
 
 Short dropouts recover by themselves. If a friend disappears from the participant list just
 after joining voice, keep the microphone off and open **Technical details** on both computers;
 include them, both operating systems and ORQWA versions in a bug report.
 
 Windows and Android may ask for microphone permission. On Android, approve the request, then
-try **Test microphone** or **Microphone on** again. If access was denied, allow it in the
-system's app permissions.
+turn the microphone on again. If access was denied, allow it in the system's app permissions.
 
 ### macOS microphone permission
 
-In ORQWA, choose **Audio settings… → Test microphone**, or join voice and turn **Microphone on**.
-The first attempt asks macOS for microphone access. Choose **Allow**, then try again.
-Listening to friends and **Test speakers** need no microphone permission.
+The first time you set **Microphone** to **On**, or turn your microphone on in voice, macOS
+asks for microphone access. Choose **Allow**, then try again. Listening to friends and
+**Play test sound** need no microphone permission.
 
 If you denied access before, enable ORQWA under **System Settings → Privacy & Security →
 Microphone** and restart ORQWA. If ORQWA is missing from that list, start the downloaded
-**ORQWA.app** and choose **Test microphone** to ask again. On a managed Mac, ask its
+**ORQWA.app** and turn the microphone on to ask again. On a managed Mac, ask its
 administrator.
 
-![Microphone permission recovery in Audio settings](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/macos-microphone-en.png)
+![Microphone permission recovery while joining voice](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/macos-microphone-en.png)
 
 ### Linux audio and headsets
 
 Connect a Bluetooth headset in your desktop's Bluetooth settings first, then select it as
-the output and microphone in the desktop's **Sound** settings. In ORQWA's **Audio settings…**,
-choose **Default speakers** and **Default microphone**, then try **Test speakers** and
-**Test microphone** before joining voice.
+the output and microphone in the desktop's **Sound** settings. When joining voice in ORQWA,
+choose **Default speakers** and **Default microphone**, then try **Play test sound** and the
+microphone before pressing **Join voice**.
 
 The device list may show **PipeWire** or **PulseAudio** entries and sound-card names instead
 of the headset's name; if the headset works in other apps, keep ORQWA on the defaults. Use the
