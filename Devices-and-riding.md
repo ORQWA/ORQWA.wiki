@@ -90,6 +90,9 @@ click it again, or press **Esc**, to return to a window. The icon changes to sho
 full screen.
 The chevron folds the controls away and opens them again; keyboard shortcuts work either way.
 
+The mouse pointer disappears after three seconds of inactivity, in a window or full screen.
+Move the mouse or click to show it again.
+
 The map shows the land around the whole route, also on video courses and offline. **Close**
 follows you, heading up, with the roads and buildings along the route; click it for the whole
 **Route**, north up. Each rider draws it colored or dark (see
