@@ -263,12 +263,9 @@ ORQWA does not record, transcribe or upload speech, nor put it into FIT files.
 
 ### If voice fails
 
-If ORQWA cannot accept the join, the window stays open so you can try again. Failures appear
-in the voice window or the **Voice chat** card, with **Technical details** and **Dismiss**,
-including while the group ride's window is open. Riding continues while you check your devices
-and retry.
-
-![A voice failure with its details and dismissal controls](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/voice-failure-en.png)
+If ORQWA cannot accept the join, the window stays open so you can try again. Voice failures
+use the same bottom-right error card as other failures, with **Technical details** and
+**Dismiss**. Riding continues while you check your devices and retry.
 
 If the level bar stays still, check the selected microphone and its input level in the system
 settings. If you hear no tones, check the selected output and the system volume. If you hear
