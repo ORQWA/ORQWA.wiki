@@ -30,7 +30,7 @@ unfolded card lists them all.
 | Rides planned per week | Optional: the [summary](https://github.com/ORQWA/ORQWA/wiki/Ride-history#quick-summary) counts your rides this week against it; 0 if you plan no number. ORQWA plans no training for you |
 | Drivetrain | A single cog with [virtual gears](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#virtual-gears) (the default for new riders), or a cassette |
 | Chainring, cog | With a single cog: the teeth of your chainring and of the cog on the trainer |
-| Age, Sex | Optional inputs for [Calories](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD#calories) when using heart rate without power; age 0 means not set. Independent of the rider on the bike |
+| Age, Sex | Optional inputs for [Calories](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD#calories) when using heart rate without power. Age increases each New Year; 0 clears it. No birthday is needed. Independent of the rider on the bike |
 | Calories | Fallback without power or usable heart rate: no estimate by default, or an explicitly assumed easy, moderate or hard effort for a rough estimate |
 | HUD | The figures on the ride screen, the default or your own (see [Ride HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD)) |
 
