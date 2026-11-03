@@ -12,7 +12,7 @@ In a small window, scroll the HUD preview or the available figures to reach the 
 The map, elevation, climb and group panels sit on the right during a ride. If the window
 cannot fit them all, scroll that column; the riding controls stay available below it.
 
-![The HUD editor in the ride settings, a figure being dragged into the HUD](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/hud-editor.jpg)
+![The HUD editor in a small window, with both columns scrolled down](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/calories/hud-full-small-en.png)
 
 ## Figures
 
