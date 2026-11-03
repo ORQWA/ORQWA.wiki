@@ -92,10 +92,10 @@ It does not set course or climb speed records, even if you leave the group partw
    *Downloading · 40 %* or *Building the world · 70 %*. If the course is already in your
    **Courses**, for example because the organizer sent you its `.tqc` beforehand, ORQWA uses
    your copy, whatever you named it, and downloads nothing.
-5. The big button under **Your group** shows your next step: **Connect your trainer** if
-   needed, then **I'm ready** once your ride is prepared; **Not ready** takes it back. The
-   organizer's button turns into **Start group ride**, which works once everyone is ready; the
-   line above it says who the group is waiting for. The countdown lasts five seconds.
+5. Press **Connect your trainer** under **Your group** if needed. Once your ride is prepared,
+   press the flag beside your name to tell the group you're ready; it turns green, and pressing
+   it again takes it back. The organizer presses **Start group ride** once everyone is ready;
+   the line above it says who the group is waiting for. The countdown lasts five seconds.
 
 ![A friend sees what the organizer is choosing](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/preview-en.png)
 
