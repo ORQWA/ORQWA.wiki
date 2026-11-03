@@ -30,7 +30,8 @@ firewall can still block it.
 1. Open **Group Rides** and press **Create a ride**. Choose where everyone will ride in the
    popup, then press **Create ride**. **Separate homes** is for meeting friends online,
    even though each of you is riding at home. Use **Same home Wi-Fi** when everyone shares
-   one Wi-Fi or router, or **Some together, some elsewhere** for a mixture.
+   one Wi-Fi or router, or **Some together, some elsewhere** for a mixture. Your friends
+   connect the way you choose, so they are not asked.
 2. Under **Invite friends**, press **Copy** and send the invitation to your friends by chat,
    email or text message; ORQWA does not send it for you. One invitation is for everyone.
    **Show QR code** shows it for your phone's camera, to send it on from there.
@@ -74,8 +75,8 @@ It does not set course or climb speed records, even if you leave the group partw
 ## Join and get ready
 
 1. Open **Group Rides**, paste the invitation into the field under **Join friends** and press
-   **Join**. Choose where the group is riding in the popup, then press **Join ride**. **Back**
-   returns to the field without losing what you pasted.
+   **Join**. ORQWA connects the way the organizer chose, and the next page names it, e.g.
+   *Alex chose Same home Wi-Fi*.
 2. Press **Copy** and send the reply to the organizer by chat, email or text message, or
    **Show QR code** to send it from your phone. Keep the page open: it counts down the minute
    the organizer has to add you. If they did not make it, press **New reply** and send that;
@@ -170,10 +171,11 @@ Ask the new organizer for a fresh invitation when inviting more friends; old inv
 
 While you ride, ORQWA keeps a friend ready to take over as organizer if the organizer's
 connection is lost. The organizer's ORQWA asks the first friend who joined and can be reached
-from other homes; that friend hears a chime and sees **Stand in as organizer** or **Decline**
-above the ride's control bar. You are asked once per group; on **Decline** the next friend is
-asked. **Fallback organizer** then shows beside that name in the participant list. The
-organizer can press **Choose fallback organizer…** to ask someone else.
+by everyone: from other homes, or anyone in a ride on **Same home Wi-Fi**. That friend hears
+a chime and sees **Stand in as organizer** or **Decline** above the ride's control bar. You
+are asked once per group; on **Decline** the next friend is asked. **Fallback organizer**
+then shows beside that name in the participant list. The organizer can press **Choose
+fallback organizer…** to ask someone else.
 
 If the organizer stays unreachable for about a minute, or leaves, the fallback takes over and
 everyone rides on together. Course position, workout step and recordings continue, and voice
@@ -307,25 +309,25 @@ and shifters. If that tab reports **no Bluetooth adapter found**, follow
 
 ## Connection troubleshooting and privacy
 
-When you create a ride or paste an invitation, ORQWA asks where everyone is riding:
+When you create a ride, ORQWA asks where everyone is riding:
 
 - **Separate homes**, the usual choice, for friends riding at their own homes.
-- **Same home Wi-Fi** when everyone shares one Wi-Fi or router. Organizer and friends all
-  choose it.
+- **Same home Wi-Fi** when everyone shares one Wi-Fi or router.
 - **Some together, some elsewhere** for a mixture of both.
 
-**Cancel** creates no ride; **Back** when joining keeps the invitation so you can change your
-choice.
+**Cancel** creates no ride. The invitation carries your choice, and everyone who joins
+connects that way; friends are not asked. If a friend cannot connect because the choice was
+wrong, leave the ride and create a new one.
 
 ![Choose how the group connects](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/connection-create-en.png)
 
 Under **More connection options**, leave **Find my internet address automatically** on unless
-you know friends can reach you without it: it helps friends at other homes connect. It is not
-used with **Same home Wi-Fi**.
+you know friends can reach you without it: it helps friends at other homes connect. Friends
+who join follow this choice too. It is not used with **Same home Wi-Fi**.
 
 To use your own STUN servers instead of the public ones shown, enter up to four under
-**STUN servers**, as `name` or `name:port` and separated by commas, then create or join the
-ride. ORQWA keeps them for this computer. Enter at least two, or ORQWA cannot tell whether
+**STUN servers**, as `name` or `name:port` and separated by commas, then create the ride.
+ORQWA keeps them for this computer and also asks them when you join a friend's ride. Enter at least two, or ORQWA cannot tell whether
 friends can reach you. Empty the field to use the public servers again.
 
 Codes reveal your name and connection addresses: exchange them privately, through a messenger
@@ -340,5 +342,5 @@ Some home, guest, VPN and mobile networks cannot connect riders directly. If nob
 you, check whether you are behind CGNAT
 ([Who should create the ride](https://github.com/ORQWA/ORQWA/wiki/Group-rides#who-should-create-the-ride))
 and let a friend without it create the ride. Otherwise check both riders' firewalls, then try a
-different network; on one home network, everyone chooses **Same home Wi-Fi**. If adding a
+different network; on one home network, the organizer chooses **Same home Wi-Fi**. If adding a
 friend fails, leave the ride and start again with fresh codes.
