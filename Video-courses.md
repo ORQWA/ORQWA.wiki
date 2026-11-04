@@ -47,7 +47,7 @@ Check one with `orqwa-cli video` (see the
 ## Keep the video beside the course
 
 The video is stored beside the course in the library. To move it to another computer,
-copy the `.tqc` and the video into the same folder.
+copy the `.oqc` and the video into the same folder.
 
 Route videos belong to whoever filmed them, often for personal use only. Share them only where
 their licence allows.

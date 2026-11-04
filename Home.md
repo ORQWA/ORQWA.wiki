@@ -32,7 +32,7 @@ This wiki helps you get set up, find your first course and make the most of your
   <img src="https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/cycling-orca.png" alt="A sweaty orca cycling above an alpine lake, with the caption ORQWARD" width="420">
 </p>
 
-We know it sounds a little **orqward**. We originally called it **Torqa**, but we later found that that name was already taken by another cycling app. So we made it our own: **orca + torque + watt = ORQWA.**
+We know it sounds a little **orqward**. The name combines **orca + torque + watt = ORQWA.**
 
 ## Guides
 

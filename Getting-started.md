@@ -98,7 +98,7 @@ to ride before you import anything. ORQWA goes online only for:
 | Running the CLI's `net-check`, `net-ping` or `ride-together` | Asks public address lookup services (STUN) which internet address they see for you; connection checks and group rides also connect directly to the people you exchange codes with, and `--voice` sends speech over those connections | `--no-stun` skips the lookup; on one home network use `--lan --no-stun`, for a trial on one computer `--loopback` |
 | Confirming **Create ride**, or pressing **Join** with an invitation, under **Group Rides** | Asks the same STUN services, or the ones you entered under **More connection options**, which internet address they see for you, connects directly to the other riders, and downloads the chosen course and workout from the organizer; voice chat uses the same connections | The organizer chooses **Same home Wi-Fi**, or turns off **Find my internet address automatically** under **More connection options**, to skip the lookup for everyone who joins. **Leave group** ends all group connections |
 
-Importing a `.tqc` course file or a workout file needs no internet. Map and terrain requests
+Importing a `.oqc` course file or a workout file needs no internet. Map and terrain requests
 reveal only the area of the route; ORQWA has no account, server or tracking of its own.
 
 These are all the servers ORQWA contacts, e.g. to allow them in a firewall:

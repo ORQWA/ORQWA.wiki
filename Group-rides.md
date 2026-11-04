@@ -93,7 +93,7 @@ It does not set course or climb speed records, even if you leave the group partw
    while they are prepared: a bar shows how far your world is built, and the previews show
    your activity when it is ready. **Your group** shows how far everyone else has got, e.g.
    *Downloading · 40 %* or *Building the world · 70 %*. If the course is already in your
-   **Courses**, for example because the organizer sent you its `.tqc` beforehand, ORQWA uses
+   **Courses**, for example because the organizer sent you its `.oqc` beforehand, ORQWA uses
    your copy, whatever you named it, and downloads nothing.
 5. Press **Connect your trainer** under **Your group** if needed. Once your ride is prepared,
    press **I'm ready** beside your name. It turns into a green **Ready**, like your friends'

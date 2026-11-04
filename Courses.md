@@ -1,6 +1,6 @@
 # Courses
 
-For a 3D course, the `.tqc` file contains all route, terrain and map data needed to ride
+For a 3D course, the `.oqc` file contains all route, terrain and map data needed to ride
 **fully offline** on any device. Share or sync this file; no further downloads are needed.
 
 For a video course, copy its video file too.
@@ -17,7 +17,7 @@ Rename or delete it on its course page.
 
 1. On the **Courses** tab, press **Import**, ideally online
    ([why](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet)).
-2. Choose a GPX file, or a `.tqc` file someone sent you.
+2. Choose a GPX file, or a `.oqc` file someone sent you.
 3. Name the course. ORQWA downloads terrain and map data and adds it to your library.
 
 Preparation can take several minutes for a long course; the page shows progress.
@@ -60,7 +60,7 @@ and the countries it passes (hover for their names).
 ## Share a course
 
 Course files are ordinary files: send them by mail, cloud or USB stick. The recipient opens the
-`.tqc` with **Import**. You can also copy files straight into the library folder:
+`.oqc` with **Import**. You can also copy files straight into the library folder:
 
 | System | Library folder |
 |---|---|
@@ -69,9 +69,9 @@ Course files are ordinary files: send them by mail, cloud or USB stick. The reci
 | Linux | `~/.local/share/orqwa/courses` |
 
 When you open a course after downloading [map detail](https://github.com/ORQWA/ORQWA/wiki/Settings#map-detail),
-the detail is saved in the `.tqc` file. Share or sync that prepared file: it already includes
+the detail is saved in the `.oqc` file. Share or sync that prepared file: it already includes
 the downloaded detail, so another device can ride offline without downloading the Geofabrik
-region again. Send the `.tqc`, rather than just the original GPX, to include that detail.
+region again. Send the `.oqc`, rather than just the original GPX, to include that detail.
 
 Keep a video course and its video file together in the same folder.
 
