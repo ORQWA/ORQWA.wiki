@@ -28,12 +28,21 @@ cannot fit them all, scroll that column; the riding controls stay available belo
 | Distance, To go | Ridden so far, and left to the finish |
 | Time, Time to go | Since the start (without pauses), and estimated to the finish |
 | Elevation, Climbed, Ascent to go | Altitude, climbing done and still ahead |
+| VAM | Average ascent speed over the ride so far, in m/h (ft/h in imperial) |
 | Grade, Next 500 m | Gradient here, and averaged over the next 500 m |
 | Intensity, TSS, Work | Intensity factor, training stress score, kilojoules |
 | Calories | Estimated calories used during the ride, in kcal |
 
 **Time to go** assumes 75 % of your FTP at first and your average power once you have ridden a
 while.
+
+To see your average ascent speed, add **VAM** in **Rider settings → HUD**, or **Settings → HUD**
+during a ride. It divides **Climbed** by your riding time so far, excluding pauses. Flat and
+descending time count too; descending does not subtract climbing. It shows `--` before any
+riding time is recorded or in a workout without a course, and zero on a flat course. Your
+chosen figures also appear in the overlay.
+
+![VAM in the HUD editor](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/vam/hud-en.png)
 
 ## Calories
 
