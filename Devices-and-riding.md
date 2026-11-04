@@ -50,7 +50,7 @@ These devices have been tried with ORQWA:
 | Tacx NEO 2 Smart | Trainer control, power and cadence |
 | Elite Direto X | Trainer control, power and cadence |
 | Zwift Click (original) | Virtual shifting |
-| Zwift Click v2 | Virtual shifting and button controls with both pods |
+| Zwift Click v2 | Virtual shifting and button controls; both pods subject to the left pod's Zwift unlock requirement (see below) |
 
 The list is not exhaustive: other devices using compatible Bluetooth services may work too.
 Connect trainers over **Bluetooth FTMS** or **Tacx FE-C over Bluetooth**, using the
@@ -249,9 +249,26 @@ and choose **Zwift Click v2**: ORQWA connects both pods as one shifter. **+** sh
 **−** down out of the box; each of the ten buttons can be given an action for a press and a
 hold.
 
-If **−** and the left arrows do nothing, the left pod may be locked to Zwift. Connect the
-Click in Zwift (a free account works), wait a few seconds, then close Zwift fully and retry
-in ORQWA. Alternatively, assign **Shift down** to **B** on the right pod to ride without Zwift.
+**Left pod limitation:** expect to unlock the left pod through Zwift about every **24 hours**
+to use both pods reliably. The left pod may work initially and then stop responding to **−**
+and the arrows while **Devices** still shows **Connected** and the right pod continues to
+work. Reconnecting Bluetooth alone may not restore the left pod's buttons.
+
+To unlock it:
+
+1. Close ORQWA (and the CLI if you are testing with it).
+2. Open **Zwift itself**, not Zwift Companion, and log in. A free account is enough; no paid
+   subscription is needed.
+3. On Zwift's device connection screen, connect your trainer, then your **Click v2**. Leave
+   it connected for **10–30 seconds** and try a button.
+4. Quit Zwift completely, then reopen ORQWA and connect the Click v2.
+
+See [BikeControl's Click v2 guide](https://bikecontrol.app/blog/zwift-click-v2-with-other-trainer-apps/)
+for more about this limitation and the unlock procedure.
+
+**To ride without Zwift**, use the right pod for both shifts: under **Devices**, press the
+pen (✎) beside the shifter's row, keep **+** assigned to **Shift up**, and assign **B** to
+**Shift down** for a press. The right pod does not need the Zwift unlock.
 
 The Zwift Play and the Zwift Ride are not supported.
 
