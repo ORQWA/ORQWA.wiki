@@ -61,8 +61,10 @@ readiness. The red bin beside a friend removes them from the group.
 The organizer can change two settings before starting. Both are on initially:
 
 - **Drafting** saves effort when you ride close behind another group rider.
-- **Keep together** gently helps riders catch the organizer and slows riders who get ahead.
-  Keep pedaling for the help to apply; it does not pedal for you.
+- **Keep together** gently helps riders catch the group and slows riders pulling ahead,
+  including the organizer. Near the group you can ride without help or braking. Keep
+  pedaling for it to apply; it does not pedal for you. Stopped or disconnected riders do
+  not hold the group back, and changes in help or braking are gradual.
 
 Everyone sees the same settings. Changing either clears readiness, so everyone confirms
 again; the downloaded activity stays ready. The settings lock when the countdown starts.
