@@ -17,6 +17,10 @@ Tick **Start as overlay** to ride with just your HUD on top of a video
 ([Overlay](https://github.com/ORQWA/ORQWA/wiki/Overlay)). Change the workout during the ride
 under **Settings → Workout**.
 
+Workouts use your **Workout HUD**, including on a course, in a group and in the overlay.
+Choose its figures separately from your ride HUD under
+[Rider settings → HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD).
+
 ## Structured workouts
 
 Five come built in: Recovery 30, Endurance 60, Sweet spot 3 × 10, Threshold 2 × 15 and

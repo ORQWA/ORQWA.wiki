@@ -1,6 +1,6 @@
 # Riders
 
-Each rider has their own profile, zones, HUD, rides, accounts and
+Each rider has their own profile, zones, ride and workout HUDs, rides, accounts and
 [devices](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#devices). Courses and
 workouts are shared by everyone.
 
@@ -32,7 +32,7 @@ unfolded card lists them all.
 | Chainring, cog | With a single cog: the teeth of your chainring and of the cog on the trainer |
 | Age, Sex | Optional inputs for [Calories](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD#calories) when using heart rate without power. Age increases each New Year; 0 clears it. No birthday is needed. Independent of the rider on the bike |
 | Calories | Fallback without power or usable heart rate: no estimate by default, or an explicitly assumed easy, moderate or hard effort for a rough estimate |
-| HUD | The figures on the ride screen, the default or your own (see [Ride HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD)) |
+| Ride HUD, Workout HUD | Separate figures for rides and workouts, also in group rides and the overlay (see [Ride HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD)); choose the layout to edit on the HUD tab |
 
 ## Zones
 

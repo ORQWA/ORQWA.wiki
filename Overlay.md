@@ -3,6 +3,9 @@
 The overlay shrinks ORQWA to just your HUD, small and on top of other windows, so you can watch
 a video or stream while you ride. The ride carries on and is saved as usual.
 
+It uses your [ride HUD or workout HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD)
+automatically, following the session you started, including group rides.
+
 ![The overlay: the HUD and the workout's targets on a see-through window](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/overlay/overlay.png)
 
 | To… | Do this |

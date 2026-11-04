@@ -1,7 +1,19 @@
 # Ride HUD
 
-The figures on the left of the ride screen are yours to choose, per rider. Edit them in
-**Rider settings → HUD**, or with **Settings → HUD** during a ride.
+Each rider has separate layouts for rides and workouts. In **Rider settings → HUD**, choose
+**Ride HUD** or **Workout HUD**, arrange your figures and press **Save**. You can switch between
+them while editing without losing either draft.
+
+ORQWA selects the layout automatically: a ride without a workout uses **Ride HUD**; a workout
+uses **Workout HUD**, including FTP tests and workouts on a course. This also applies to group
+rides: a shared workout uses your workout HUD, and a group course ride without one uses your
+ride HUD. The overlay follows the same choice.
+
+During a session, **Settings → HUD** shows which layout you are editing and saves changes
+immediately, leaving the other layout alone. When updating from a version with one HUD,
+both layouts start with your existing figures.
+
+![Choosing the workout HUD in rider settings](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/hud-layouts/workout-en.png)
 
 - **Drag** a figure into the HUD; a blue line shows where it lands. **+** adds it at the end.
 - **Drag** figures within the HUD to reorder them, or back to the list to remove them.
