@@ -36,14 +36,6 @@ cannot fit them all, scroll that column; the riding controls stay available belo
 **Time to go** assumes 75 % of your FTP at first and your average power once you have ridden a
 while.
 
-To see your average ascent speed, add **VAM** in **Rider settings → HUD**, or **Settings → HUD**
-during a ride. It divides **Climbed** by your riding time so far, excluding pauses. Flat and
-descending time count too; descending does not subtract climbing. It shows `--` before any
-riding time is recorded or in a workout without a course, and zero on a flat course. Your
-chosen figures also appear in the overlay.
-
-![VAM in the HUD editor](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/vam/hud-en.png)
-
 ## Calories
 
 Add **Calories** from the available figures in **Rider settings → HUD**, or **Settings → HUD**
