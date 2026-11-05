@@ -1,40 +1,30 @@
 # Overlay
 
-The overlay shrinks ORQWA to just your HUD, small and on top of other windows, so you can watch
-a video or stream while you ride. The ride carries on and is saved as usual.
+Use the overlay to keep your ride figures above another window while you watch a video
+or use another app. Your ride and recording continue.
 
-It uses your [ride HUD or workout HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD)
-automatically, following the session you started, including group rides.
+## On a computer
 
-![The overlay: the HUD and the workout's targets on a see-through window](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/overlay/overlay.png)
-
-| To… | Do this |
+| To | Do this |
 |---|---|
-| Open it | **Overlay** button or **O** during a ride, or **Start as overlay** on the Workouts tab |
-| Go back | **Full view**, or **O** / **Esc** |
-| Pause | **Pause**, or **P** / space |
+| Open it | Press **Overlay** or **O** during a ride, or choose **Start as overlay** for a workout |
+| Return to the ride screen | Press **Full view** or **O** |
+| Pause or resume | Press **Pause**, **P** or space |
 | Move it | Drag the top bar |
-| Resize it | **A+** / **A−**, **+** / **−**, or drag the bottom-right corner |
+| Resize it | Press **A+** / **A−**, use **+** / **−**, or drag the bottom-right corner |
 
-It reopens where and as large as you left it, for each rider. Clicks beside the HUD go to the
-window below. The [moments of the ride](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#moments),
-such as a climb topped, show for a few seconds in the top bar.
+The overlay uses your [ride or workout HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD)
+and remembers its size and position for each rider.
 
-**Limits:** it stays on top of normal windows, but not of full-screen apps — use a maximised
-browser window rather than full-screen video. The 3D world is paused while the overlay shows.
-On Wayland (Linux), staying on top depends on the compositor.
+![The overlay](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/overlay/overlay.png)
+
+Keep the other app in a normal or maximised window; the overlay does not cover full-screen
+apps. On Linux Wayland, keeping it on top depends on your desktop's window manager.
 
 ## On Android
 
-On an Android tablet the overlay is **picture-in-picture**: ORQWA becomes a small window of your
-figures on top of other apps, as a video app does. Android looks after that window:
+Press **Overlay** during a ride to open your figures in a small **picture-in-picture** window.
+Drag it to move it, or pinch or drag its edge to resize it. Tap it and use Android's
+full-screen button to return to ORQWA.
 
-| To… | Do this |
-|---|---|
-| Open it | **Overlay** button during a ride |
-| Go back | Tap the window, then Android's full-screen button |
-| Move it | Drag it |
-| Resize it | Pinch it, or drag its edge |
-
-There is no top bar: Android keeps taps on the window for its own buttons. Pause from the full
-view.
+Pause from the full ride screen.

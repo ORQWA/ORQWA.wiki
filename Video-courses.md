@@ -1,53 +1,46 @@
 # Video courses
 
-Ride along a real video that plays as fast as you ride: climb slowly and it slows down, sprint
-and it speeds up.
+Ride along a real video that plays at your speed: slow down on a climb and the video slows
+with you.
 
-![Riding along a route video with the current HUD](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/readme/video-course.jpg)
+![Riding a video course](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/readme/video-course.jpg)
 <sub>“Le petit Menglonnais” by Fred Van Gestel, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
 
 ## What you can import
 
-Use **Import** on the Courses tab:
+Press **Import** on **Courses**:
 
-| You have | Choose | Notes |
+| You have | Choose | Keep together |
 |---|---|---|
-| A GoPro video with GPS | the video (`.mp4`, `.mov`) | The route comes from the video's GPS |
-| An Incyclist route video | the `.xml` file | Keep the video, `.gpx` and `.xml` together |
-| A Tacx Real Life Video | the `.rlv` file | Video only: no 3D world or map position |
-| Any other video | — | Add it to a GPX course, see below |
+| GoPro video with GPS | The `.mp4` or `.mov` video | — |
+| Incyclist route video | The `.xml` file | Video, `.gpx` and `.xml` |
+| Tacx Real Life Video | The `.rlv` file | Its video files |
+| Another video | Add it to a GPX course as below | — |
 
-The course is marked **Video** on its card.
+Tacx RLV courses play along the video only. Other courses with a route can also be ridden in 3D.
 
 ## Add a video to a GPX course
 
-1. Import the GPX route of the ride in the video.
-2. Open the course, press the pencil beside its name, then **Add video…**.
-3. In **Align video with route**, set the moment in the video for the route's **start** and
-   **end**, checking the frame shown.
-4. Where the footage stops or changes speed (a traffic light, a steep climb), **Add point** and
-   align it the same way.
-5. **Save**.
+1. [Import the GPX route](https://github.com/ORQWA/ORQWA/wiki/Courses#import-a-course).
+2. Open the course, press the pencil beside its name and choose **Add video…**.
+3. In **Align video with route**, choose the video times that match the route's **start**
+   and **end**. Check the frame shown for each.
+4. Use **Add point** where the footage stops or changes speed, such as at a traffic light,
+   and match that point to the route.
+5. Press **Save**.
 
-![Edit course: the name, and the video to ride along](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/course-edit.png)
+![Adding a video to a course](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/course-edit.png)
 
-**Align video…** changes the points later; **Remove video** turns it back into a 3D course.
+Use **Align video…** to adjust it later. **Remove video** keeps the GPX course for 3D riding.
 
 ## Riding
 
-Press **Ride** and choose **along the video** or **in 3D**. The video's own **sound** plays at
-your speed without changing pitch; switch it off under **Sound** in the ride options.
-Riding **in 3D** uses [wind and bicycle sound](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#wind-and-bicycle-sound)
-instead, with separate volume sliders.
+Choose **along the video** or **in 3D**, then press **Ride**. Adjust the video's **Sound** in
+the ride options. For 3D riding, use the separate wind and bicycle volume controls.
 
-Use 1080p video for best performance; larger videos may not keep up on a slower computer.
-Check one with `orqwa-cli video` (see the
-[command-line tool](https://github.com/ORQWA/ORQWA/wiki/Command-line-tool#check-a-video)).
+If playback struggles, try a 1080p video.
 
 ## Keep the video beside the course
 
-The video is stored beside the course in the library. To move it to another computer,
-copy the `.oqc` and the video into the same folder.
-
-Route videos belong to whoever filmed them, often for personal use only. Share them only where
-their licence allows.
+To move or share the course, keep its `.oqc` file and video together in the same folder.
+Share videos only when their licence allows it.

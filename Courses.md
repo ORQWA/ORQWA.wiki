@@ -1,83 +1,62 @@
 # Courses
 
-For a 3D course, the `.oqc` file contains all route, terrain and map data needed to ride
-**fully offline** on any device. Share or sync this file; no further downloads are needed.
-
-For a video course, copy its video file too.
+Open **Courses** to choose a route or import your own. A prepared 3D course works offline.
+For rides along a real video, see [Video courses](https://github.com/ORQWA/ORQWA/wiki/Video-courses).
 
 ## The sample course
 
-Your library starts with one course, **Twann – Chasseral**: 20.4 km and 1,190 m of climbing
-from Twann on Lake Biel up to the Chasseral in the Swiss Jura. It comes with ORQWA, ready to
-ride offline, so you can try a ride before importing your own routes.
-
-Rename or delete it on its course page.
+**Twann – Chasseral** comes with ORQWA: 20.4 km with 1,190 m of climbing in the Swiss Jura.
+Open its card and press **Ride** to try it without importing anything.
 
 ## Import a course
 
-1. On the **Courses** tab, press **Import**, ideally online
-   ([why](https://github.com/ORQWA/ORQWA/wiki/Getting-started#when-orqwa-needs-the-internet)).
-2. Choose a GPX file, or a `.oqc` file someone sent you.
-3. Name the course. ORQWA downloads terrain and map data and adds it to your library.
+1. Connect to the internet, then press **Import** on **Courses**.
+2. Choose a GPX route, or a `.oqc` course file someone sent you.
+3. Name the course and wait for preparation to finish.
 
-Preparation can take several minutes for a long course; the page shows progress.
-**Cancel** stops an import. Importing again later resumes where it stopped.
-
-For videos, see [Video courses](https://github.com/ORQWA/ORQWA/wiki/Video-courses).
-
-Choose **Season** beside **Weather** and **Time of day** in a 3D course's ride options.
-You can change it during the ride too; the selection is remembered on this computer.
-
-For cameras, sound and ride controls, see
-[Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#during-a-ride).
+A long course can take several minutes. **Cancel** stops preparation; importing the same
+course again resumes it. A `.oqc` already contains the data needed to ride offline.
 
 ## Find a course
 
-The row beside **Your courses** helps in a large library:
+Use the controls beside **Your courses**:
 
-- **Search** by course name or country.
-- **Filters** opens a panel of chips for type (3D or video), terrain, length and country;
-  country chips appear once your courses span two or more. Chips of one kind add up,
-  different kinds narrow down. The chips that are on are listed under the row, and the button
-  is highlighted: click a listed chip to turn it off. **Clear filters** turns them all off.
-  Click outside the panel to close it.
-- **Sort** by name, length, climbing, estimated time, date added or last ridden. The arrow
-  reverses the order.
-- **Group** by type, terrain, length or country.
+- **Search** by name or country.
+- **Filters** narrows the list by type, terrain, length or country. Select a filter to turn
+  it on or off. **Clear filters** shows all courses again.
+- **Sort** orders courses by name, length, climbing, estimated time, date added or last
+  ridden. The arrow reverses the order.
+- **Group** puts similar courses together.
 
-![The filters panel open with Mountainous on](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/courses-filters.png)
+![Filtering the course library](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/courses-filters.png)
 
-| Terrain | Climbing per km |
-|---|---|
-| Flat | under 5 m |
-| Rolling | 5–10 m |
-| Hilly | 10–20 m |
-| Mountainous | 20 m and more |
+Each card shows a map, distance, climbing and estimated riding time. Open it to see the
+route and climbs, then choose your camera, difficulty, season, weather and time of day.
+Press **Ride** when the course is ready.
 
-Each card shows the route on a map, its length, climbing, estimated time at 75 % of your FTP
-and the countries it passes (hover for their names).
+Under **Race against**, choose your best ride, a pacer or a recorded activity. See
+[Ghosts and pacers](https://github.com/ORQWA/ORQWA/wiki/Ghosts-and-pacers) for the choices.
+
+The pencil beside the course name renames it or adds a video. The bin deletes the course;
+your recorded rides are kept.
 
 ## Share a course
 
-Course files are ordinary files: send them by mail, cloud or USB stick. The recipient opens the
-`.oqc` with **Import**. You can also copy files straight into the library folder:
+Send the course's `.oqc` file by email, cloud storage or USB. The recipient opens it with
+**Courses → Import**. For a video course, send the video too and keep both files together.
 
-| System | Library folder |
+Find the files in your data folder's `courses` folder:
+
+| System | Course folder |
 |---|---|
 | macOS | `~/Library/Application Support/ORQWA/courses` |
 | Windows | `%APPDATA%\ORQWA\courses` |
 | Linux | `~/.local/share/orqwa/courses` |
+| Android | `Android/media/org.orqwa.bike/ORQWA/courses` |
 
-When you open a course after downloading [map detail](https://github.com/ORQWA/ORQWA/wiki/Settings#map-detail),
-the detail is saved in the `.oqc` file. Share or sync that prepared file: it already includes
-the downloaded detail, so another device can ride offline without downloading the Geofabrik
-region again. Send the `.oqc`, rather than just the original GPX, to include that detail.
+If you downloaded [map detail](https://github.com/ORQWA/ORQWA/wiki/Settings#map-detail),
+open the course before sending it to include that detail. Use the same ORQWA version on
+both devices. Keep the course's map and terrain credits when sharing.
 
-Keep a video course and its video file together in the same folder.
-
-To keep the library up to date on your own computers, see
+To keep your own devices up to date, see
 [Syncing between devices](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices).
-
-Courses carry their map credits (© OpenFreeMap © OpenMapTiles, data © OpenStreetMap
-contributors; terrain by Mapterhorn and AWS Terrain Tiles); keep them when sharing. A course
-saved by a newer ORQWA may not open in an older one.
