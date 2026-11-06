@@ -1,7 +1,6 @@
 - [Home](https://github.com/ORQWA/ORQWA/wiki/Home)
 - [Getting started](https://github.com/ORQWA/ORQWA/wiki/Getting-started)
 - [Courses](https://github.com/ORQWA/ORQWA/wiki/Courses)
-- [Continue a course](https://github.com/ORQWA/ORQWA/wiki/Courses#continue-another-day)
 - [Devices and controls](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding)
 - [Workouts](https://github.com/ORQWA/ORQWA/wiki/Workouts)
 - [Group rides](https://github.com/ORQWA/ORQWA/wiki/Group-rides)

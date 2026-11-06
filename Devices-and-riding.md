@@ -113,10 +113,9 @@ continue. In **Settings**, you can also change the camera, difficulty, weather, 
 workout or [HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD).
 
 Use **Profile** to change rider settings during a ride. Use **Devices → Reconnect devices**
-to look for a missing trainer or sensor. **Finish & save** opens the summary. On an unfinished
-solo 3D or video course, it first asks whether to
-[remember your position](https://github.com/ORQWA/ORQWA/wiki/Courses#continue-another-day),
-over the paused ride;
+to look for a missing trainer or sensor. **Finish & save** opens your summary. If you stop a
+solo course early, it first asks whether you'd like to
+[continue another day](https://github.com/ORQWA/ORQWA/wiki/Courses#continue-another-day).
 **Abort without saving** discards the ride.
 
 **Trainer difficulty** controls how much of a climb you feel through the trainer. It starts

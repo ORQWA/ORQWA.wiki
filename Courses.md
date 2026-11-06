@@ -44,30 +44,27 @@ your recorded rides are kept.
 
 ## Continue another day
 
-You can ride a solo 3D or video course in several sessions:
+Save your place in a solo 3D or video course and ride the rest another day:
 
 1. During the ride, open **Settings** and press **Finish & save** before the finish.
-2. In **Remember where you stopped?**, choose **Save point**. The question opens over the
-   paused course, before your ride summary. **Not now** or closing keeps any earlier point.
+2. When asked **Continue another day?**, choose **Yes** to save your place.
 3. Next time, open the course marked **In progress** and press **Continue ride**.
 
-Use **Filters → Progress → In progress** to find your saved courses. This works for 3D and
-video courses and combines with search and the other filters.
+**No** or closing the question keeps any earlier saved place. Find saved courses with
+**Filters → Progress → In progress**.
 
-The course page shows your saved distance, the distance remaining and your position on the
-elevation profile. **From start** begins at the start without removing your saved point.
-**Reset progress** removes the point and its badge; your activities and FIT files are kept.
+The map and elevation profile show where you'll pick up. **From start** keeps your saved
+place; **Reset progress** removes it without deleting your activities.
 
 ![Continuing a course](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/continuation/course-detail-en.png)
 
-Each session starts stationary with its own time, distance and training figures and saves a
-separate activity. Video playback and a chosen ghost begin at the saved course position.
-A continued ride cannot set a whole-course speed record or time a climb started before your
-entry; later climbs ridden in full and your power efforts still count.
+Each session is a separate activity, with your video and ghost starting at the same place.
+Only climbs and routes ridden from their start count towards time records; power efforts
+still count.
 
-Saving the course finish removes its point. Pausing or stopping pedalling does not save one;
-simulated rides, workouts, group rides and discarded activities do not create one. Points
-belong to your rider, and a changed route may require starting again.
+Your place stays saved until you finish the course or reset it. Pauses, group rides,
+workouts and discarded or simulated rides leave it unchanged. If the route changes,
+you may need to start again.
 
 ## Share a course
 
