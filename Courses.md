@@ -22,8 +22,10 @@ course again resumes it. A `.oqc` already contains the data needed to ride offli
 Use the controls beside **Your courses**:
 
 - **Search** by name or country.
-- **Filters** narrows the list by type, terrain, length or country. Select a filter to turn
-  it on or off. **Clear filters** shows all courses again.
+- **Filters** narrows the list by progress, type, terrain, length or country. Choose
+  **Progress → In progress** to show only courses with a saved position for your rider.
+  Select a filter to turn it on or off. Its chip below the toolbar removes it too;
+  **Clear filters** shows all courses again without deleting your saved positions.
 - **Sort** orders courses by name, length, climbing, estimated time, date added or last
   ridden. The arrow reverses the order.
 - **Group** puts similar courses together.
@@ -48,6 +50,9 @@ You can ride a solo 3D or video course in several sessions:
 2. In **Remember where you stopped?**, choose **Save point**. The question opens over the
    paused course, before your ride summary. **Not now** or closing keeps any earlier point.
 3. Next time, open the course marked **In progress** and press **Continue ride**.
+
+Use **Filters → Progress → In progress** to find your saved courses. This works for 3D and
+video courses and combines with search and the other filters.
 
 The course page shows your saved distance, the distance remaining and your position on the
 elevation profile. **From start** begins at the start without removing your saved point.
