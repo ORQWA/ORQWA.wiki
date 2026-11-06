@@ -40,6 +40,11 @@ the ride options. For 3D riding, use the separate wind and bicycle volume contro
 
 If playback struggles, try a 1080p video.
 
+To split a solo video course across days, choose **Save point** when finishing early, then
+**Continue ride** on the course page next time. The video starts at your saved position and
+today's activity starts from zero. See
+[Continue another day](https://github.com/ORQWA/ORQWA/wiki/Courses#continue-another-day).
+
 ## Keep the video beside the course
 
 To move or share the course, keep its `.oqc` file and video together in the same folder.

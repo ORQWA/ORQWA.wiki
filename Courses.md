@@ -40,6 +40,30 @@ Under **Race against**, choose your best ride, a pacer or a recorded activity. S
 The pencil beside the course name renames it or adds a video. The bin deletes the course;
 your recorded rides are kept.
 
+## Continue another day
+
+You can ride a solo 3D or video course in several sessions:
+
+1. During the ride, open **Settings** and press **Finish & save** before the finish.
+2. In **Remember where you stopped?**, choose **Save point**. The question opens over the
+   paused course, before your ride summary. **Not now** or closing keeps any earlier point.
+3. Next time, open the course marked **In progress** and press **Continue ride**.
+
+The course page shows your saved distance, the distance remaining and your position on the
+elevation profile. **From start** begins at the start without removing your saved point.
+**Reset progress** removes the point and its badge; your activities and FIT files are kept.
+
+![Continuing a course](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/continuation/course-detail-en.png)
+
+Each session starts stationary with its own time, distance and training figures and saves a
+separate activity. Video playback and a chosen ghost begin at the saved course position.
+A continued ride cannot set a whole-course speed record or time a climb started before your
+entry; later climbs ridden in full and your power efforts still count.
+
+Saving the course finish removes its point. Pausing or stopping pedalling does not save one;
+simulated rides, workouts, group rides and discarded activities do not create one. Points
+belong to your rider, and a changed route may require starting again.
+
 ## Share a course
 
 Send the course's `.oqc` file by email, cloud storage or USB. The recipient opens it with

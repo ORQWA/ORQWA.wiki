@@ -46,7 +46,7 @@ Sync the whole data folder, or choose these parts:
 
 | Folder or file | Contains |
 |---|---|
-| `profiles/` | Riders, settings, devices, ride history and connected accounts |
+| `profiles/` | Riders, settings, devices, ride history, course continuation points and connected accounts |
 | `courses/` | Courses and their videos |
 | `workouts/` | Imported workouts |
 | `settings.toml` | Shared preferences |
