@@ -13,7 +13,7 @@ ORQWA version. After an update, exchange fresh invitation and reply codes.
    **Add**. If the one-minute reply expires, ask for a **New reply**.
 4. Under **What are we riding?**, choose a course, a structured workout, or both. Check the
    previews and press **Share with the group**.
-5. Wait for everyone to prepare the ride, connect a trainer and press **I'm ready**.
+5. Wait for everyone to prepare the ride, connect a trainer and press **Mark ready**.
    When every row says **Ready**, press **Start group ride** for the five-second countdown.
 
 ![Inviting friends](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/invite-en.png)
@@ -49,10 +49,14 @@ or climb speed records.
    they add it. If the timer expires, press **New reply** and send that instead.
 3. Wait for the shared course and workout to download and prepare. Progress appears beside
    your name. A course already in your library is reused automatically.
-4. Press **Connect your trainer** if needed, then **I'm ready** beside your name.
+4. Press **Connect your trainer** if needed, then **Mark ready** beside your name
+   (**Bereit melden** in German). A blue highlight and **Please mark ready** under your name
+   point out this step once your ride is prepared and your trainer connected.
 5. Stay ready for the organizer's countdown. Press **Ready** again if you need more time.
 
 ![Sending your reply](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/joining-en.png)
+
+![Mark yourself ready beside your name](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/readiness-en.png)
 
 Received courses and workouts stay in your library for later. If a download fails, choose
 **Retry download**. If the organizer's own selection fails, they select it again.
