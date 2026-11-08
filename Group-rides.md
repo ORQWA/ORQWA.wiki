@@ -133,7 +133,7 @@ The organizer opens **Group Rides** during the ride to control the workout for e
 - **Next step for everyone** skips to the next part for the group, including while the
   workout is paused. The organizer's normal skip-step key or shifter action does the same.
 
-![Shared workout controls](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/workout-timing-en.png)
+![Shared workout and end course controls](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/workout-timing-en.png)
 
 Workout targets still use your own FTP and intensity. Press **I** / **L** for 5 % more or less
 intensity, or use your shifter controls; these changes affect only you. While you are in the
@@ -185,6 +185,22 @@ reconnects with the microphone as it was. The new organizer asks for the next fa
 If the old organizer's ORQWA is still open when their connection returns, they rejoin as a
 rider. Without a fallback, ORQWA reconnects to the organizer for up to five minutes while the
 organizer's ORQWA stays open; otherwise the group ends and your own ride continues.
+
+### End a course and ride again
+
+The organizer can press **End course for everyone** under **Ride organizer**, in the lobby
+during countdown or in the **Group Rides** window during a ride. Everyone returns to the
+**Group Rides** lobby, and each rider's recorded effort is saved in **History**. Ending a
+countdown before anyone rides creates no recording.
+
+The group also returns to the lobby when the organizer finishes their course or workout,
+or uses **Finish & save**. A workout on a course still lets you ride on to the course's finish.
+Finishing your own ride as a participant does not end your friends' rides.
+
+Everyone stays connected, including voice chat with each microphone as it was. The organizer
+chooses and shares another course, workout or both. Everyone presses **I'm ready** again,
+then the organizer starts a fresh countdown. You can ride the same activity again too;
+new invitations, replies and a new lobby are unnecessary.
 
 ### See and leave your group
 
