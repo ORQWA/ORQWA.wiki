@@ -11,5 +11,4 @@ see-through orange rider, and a panel shows how many seconds you are ahead or be
 | Pacer at W/kg… | a rider holding that W/kg at *your* weight |
 | A recorded activity… | a GPX (with times) or FIT file, e.g. a friend's ride |
 
-Pacers have your weight and bike, so a 250 W pacer is exactly as fast as you holding 250 W.
-Recorded activities are matched onto the course; detours off it are skipped.
+Pacers use your rider and bike weights.

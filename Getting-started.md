@@ -2,181 +2,147 @@
 
 ## Install
 
-Download ORQWA for your system from the
-[Releases page](https://github.com/ORQWA/ORQWA/releases). No GitHub account is needed.
-Open the installer, or unpack the archive if you choose a portable version.
-In the filenames below, `<version>` is the release number.
+Download ORQWA from the [Releases page](https://github.com/ORQWA/ORQWA/releases).
+No GitHub account is needed. Choose the file for your device; `<version>` is the release number.
 
-| System | Download | Keep together |
-|---|---|---|
-| macOS (Apple silicon) | `ORQWA-<version>-macos-arm64.zip` | — |
-| Windows | `ORQWA-<version>-windows-x86_64.msi` (installer) or `ORQWA-<version>-windows-x86_64.zip` | `ORQWA.exe` and `orqwa_gd.dll`, if you use the zip |
-| Linux (x86_64, arm64) | `ORQWA-<version>-linux-<arch>.tar.gz` | `ORQWA.<arch>` and `liborqwa_gd.so` |
-| Android tablets (64-bit, Android 10 or newer) | `ORQWA-<version>-android-arm64.apk` | — |
+| Device | Download and open |
+|---|---|
+| macOS with Apple silicon | `ORQWA-<version>-macos-arm64.zip`; unzip it and open ORQWA |
+| Windows | `ORQWA-<version>-windows-x86_64.msi`; install it, then open ORQWA from the Start menu |
+| Linux (x86_64 or arm64) | `ORQWA-<version>-linux-<arch>.tar.gz`; extract it and open `ORQWA.<arch>` |
+| Android tablet | `ORQWA-<version>-android-arm64.apk`; open it on the tablet |
 
-On **Windows**, use the `.msi` installer and allow it to make changes, then open ORQWA from
-the Start menu. Uninstall under **Settings → Apps → Installed apps**.
-Installing, updating or uninstalling keeps your riders, rides and settings.
+On Linux, keep `ORQWA.<arch>` and `liborqwa_gd.so` together. Linux requires glibc 2.35 or newer,
+such as Ubuntu 22.04+ or Debian 12+. Android requires a 64-bit tablet with Android 10 or newer.
 
-Linux builds need glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+, Fedora 36+).
-
-### On an Android tablet
-
-Download `ORQWA-<version>-android-arm64.apk` from the
-[Releases page](https://github.com/ORQWA/ORQWA/releases) on the tablet and open it.
-ORQWA is not in the Play Store. Phones are untested; Android starts with Low graphics.
-
-- **Installing:** Android asks you to allow your browser (or file manager) to
-  **install unknown apps**; allow it, go back and tap **Install**. Google Play Protect may warn
-  about an app it does not know: tap **More details → Install anyway**. With Android's
-  **Advanced Protection** on, no app may install apps, the browser included, and it allows no
-  exception. To install, turn it off under Android's **Security & privacy** settings and
-  back on afterwards, or use `adb install -r` followed by the downloaded APK's path.
-  On a managed tablet, ask its administrator if installation is blocked.
-- **Bluetooth:** at the first start ORQWA asks for **Nearby devices**, to find and connect your
-  trainer and sensors. Before Android 12, Android calls that permission **Location**; ORQWA
-  never reads your location.
-- **Photos and videos:** from Android 16, ORQWA needs it for course videos a sync app put in its
-  folder. Tap **Allow videos** on the course page when it appears, then choose **Allow all**.
-- **Updating:** ORQWA tells you when a newer version is out, and **Update now** installs it
-  ([Settings → About](https://github.com/ORQWA/ORQWA/wiki/Settings#updates)).
-  You can also open a newer `.apk` to update manually and keep your rides.
-- **Uninstalling removes your rides, riders and courses with the app**, as Android deletes an
-  app's own storage. Export the rides you want to keep from the
-  [history](https://github.com/ORQWA/ORQWA/wiki/Ride-history) first. If you
-  [sync ORQWA's data](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices#android-tablets),
-  stop syncing its folder first.
+The Windows portable `.zip` also works: extract it and keep `ORQWA.exe` and `orqwa_gd.dll`
+together. Installing, updating or uninstalling the Windows app keeps your rider data.
 
 ### Opening it the first time
 
-ORQWA's macOS and Windows downloads are not signed by a publisher Apple or Microsoft knows, so
-both warn the first time you open a newly downloaded copy, again after each update:
+macOS and Windows may block the download when you open it, including after an update:
 
-- **macOS:** it says Apple could not verify ORQWA and does not open it. Click **Done**, open
-  **System Settings → Privacy & Security** and, under **Security** where it says ORQWA was
-  blocked, click **Open Anyway**; confirm with your password or Touch ID, then **Open Anyway**
-  once more.
-- **Windows:** "Windows protected your PC" appears, for the installer as well as for
-  `ORQWA.exe` from the zip: click **More info**, then **Run anyway**.
-  With **Smart App Control** on (Windows Security → App & browser control), Windows blocks
-  ORQWA without that choice; it then runs only with Smart App Control turned off.
+- **macOS:** close the warning with **Done**. Open **System Settings → Privacy & Security**,
+  find the message about ORQWA under **Security**, and choose **Open Anyway**. Confirm with
+  your password or Touch ID, then choose **Open Anyway** again.
+- **Windows:** on “Windows protected your PC”, choose **More info → Run anyway**.
+  If Smart App Control blocks it without that option, ORQWA can only run with Smart App
+  Control turned off under **Windows Security → App & browser control**.
+
+### On an Android tablet
+
+When opening the download, allow your browser or file manager to **install unknown apps**,
+then return and choose **Install**. If Play Protect warns, choose **More details → Install
+anyway**. On a managed tablet, ask the administrator if installation is blocked.
+
+If **Advanced Protection** blocks installation, turn it off under Android's **Security &
+privacy** settings, install ORQWA, then turn it back on.
+
+Allow these permissions when asked:
+
+- **Nearby devices** to connect trainers and sensors. Before Android 12 this is called
+  **Location**; ORQWA does not read your location.
+- **Photos and videos** for synced course videos on Android 16 or newer: press
+  **Allow videos** on the course page and choose **Allow all**.
+
+Open a newer `.apk` to update manually, or use
+[Update now](https://github.com/ORQWA/ORQWA/wiki/Settings#updates) in ORQWA.
+Before uninstalling on Android, export rides you want to keep and stop any data syncing:
+uninstalling deletes ORQWA's data on the tablet.
 
 ## Your first ride
 
-1. Turn on Bluetooth. Wake the trainer by pedaling and close other apps connected to it.
+1. Turn on Bluetooth. Wake your trainer by pedaling and close other apps connected to it.
 2. Open **Devices**, press **Search** beside the trainer and wait for **Connected**.
-   Connect any sensors or shifter the same way.
-3. On **Profile**, press the pencil to set your rider's weight, FTP and maximum heart rate.
+   Connect your heart-rate strap or shifter the same way, if you use one.
+3. Open **Profile** and press the pencil. Enter your weight, FTP and maximum heart rate.
    Under **Drivetrain**, choose **Cassette: shift on the bike** or **Single cog: virtual gears**
-   to match your bike and trainer.
-4. Open **Courses → Twann – Chasseral** and press **Ride**. The sample course works offline.
-   Initial preparation may take a little time.
-5. Pedal to ride. Press **P** or space to pause and **S** for ride settings.
-6. Choose **Finish & save**, then **Done** on the summary to keep the ride.
-   Find it later on **History**.
+   to match your setup.
+4. Open **Courses → Twann – Chasseral**. Wait until it is ready, then press **Ride**.
+5. Pedal to ride. Press **P** or space to pause; **S** opens ride settings.
+6. Choose **Finish & save**, then **Done** on the summary. Find the saved ride on **History**.
 
-For a ride without hardware, enable **Fake trainer** under Devices.
-See [Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding)
-for shifting, controls and connection troubleshooting.
-
-## When ORQWA needs the internet
-
-Solo riding never does. Courses, workouts, devices (Bluetooth), history and analysis all work
-offline, and your library starts with a
-[sample course](https://github.com/ORQWA/ORQWA/wiki/Courses#the-sample-course)
-to ride before you import anything. ORQWA goes online only for:
-
-| When | Why | Offline |
-|---|---|---|
-| Importing a GPX route or a video with GPS | Downloads the area's map (OpenFreeMap) and terrain (Mapterhorn, AWS Terrain Tiles); a course file then keeps them | It still imports, but rougher: the track is not put onto the roads and keeps the GPX's own heights. Areas imported before come from the cache |
-| A course card's map and countries | Downloads map tiles of the land around the route | Filled in by itself the next time ORQWA is online |
-| Riding a video course in 3D for the first time | Its file holds only the route's data, not the world around it | Ride it along the video |
-| Connecting to and uploading to intervals.icu or Strava | They are online services | Upload later from the history |
-| Opening the Workouts tab with an intervals.icu account | Reads the workouts planned for today on your calendar | The section says so; the library's workouts stay |
-| Adding or updating a region under [Settings → Courses](https://github.com/ORQWA/ORQWA/wiki/Settings#map-detail), if you turned map detail on | Downloads the region from Geofabrik | Courses are prepared without its road surfaces |
-| Starting ORQWA, unless turned off under [Settings → About](https://github.com/ORQWA/ORQWA/wiki/Settings#updates) | Asks GitHub whether a newer version is out; on Windows and Android, **Update now** downloads its installer | ORQWA starts as always and asks again next time |
-| Running the CLI's `net-check`, `net-ping` or `ride-together` | Asks public address lookup services (STUN) which internet address they see for you; connection checks and group rides also connect directly to the people you exchange codes with, and `--voice` sends speech over those connections | `--no-stun` skips the lookup; on one home network use `--lan --no-stun`, for a trial on one computer `--loopback` |
-| Confirming **Create ride**, or pressing **Join** with an invitation, under **Group Rides** | Asks the same STUN services, or the ones you entered under **More connection options**, which internet address they see for you, connects directly to the other riders, and downloads the chosen course and workout from the organizer; voice chat uses the same connections | The organizer chooses **Same home Wi-Fi**, or turns off **Find my internet address automatically** under **More connection options**, to skip the lookup for everyone who joins. **Leave group** ends all group connections |
-
-Importing a `.oqc` course file or a workout file needs no internet. Map and terrain requests
-reveal only the area of the route; ORQWA has no account, server or tracking of its own.
-
-These are all the servers ORQWA contacts, e.g. to allow them in a firewall:
-
-| Server | For |
-|---|---|
-| `tiles.openfreemap.org` | Map (roads, buildings, water, land use) |
-| `tiles.mapterhorn.com` | Terrain heights |
-| `s3.amazonaws.com` | Terrain heights where Mapterhorn has none (AWS Terrain Tiles) |
-| `intervals.icu` | Uploads and today's planned workouts, once connected |
-| `www.strava.com` | Uploads, once connected; logging in opens it in your browser |
-| `download.geofabrik.de` | Map detail: the regions you add under Settings → Courses |
-| `api.github.com` | Whether a newer version of ORQWA is out |
-| `github.com`, `release-assets.githubusercontent.com` | The new version's installer, when you choose **Update now** (Windows, Android); **How to check** in Group Rides opens this guide in your browser |
-| `stun.l.google.com:19302`, `stun.cloudflare.com:3478` (UDP) | Looking up your internet address when you create or join a group ride, or run the CLI's networking commands; repeated every 15 seconds while a new ride waits for its first friend. A ride the organizer created with **Same home Wi-Fi**, or with **Find my internet address automatically** off under **More connection options**, skips it, and **STUN servers** there replaces these with servers you choose; in the CLI, `--no-stun` skips it and `--stun` uses servers you choose |
-| Other riders' addresses, from the codes you exchange (UDP, ports 1024–65535) | Group rides, their voice chat and the CLI's connection checks, made directly without any server in between. Everyone's firewall must allow this UDP traffic |
-
-While you log in to Strava, ORQWA briefly listens on `127.0.0.1` (your own computer only) for the
-browser to hand back the login.
-
-The [remote](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#remote),
-once you turn it on, listens on your local network at port **8571** (or the port you chose)
-for your phone or tablet. It contacts no server; allow incoming connections to ORQWA on that
-port if your firewall asks.
+To try ORQWA without hardware, enable **Fake trainer** under **Devices**.
+See [Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding) for controls
+and help with connections.
 
 ## The start page
 
-ORQWA opens on six tabs:
-
-| Tab | What it is for |
+| Tab | Use it to |
 |---|---|
-| **Courses** | Your course library: import, find and [ride courses](https://github.com/ORQWA/ORQWA/wiki/Courses) |
-| **Workouts** | Hold a power or heart rate, structured workouts, [FTP tests](https://github.com/ORQWA/ORQWA/wiki/Workouts) |
-| **History** | Your [past rides](https://github.com/ORQWA/ORQWA/wiki/Ride-history) |
-| **Analysis** | Your [power and fitness](https://github.com/ORQWA/ORQWA/wiki/Analysis) across rides |
-| **Profile** | [Riders](https://github.com/ORQWA/ORQWA/wiki/Riders), their zones, [HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD) and accounts |
-| **Devices** | [Trainer, power meter, cadence, heart-rate strap, Di2 or Zwift Click (original or v2)](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding) |
+| **Courses** | Choose or import a route or video |
+| **Workouts** | Start a workout or FTP test |
+| **Group Rides** | Invite friends or join their ride |
+| **History** | Review, export or upload a ride |
+| **Analysis** | Follow your power and training over time |
+| **Profile** | Choose a rider and change their settings, zones, accounts or HUD |
+| **Devices** | Connect your trainer, sensors, shifter or phone remote |
 
-The cog at the top right opens the [settings](https://github.com/ORQWA/ORQWA/wiki/Settings): graphics and full screen for
-this computer, and About, with ORQWA's version and licences.
-
-You can also go through ORQWA with the keyboard: the arrow keys move between the tabs, the
-courses and the buttons, Enter presses, and Escape goes back, from a course to the gallery or
-from a ride's summary to the start page; in full screen, the first Escape returns to a window.
-A blue ring shows where you are. The
-[remote](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#remote)'s pad on
-a phone or tablet does the same, its Back staying in full screen, so you can start a ride from
-the bike.
-
-![A course reached with the keyboard or the remote](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/courses-focus.png)
+The cog at the top right opens [App settings](https://github.com/ORQWA/ORQWA/wiki/Settings).
+Use the arrow keys and **Enter** to navigate, or use the
+[phone remote](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#remote).
+**Esc** goes back; in full screen, it first returns to a window.
 
 ![The Courses tab](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/courses.png)
 
 ## A course page
 
-Click a course card to open its page: the route, elevation profile with its climbs, your best
-times, the ride options (camera, difficulty, time of day, weather) and who to
-[race](https://github.com/ORQWA/ORQWA/wiki/Ghosts-and-pacers). Press **Ride** to go.
+Open a course card to see its map, climbs, estimated time and your best times. Choose your
+ride options, then press **Ride** when preparation finishes. If it fails, the page shows an
+error above the button.
 
-Wait for the spinner to stop before pressing **Ride**. If the course cannot open, its error
-appears above the button.
-Enable [Keep courses ready to ride](https://github.com/ORQWA/ORQWA/wiki/Settings#courses)
-to start repeat rides faster.
-
-**Time at 75 % FTP** estimates how long the course takes you at a steady endurance pace.
-
-The pencil beside the name renames the course or adds a video; the bin deletes it (your rides
-on it are kept).
+The pencil beside the name renames the course or adds a video. The bin deletes it; your
+recorded rides are kept. To start repeat rides faster, enable
+[Keep courses ready to ride](https://github.com/ORQWA/ORQWA/wiki/Settings#courses).
 
 ![A course page](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/course.png)
 
-<details>
-<summary>Trying development builds</summary>
+## When ORQWA needs the internet
 
-Between releases, download artifacts from the
-[latest successful CI run on main](https://github.com/ORQWA/ORQWA/actions/workflows/ci.yml?query=branch%3Amain)
-(a GitHub login is required). These files omit the version from their names.
-Android development builds and releases use different signatures:
-switching requires uninstalling, which deletes app data. Export rides first.
+Solo riding, Bluetooth devices, saved workouts, history and analysis work offline.
+Import and prepare courses while online before taking them elsewhere. The sample course and
+imported `.oqc` files are ready for offline use.
+
+An internet connection is used for:
+
+- Downloading maps and terrain when you import routes, and filling in course-card maps.
+- Preparing a video course for its first ride in 3D. The video itself can be ridden offline.
+- Downloading regions when you enable **Download map detail**.
+- Connecting accounts, uploading rides and fetching today's intervals.icu workouts.
+- Checking for updates and downloading installers.
+- Group rides between homes, including voice chat. For one local network, choose **Same
+  home Wi-Fi** when creating the group.
+
+An offline GPX import can lack map detail. For the best result, import it online.
+Map and terrain requests reveal the route's area. ORQWA has no account or tracking service
+of its own.
+
+<details>
+<summary>Servers and firewall settings</summary>
+
+These are the servers ORQWA contacts:
+
+| Server | Used for |
+|---|---|
+| `tiles.openfreemap.org` | Maps |
+| `tiles.mapterhorn.com` | Terrain heights |
+| `s3.amazonaws.com` | Additional terrain heights |
+| `intervals.icu` | Uploads and today's planned workouts, once connected |
+| `www.strava.com` | Account login and uploads, once connected |
+| `download.geofabrik.de` | Regions you add under **Settings → Courses** |
+| `api.github.com` | Checking for a newer ORQWA version |
+| `github.com`, `release-assets.githubusercontent.com` | Downloading updates; opening guides and release pages in your browser |
+| `stun.l.google.com:19302`, `stun.cloudflare.com:3478` (UDP) | Finding your internet address for group rides and command-line network checks |
+| Other riders' addresses (UDP, ports 1024–65535) | Direct group connections and voice chat |
+
+For group rides, allow ORQWA's incoming and outgoing **UDP** traffic. **Same home Wi-Fi**
+skips internet-address lookup. You can also turn it off or choose your own **STUN servers**
+under **More connection options** when creating a ride.
+
+The phone remote uses incoming connections on your local network at port **8571**, or the
+port you choose. Allow that port if your firewall asks. It contacts no external server.
+
+During Strava login, ORQWA briefly receives the browser's reply at `127.0.0.1`, on your own
+computer only.
 
 </details>
