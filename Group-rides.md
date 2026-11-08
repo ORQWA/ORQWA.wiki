@@ -203,10 +203,16 @@ and the shared workout on the right, and **Leave group** at the bottom. Leaving 
 losing the group does not finish, discard or save your own ride; finish and save it with the
 normal ride controls. Each rider records only their own activity.
 
+To check a friend's connection, look for **Ping** under their name in the group roster.
+It refreshes automatically in milliseconds; lower means less delay. Each friend's ping is
+their round trip to the organizer. On the organizer's row, it is your round trip to them.
+It measures delay, rather than download speed. **Ping —** means a reading is not available,
+including while reconnecting. During a ride, ping appears only in this **Group Rides** window.
+
 ![The group's window during a ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/window.jpg)
 
 The group sees your name, the rider you chose, your weight and your bike's, and while riding
-your distance, speed, power and cadence. Your heart rate stays on your computer.
+your distance, speed, power, cadence and connection ping. Your heart rate stays on your computer.
 
 ### If your connection drops
 
