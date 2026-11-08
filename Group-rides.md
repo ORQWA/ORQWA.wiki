@@ -100,7 +100,7 @@ group window. Use it to invite friends, control the workout, manage voice or **L
 Leaving the group keeps your own ride running. Use the normal **Finish & save** controls
 when you want to finish.
 
-To check a friend's connection, look for **Ping** under their name in the group roster.
+To check a friend's connection, look for **Ping** beside their name in the group roster.
 It refreshes automatically in milliseconds; lower means less delay. Each friend's ping is
 their round trip to the organizer. On the organizer's row, it is your round trip to them.
 It measures delay, rather than download speed. **Ping —** means a reading is not available,
