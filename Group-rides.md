@@ -122,6 +122,14 @@ group window. Use it to invite friends, control the workout, manage voice or **L
 Leaving the group keeps your own ride running. Use the normal **Finish & save** controls
 when you want to finish.
 
+To check a friend's connection, look for **Ping** beside their name in the group roster.
+It refreshes automatically in milliseconds; lower means less delay. Each friend's ping is
+their round trip to the organizer. On the organizer's row, it is your round trip to them.
+It measures delay, rather than download speed. **Ping —** means a reading is not available,
+including while reconnecting. During a ride, ping appears only in this **Group Rides** window.
+
+![The group's window during a ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/window.jpg)
+
 ### Let a friend organize
 
 Choose **Change organizer…** in the group window and select a friend. They receive a request
@@ -261,7 +269,7 @@ and used when joining rides too.
 
 Send codes privately and add only people you invited. Codes include your name and connection
 addresses. Friends see your name, rider appearance, weight, bike weight, distance, speed,
-power and cadence. Your heart rate stays private.
+power, cadence and connection ping. Your heart rate stays private.
 
 Everyone in voice chat, including the organizer, can hear you. ORQWA does not record,
 transcribe or save speech in your ride. See
