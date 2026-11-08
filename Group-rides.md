@@ -108,7 +108,7 @@ or uses **Finish & save**. A workout on a course still lets you ride on to the c
 Finishing your own ride as a participant does not end your friends' rides.
 
 Everyone stays connected, including voice chat with each microphone as it was. The organizer
-chooses and shares another course, workout or both. Everyone presses **I'm ready** again,
+chooses and shares another course, workout or both. Everyone presses **Mark ready** again,
 then the organizer starts a fresh countdown. You can ride the same activity again too;
 new invitations, replies and a new lobby are unnecessary.
 
