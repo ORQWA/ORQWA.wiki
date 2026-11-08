@@ -1,56 +1,41 @@
 # Analysis
 
-The **Analysis** tab looks at your power across all rides of the active rider. Choose the
-**period** at the top: the last 6 weeks, 90 days, 12 months or all time. **Per kilogram** shows
-power in W/kg. Hover over any chart to read off values.
-
-![The Analysis tab: the power curve of the last six weeks over the six weeks before, and the power profile with a dent at 20 minutes](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/analysis.png)
+Open **Analysis** to follow your power and training across the selected rider's saved rides.
+Choose a period at the top, and point at a chart to read values. **Per kilogram** shows
+power relative to your weight, in W/kg.
 
 ## Power curve and profile
 
-The **power curve** (blue) shows the best power you held for every duration in the period,
-against your all-time best or the period before (grey). Where blue meets grey, you are as strong
-as ever.
+The blue **power curve** shows your best power over different durations. Compare it with
+your all-time best or the previous period in grey. The **power profile** compares your best
+5-second, 1-minute, 5-minute, 20-minute and 60-minute efforts.
 
-The **power profile** beside it compares your best 5 s, 1, 5, 20 and 60 minutes with your
-all-time best. A dent shows where there is most to win back.
-
-Simulated rides with the fake trainer don't count.
+![Power curve and profile](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/analysis.png)
 
 ## Fitness, fatigue and form
 
-![Fitness, fatigue and form over the last six weeks, read off at today](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/analysis-fitness.png)
-
-| Line | Meaning |
+| Line | Shows |
 |---|---|
-| **Fitness** (blue) | Your training load over about six weeks |
-| **Fatigue** (purple) | Your training load over about one week |
-| **Form** (yellow) | Fitness minus fatigue: above zero fresh, below zero tired |
+| **Fitness**, blue | Training load over about six weeks |
+| **Fatigue**, purple | Training load over about one week |
+| **Form**, yellow | The balance between the two: positive is fresher, negative is more tired |
 
-| Form | Means |
-|---|---|
-| over +25 | *Transition*: rested, losing fitness |
-| +5 to +25 | *Fresh*: ready to race |
-| −10 to +5 | *Grey zone* |
-| −30 to −10 | *Optimal*: training that builds fitness |
-| under −30 | *High risk* |
+These charts start from your first recorded ride and become more useful after several weeks.
 
-Everything starts at zero with your first ride, so fitness says little in the first weeks.
+![Fitness, fatigue and form](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/analysis-fitness.png)
 
 ## Weekly
 
-Bars per week for riding time, distance, climbing, TSS, number of rides, or time in power or
-heart-rate zones.
-
-![The weekly time in power zones](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/analysis-weekly.png)
+Choose riding time, distance, climbing, training stress (TSS), ride count or time in zones
+to compare weeks.
 
 ## Progress
 
-Your best 1, 5 and 20 minutes week by week, with your FTP and FTP test results.
+Track your best 1-, 5- and 20-minute efforts alongside FTP and test results.
+ORQWA also estimates FTP from recent rides. Choose **Use … W** to apply the estimate;
+it is not applied automatically. To test your FTP, take an
+[FTP test](https://github.com/ORQWA/ORQWA/wiki/Workouts#ftp-test).
 
-![Progress: the best efforts and the FTP week by week, and the FTP the rides show](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/analysis-progress.png)
+![Power and FTP progress](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/analysis-progress.png)
 
-Below it, ORQWA **estimates your FTP** from your best efforts of the last 90 days (at least one
-ride of 20 minutes or more); **Use … W** takes it over. It never changes your FTP by itself. The
-estimate is only as good as your hardest recent efforts; an
-[FTP test](https://github.com/ORQWA/ORQWA/wiki/Workouts#ftp-test) gives a firmer number.
+Simulated rides with the fake trainer are excluded from analysis.

@@ -1,94 +1,72 @@
 # Riders
 
-Each rider has their own profile, zones, ride and workout HUDs, rides, accounts and
-[devices](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#devices). Courses and
-workouts are shared by everyone.
+Each rider has their own settings, zones, devices, ride figures, history and connected accounts.
+Courses and workouts are shared by everyone using ORQWA on this device.
 
-On the **Profile** tab, **Use** switches rider, the plus adds one, the pencil edits one and the
-bin deletes a rider with all their rides. The chevron unfolds a card to show its zones and
-[accounts](https://github.com/ORQWA/ORQWA/wiki/Uploading-rides).
+On **Profile**, press **Use** to switch rider, the plus to add one, or the pencil to edit.
+The bin deletes the rider **and all their rides**. Expand a rider's card with the chevron
+to see zones and connected accounts.
 
-![The Profile tab with a rider's card unfolded](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/profile.png)
+![Choosing and editing a rider](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/profile.png)
 
 ## Profile
 
-The pencil opens **Rider settings**, with the tabs **Profile**, **Zones** and **HUD**. The
-unfolded card lists them all.
+Press the pencil to open **Rider settings**.
 
-| Setting | What it does |
+FTP is the reference power used for your workout targets. You can find yours with an
+[FTP test](https://github.com/ORQWA/ORQWA/wiki/Workouts#ftp-test).
+
+| Setting | Use it for |
 |---|---|
-| Name | How the rider is listed, and the initial on their badge |
-| Weight, bike weight | How hard climbs are and how fast you roll |
-| FTP | Your power zones, W/kg and workouts |
-| Max heart rate | Your heart-rate zones |
-| Trainer difficulty | Share of the road's gradient you feel (0–100 %, default 50 %) |
+| Name | The name shown in ORQWA and group rides |
+| Weight, bike weight | Calculating your speed on the course |
+| FTP | Setting power zones and workout targets |
+| Max heart rate | Setting heart-rate zones |
+| Trainer difficulty | How much of a climb you feel; default 50 % |
+| Drivetrain | A cassette or single cog with virtual gears |
+| Chainring, cog | Your real tooth counts when using a single cog |
 | Units | Metric or imperial |
-| Language | The computer's, or one you choose |
-| Rider on the bike | Choose a female or male rider |
-| Ride map | The minimap during rides: colored, or dark like the course cards |
-| Voice | How ORQWA tells you of the [moments of a ride](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#moments): casual and cheering (the default), plain facts, or off |
-| Rides planned per week | Optional: the [summary](https://github.com/ORQWA/ORQWA/wiki/Ride-history#quick-summary) counts your rides this week against it; 0 if you plan no number. ORQWA plans no training for you |
-| Drivetrain | A single cog with [virtual gears](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#virtual-gears) (the default for new riders), or a cassette |
-| Chainring, cog | With a single cog: the teeth of your chainring and of the cog on the trainer |
-| Age, Sex | Optional inputs for [Calories](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD#calories) when using heart rate without power. Age increases each New Year; 0 clears it. No birthday is needed. Independent of the rider on the bike |
-| Calories | Fallback without power or usable heart rate: no estimate by default, or an explicitly assumed easy, moderate or hard effort for a rough estimate |
-| Ride HUD, Workout HUD | Separate figures for rides and workouts, also in group rides and the overlay (see [Ride HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD)); choose the layout to edit on the HUD tab |
+| Language | Your preferred interface language |
+| Rider on the bike | Your rider's appearance |
+| Ride map | A colored or dark map |
+| Voice | Cheering messages, plain facts or no milestone messages |
+| Rides planned per week | An optional weekly target shown in ride summaries; 0 clears it |
+| Age, Sex, Calories | Optional [calorie estimate settings](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD#calories) |
+
+Use the **HUD** tab to choose separate figures for rides and workouts. See
+[Ride HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD) for arranging them.
 
 ## Zones
 
-Seven power zones from your FTP and five heart-rate zones from your maximum heart rate. Set the
-top of each zone yourself, or press **Standard zones** to reset them. The HUD, history and
-heart-rate workouts all follow your zones.
+The **Zones** tab sets seven power zones from your FTP and five heart-rate zones from your
+maximum heart rate. Adjust the top of a zone, or press **Standard zones** to reset them.
+These zones are used in your ride figures, history and heart-rate workouts.
 
-| Power zone | Up to | Heart-rate zone | Up to |
-|---|---|---|---|
-| 1 Recovery | 55 % FTP | 1 | 60 % max |
-| 2 Endurance | 75 % | 2 | 70 % |
-| 3 Tempo | 90 % | 3 | 80 % |
-| 4 Threshold | 105 % | 4 | 90 % |
-| 5 VO2max | 120 % | 5 | above |
-| 6 Anaerobic | 150 % | | |
-| 7 Neuromuscular | above | | |
-
-![Rider settings: the zones](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/zones.png)
+![Editing zones](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/zones.png)
 
 ## During a ride
 
-The ride settings' **Profile** tab has the same settings and zones, without the name and the
-trainer difficulty rides start with (the ride's own is on the **Ride** tab). Pausing the ride
-opens the settings. Every change is kept in your profile and the ride follows it at once:
+Open **Settings → Profile** to change rider settings or zones. Changes are saved to your
+profile and apply to the current ride too. To change trainer difficulty for this ride,
+use the **Ride** tab.
 
-- **Weight** and **bike weight**: how fast you climb and roll from here on.
-- **Drivetrain**, **chainring** and **cog**: the [virtual gears](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#virtual-gears).
-- **FTP**: the powers of a structured [workout](https://github.com/ORQWA/ORQWA/wiki/Workouts),
-  from the step you are in; an FTP test keeps the FTP it started with.
-- **Zones**: the HUD's colors and a heart-rate zone you hold.
-- **Units**, **language**, **rider on the bike**, **ride map** and **voice**: the ride screen.
-- **Calorie inputs** and **weight**: the calorie estimate for the ride so far.
+Changing FTP updates normal workout targets from the current step. An FTP test keeps the
+FTP it started with. Changing weight or calorie inputs updates the calorie estimate for
+the ride so far.
 
-![Optional calorie inputs in Rider settings](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/calories/profile-en.png)
-
-![The ride settings' Profile tab](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride-profile.png)
+![Rider settings during a ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride-profile.png)
 
 ## Where the data lives
 
-Rider settings and rides are in `profiles/<rider>/` in ORQWA's data directory.
-Back up that folder to keep a rider's data. A synced data directory lets riders and rides
-follow you between computers and tablets; graphics settings and prepared worlds stay on each one.
+To back up your rider or use it on another device, follow
+[Syncing between devices](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices).
 
-See [Syncing between devices](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices)
-for setup with a file-sync client such as Nextcloud.
-
-Want ORQWA in your language? See [Translating ORQWA](https://github.com/ORQWA/ORQWA/blob/main/docs/translating.md).
+For connected accounts, see [Uploading rides](https://github.com/ORQWA/ORQWA/wiki/Uploading-rides).
 
 ## Language and error details
 
-Choose **Language** in your rider settings to change the interface and error explanations.
+Choose **Language** in Rider settings to change the interface and error messages.
 
-When something fails, a card with a red edge and a warning sign appears at the bottom right
-and says what went wrong, counting any earlier errors under it. Expand **Technical details**
-for the diagnostic to include in a bug report. Recent errors remain available after
-notifications disappear; opening them does not pause the ride. **Dismiss** clears the list.
-Group ride downloads, voice and Android installer errors appear there too.
-
-![German error explanation and original diagnostic](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/error-details-de.png)
+If something fails, open the notification at the bottom right. Expand **Technical details**
+and include them with your ORQWA version in a [bug report](https://github.com/ORQWA/ORQWA/issues).
+Recent errors remain available after the notification disappears; **Dismiss** clears them.
