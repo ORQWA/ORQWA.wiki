@@ -99,10 +99,12 @@ distance ahead or behind. All seven friends and the active climb fit together in
 
 ### End a course and ride again
 
-The organizer can press **End course for everyone** under **Ride organizer**, in the lobby
-during countdown or in the **Group Rides** window during a ride. Everyone returns to the
-**Group Rides** lobby, and each rider's recorded effort is saved in **History**. Ending a
-countdown before anyone rides creates no recording.
+During the countdown, the organizer can press **Cancel** in the place where **Start group
+ride** was. Everyone returns to the lobby without disconnecting; no empty activity is saved.
+
+During a ride, the organizer can open **Group Rides** and press **End course for everyone**
+under **Ride organizer**. Everyone returns to the **Group Rides** lobby, and each rider's
+recorded effort is saved in **History**.
 
 The group also returns to the lobby when the organizer finishes their course or workout,
 or uses **Finish & save**. A workout on a course still lets you ride on to the course's finish.
@@ -113,7 +115,7 @@ chooses and shares another course, workout or both. Everyone presses **Mark read
 then the organizer starts a fresh countdown. You can ride the same activity again too;
 new invitations, replies and a new lobby are unnecessary.
 
-![Shared workout and end course controls](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/workout-timing-en.png)
+![End the course from the in-ride Group Rides window](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/organizer-window-en.png)
 
 ### See and leave your group
 
@@ -142,6 +144,21 @@ If it fails, the current organizer remains in charge. After a successful change,
 need a fresh invitation from the new organizer.
 
 ### A fallback organizer
+
+Before pressing **Start group ride**, the organizer can use **Choose fallback organizer…**
+under **Ride organizer**. A friend must have joined, but need not have marked themselves
+ready yet. If you are alone, the button is disabled and explains that a friend must join.
+Your choice is kept for the next activity while that friend remains in the group.
+
+The chosen friend is asked immediately in the lobby, and the organizer sees whether they
+agreed or the reply is still pending. They must accept before they can take over. Their
+agreement lasts while they stay in this group, so starting or selecting another ride does
+not ask them again. Without an earlier decision, ORQWA asks an eligible friend during the
+ride, and tries another if someone declines.
+
+![Fallback selected before starting](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/fallback-lobby-en.png)
+
+![The friend's consent request in the lobby](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/fallback-consent-en.png)
 
 ORQWA may ask you to **Stand in as organizer** if the organizer leaves or loses connection.
 Accept if you are willing to take over invitations and workout controls, or choose **Decline**.
