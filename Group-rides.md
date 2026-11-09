@@ -56,7 +56,7 @@ or climb speed records.
 
 ![Sending your reply](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/joining-en.png)
 
-![Mark yourself ready beside your name](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/readiness-en.png)
+![Mark yourself ready beside your name](https://raw.githubusercontent.com/ORQWA/ORQWA/9cece1e41c7ad3224745cf5c961c21062b1c66d5/docs/images/groups/readiness-en.png)
 
 Received courses and workouts stay in your library for later. If a download fails, choose
 **Retry download**. If the organizer's own selection fails, they select it again.
@@ -90,9 +90,10 @@ your workout continues on its own; reconnecting returns it to the shared step.
 
 ## During the ride
 
-Friends appear on the road with their names and power, and on the map and elevation profile.
-The **Group Rides** panel shows their power, W/kg and distance ahead or behind. Scroll the
-right-hand panels if needed. **No signal** means a rider's position is not updating.
+Friends appear on the road with their names, and on the map and elevation profile.
+The **Riders** panel below the elevation and active climb shows their power, W/kg and
+distance ahead or behind. All seven friends and the active climb fit together in a
+1280 × 720 ride window, without scrolling.
 
 ![Riding with friends](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/riders.jpg)
 

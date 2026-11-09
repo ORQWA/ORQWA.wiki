@@ -14,6 +14,11 @@ the [overlay](https://github.com/ORQWA/ORQWA/wiki/Overlay).
 
 During a ride, **Settings → HUD** edits the layout currently in use and saves changes immediately.
 
+The right-hand panels show the map, full-course elevation, active climb and **Riders**,
+in that order. The map and profile adjust to the window so the climb and all seven friends
+fit without scrolling at 1280 × 720. Workout targets sit below your figures on the left.
+A large set of HUD figures uses extra columns when needed to fit above the controls.
+
 ![Arranging workout figures](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/hud-layouts/workout-en.png)
 
 ## Figures

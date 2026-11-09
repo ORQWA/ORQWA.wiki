@@ -88,9 +88,9 @@ Zwift Play and Zwift Ride are not supported.
 
 ## During a ride
 
-Your ride figures are on the left. The map, elevation and rider panels are on the right;
-scroll that column if it does not all fit. The controls are at the bottom left. The chevron
-hides or shows them.
+Your ride figures and workout targets are on the left. The map, elevation, active climb and
+**Riders** are on the right, fitting without scrolling at 1280 × 720. The controls are at
+the bottom left. The chevron hides or shows them.
 
 ![The riding screen](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride.jpg)
 

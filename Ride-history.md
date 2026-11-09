@@ -40,9 +40,9 @@ Open a ride from **History**, or choose **View details** on its finish summary. 
 
 ## Climbs and records
 
-During a climb, the climb panel shows its category, distance to the summit and your time
-against your best. A **★** at the summit marks a personal record. Records belong to the
-selected rider and course.
+During a climb, the panel below the elevation profile shows its category, remaining ascent,
+distance to the summit and average gradient in one line. A **★** at the summit marks a
+personal record. Records belong to the selected rider and course.
 
 A ride with **Drafting** or **Keep together** enabled is marked **Assisted group ride**.
 It counts for training and power records, but not course or climb speed records.
