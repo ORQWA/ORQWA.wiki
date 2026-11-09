@@ -145,18 +145,19 @@ need a fresh invitation from the new organizer.
 
 ### A fallback organizer
 
-Before pressing **Start group ride**, the organizer can use **Choose fallback organizer…**
-under **Ride organizer**. A friend must have joined, but need not have marked themselves
-ready yet. If you are alone, the button is disabled and explains that a friend must join.
-Your choice is kept for the next activity while that friend remains in the group.
+ORQWA automatically chooses an eligible friend and asks them to stand in while everyone is
+still in the lobby. This happens before selecting an activity or marking ready. If they
+decline, do not answer in time or leave, ORQWA tries another eligible friend.
+
+The organizer can use **Choose fallback organizer…** under **Ride organizer** to ask someone
+else. If you are alone, the button is disabled and explains that a friend must join.
 
 The chosen friend is asked immediately in the lobby, and the organizer sees whether they
 agreed or the reply is still pending. They must accept before they can take over. Their
 agreement lasts while they stay in this group, so starting or selecting another ride does
-not ask them again. Without an earlier decision, ORQWA asks an eligible friend during the
-ride, and tries another if someone declines.
+not ask them again.
 
-![Fallback selected before starting](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/fallback-lobby-en.png)
+![Automatically selected fallback awaiting a reply](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/fallback-auto-lobby-en.png)
 
 ![The friend's consent request in the lobby](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/fallback-consent-en.png)
 
@@ -165,6 +166,7 @@ Accept if you are willing to take over invitations and workout controls, or choo
 The organizer can use **Choose fallback organizer…** to ask someone else.
 
 If the organizer stays unreachable for about a minute or leaves, the fallback takes over.
+The new organizer then automatically asks another friend to be the fallback during the ride.
 Everyone's recordings continue, and voice reconnects. If nobody can take over, ORQWA tries
 to reconnect while the organizer's app stays open; your own ride continues if the group ends.
 
