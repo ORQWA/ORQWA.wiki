@@ -21,8 +21,10 @@ both layouts start with your existing figures.
 
 In a small window, scroll the HUD preview or the available figures to reach the rest.
 
-The map, elevation, climb and group panels sit on the right during a ride. If the window
-cannot fit them all, scroll that column; the riding controls stay available below it.
+During a ride, the right-hand panels show the map, full-course elevation, active climb and
+**Riders**, in that order. The map and profile adjust to the window so the climb and all
+seven friends fit without scrolling at 1280 × 720. Workout targets sit below your figures
+on the left. A large set of HUD figures uses extra columns when needed to fit above the controls.
 
 ![The HUD editor in a small window, with both columns scrolled down](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/calories/hud-full-small-en.png)
 

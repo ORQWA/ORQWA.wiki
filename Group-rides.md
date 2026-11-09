@@ -189,11 +189,11 @@ organizer's ORQWA stays open; otherwise the group ends and your own ride continu
 ### See and leave your group
 
 On a course, friends appear on the road as the rider they chose in their profile, with their
-name, power and W/kg above them, and as colored dots on the map and elevation profile. The
-**Group Rides** panel beside the map shows each rider's power and W/kg and how far ahead or
+name above them, and as colored dots on the map and elevation profile. The
+**Riders** panel below the elevation and active climb shows each rider's power and W/kg and how far ahead or
 behind they are, also during a workout without a course. **No signal** beside a name means
-that rider's position is no longer updating. In a small window or a full group, scroll the
-right-hand panels to see every rider.
+that rider's position is no longer updating. All seven friends and the active climb remain
+visible together in a 1280 × 720 ride window, without scrolling.
 
 ![Group riders and distance gaps](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/riders.jpg)
 

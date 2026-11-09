@@ -72,8 +72,9 @@ ORQWA finds the climbs on every route and rates them by length × gradient:
 | Cat 1 | 64 000 | |
 | HC | 80 000 | Alpe d'Huez |
 
-While riding, a panel shows the climb's category, distance to the top and your time against
-your best. At each summit a [card](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#moments)
+While riding, the panel below the elevation profile shows the climb's category, remaining
+ascent, distance to the top and average gradient in one line. At each summit a
+[card](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding#moments)
 tells you whether it is a **personal record** (★); the finish's record is in the summary.
 Records count per rider and per course.
 
