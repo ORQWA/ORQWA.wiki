@@ -56,7 +56,7 @@ or climb speed records.
 
 ![Sending your reply](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/joining-en.png)
 
-![Mark yourself ready beside your name](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/readiness-en.png)
+![Mark yourself ready beside your name](https://raw.githubusercontent.com/ORQWA/ORQWA/9cece1e41c7ad3224745cf5c961c21062b1c66d5/docs/images/groups/readiness-en.png)
 
 Received courses and workouts stay in your library for later. If a download fails, choose
 **Retry download**. If the organizer's own selection fails, they select it again.

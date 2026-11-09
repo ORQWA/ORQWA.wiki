@@ -56,7 +56,7 @@ Save your place in a solo 3D or video course and ride the rest another day:
 The map and elevation profile show where you'll pick up. **From start** keeps your saved
 place; **Reset progress** removes it without deleting your activities.
 
-![Continuing a course](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/continuation/course-detail-en.png)
+![Continuing a course](https://raw.githubusercontent.com/ORQWA/ORQWA/80e2dbfa97f95545425319d6d1cf3ace9cbb33fe/docs/images/continuation/course-detail-en.png)
 
 Each session is a separate activity, with your video and ghost starting at the same place.
 Only climbs and routes ridden from their start count towards time records; power efforts
