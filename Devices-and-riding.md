@@ -227,4 +227,6 @@ Pair audio headsets in your desktop settings. In ORQWA, choose them under
 
 Enable **Fake trainer** under **Devices** to try courses and workouts without hardware.
 Use **+** / **−** or the bottom bar to change speed, and click the map or elevation profile
-to jump along the course. Sped-up or jumped rides do not count towards records.
+to jump along the course. After a jump, the ride waits, clock included, while ORQWA prepares
+the 3D scene around the new place, then goes on by itself. Sped-up or jumped rides do not count
+towards records.
