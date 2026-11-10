@@ -91,6 +91,11 @@ Open a course card to see its map, climbs, estimated time and your best times. C
 ride options, then press **Ride** when preparation finishes. If it fails, the page shows an
 error above the button.
 
+On Android, riding a course needs free storage for its 3D world, up to 25 MB per kilometre,
+unless its world is kept ready to ride. If there is too little, the error says how much the
+course needs. Free some up, for example under
+[Kept worlds](https://github.com/ORQWA/ORQWA/wiki/Settings#courses), and press **Ride** again.
+
 The pencil beside the name renames the course or adds a video. The bin deletes it; your
 recorded rides are kept. To start repeat rides faster, enable
 [Keep courses ready to ride](https://github.com/ORQWA/ORQWA/wiki/Settings#courses).
