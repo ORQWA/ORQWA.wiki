@@ -65,6 +65,8 @@ Received courses and workouts stay in your library for later. If a download fail
 
 Follow the same invitation and reply steps. The organizer adds your reply from the in-ride
 **Group Rides** window. Wait for preparation, connect your trainer and press **Join ride now**.
+While **Joining your friends…** shows, ORQWA builds the scenery where you join. This takes
+a moment on a long course.
 
 You join near the organizer at the current workout step. Your recorded time and distance
 start from zero; skipped sections do not count for course or climb speed records.
