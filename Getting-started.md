@@ -91,6 +91,11 @@ Open a course card to see its map, climbs, estimated time and your best times. C
 ride options, then press **Ride** when preparation finishes. If it fails, the page shows an
 error above the button.
 
+After **Ride**, the ride starts once the 3D world around your start is built. The rest is
+built while you ride. If you ride alone and catch up with it, for example on a fast descent
+on a slow computer, the ride pauses, clock included, and goes on by itself once the world
+ahead is there.
+
 On Android, riding a course needs free storage for its 3D world, up to 25 MB per kilometre,
 unless its world is kept ready to ride. If there is too little, the error says how much the
 course needs. Free some up, for example under

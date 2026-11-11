@@ -50,7 +50,8 @@ this computer. To make text and buttons larger, change your system's display sca
 ## Courses
 
 Enable **Keep courses ready to ride** to make repeat rides start faster. It uses about
-**1 GB per 100 km** on this computer; the tab shows the total space used.
+**1 GB per 100 km** on this computer; the tab shows the total space used. A course's world
+is saved once all of it is built, which goes on while you ride it the first time.
 
 - Under **Kept worlds**, press a course's bin to free its space. The course stays in your
   library, but its next ride takes longer to prepare.
