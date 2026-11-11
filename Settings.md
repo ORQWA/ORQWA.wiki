@@ -53,7 +53,8 @@ Enable **Keep courses ready to ride** to make repeat rides start faster. It uses
 **1 GB per 100 km** on this computer; the tab shows the total space used. A course's world
 is saved once all of it is built, which goes on while you ride it the first time. If you
 leave that ride early, building goes on while ORQWA stays open, and opening the course again
-picks it up. Riding another course stops it.
+picks it up. Riding another course stops it; riding this course again while ORQWA is still
+open carries on from where it stopped.
 
 - Under **Kept worlds**, press a course's bin to free its space. The course stays in your
   library, but its next ride takes longer to prepare.
