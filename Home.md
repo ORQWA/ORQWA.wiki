@@ -21,7 +21,7 @@ offline, and your rides are saved on your device.
 The [getting-started guide](https://github.com/ORQWA/ORQWA/wiki/Getting-started) walks you
 through installation, your first ride and saving it afterwards.
 
-![Riding along the Bielersee](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/ride-lake.jpg)
+![A group riding the Saimaa lake ridge at sunset](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/showcase/saimaa-ridge-group-evening.jpg)
 
 ## Find a guide
 
