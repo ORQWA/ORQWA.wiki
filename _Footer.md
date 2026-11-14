@@ -1,0 +1,1 @@
+ORQWA is an independent project. It is not affiliated with or endorsed by Zwift, Strava, intervals.icu, Garmin, Tacx, Wahoo, Shimano, Elite, TrainerRoad, Nextcloud or any other company or product named in this wiki. All names and trademarks belong to their owners.
