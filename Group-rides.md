@@ -182,6 +182,15 @@ When reconnected, you keep your place and prepared activity. Your microphone ret
 previous on/off state. **Leave group** stops reconnection. After five minutes, your ride
 continues alone.
 
+### Join again
+
+If the group connection has ended, or connecting failed, press **Join again** in **Group
+Rides**, also during a ride. Send the new reply to the organizer, who adds it as before, and
+you get your old place in the group back. Keep riding meanwhile. If the group still rides the
+same course or workout, you ride on with them from where you are, with your recording and the
+group's workout step. If they have moved on to something else, your ride continues alone; end
+it to join their new activity.
+
 ## Voice
 
 Press **Join voice chat**. Each time you join:
@@ -253,8 +262,9 @@ If friends cannot connect:
    network if necessary; some guest networks, VPNs and mobile connections block group rides.
 5. For an expired reply, use **New reply**. If the organizer sees **Couldn't reach** a
    friend's computer after adding their reply, a router or firewall blocked the connection:
-   work through the steps above. For other admission failures, start a new group and
-   exchange fresh codes.
+   work through the steps above, then have the friend press **New reply**. If a friend's
+   connection ended or failed, they can press **Join again**. For other admission failures,
+   start a new group and exchange fresh codes.
 
 ### Who should create the ride
 
