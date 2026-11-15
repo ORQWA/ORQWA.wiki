@@ -273,6 +273,28 @@ for a public IPv4 address, or let another friend host.
 </details>
 
 <details>
+<summary>Why friends send a reply back</summary>
+
+Home routers and firewalls let traffic in only from addresses the computer behind them has
+already contacted. A friend's first message to the organizer would otherwise be dropped,
+and the organizer would never learn where it came from.
+
+1. The invitation tells friends the organizer's internet address, which a lookup (STUN)
+   server reported.
+2. The reply tells the organizer each friend's address.
+3. Once the organizer adds a reply, their computer starts sending to that friend. This
+   opens their router for the friend's connection, while the friend's computer opens their
+   own router the same way.
+4. If a friend's connection drops, the organizer keeps that path open for a while so they
+   can reconnect without new codes.
+
+This is why the organizer must add replies while friends keep the joining page open. Same home
+Wi-Fi works the same way, without a lookup. It is also why connections fail when a provider's
+shared address (CGNAT) or a strict firewall changes or blocks those paths.
+
+</details>
+
+<details>
 <summary>More connection options</summary>
 
 Leave **Find my internet address automatically** on for rides between homes. The organizer's
