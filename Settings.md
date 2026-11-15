@@ -83,8 +83,10 @@ Before sharing or syncing a course, open it once to include the downloaded detai
 **Play a chime with the ride's moments** switches milestone sounds on or off for this device.
 **Play the chime** previews the sound. Setting your rider's **Voice** to **Off** also silences it.
 
-Adjust wind, bicycle and video volume in the course options or during a ride under
-**Settings → Ride**.
+**Wind sound** and **Bicycle sound** set the volumes every ride starts with. Set both to 0 if you
+never want these sounds. To change them for one ride, use the course options or
+**Settings → Ride** during the ride; the next ride starts from these defaults again. The video's
+sound stays in the course options.
 
 ## About
 
