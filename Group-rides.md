@@ -183,7 +183,7 @@ Wi-Fi returns to try immediately.
 If your network changed, for example to another Wi-Fi, ORQWA says so within a few seconds:
 reconnecting cannot work then. Press **Join again** and send the new reply to the organizer.
 You can also press **Join again** while ORQWA is still reconnecting. The organizer sees how long
-you have been away and pastes your new reply into the field for you below the group list. You keep your
+you have been away and pastes your new reply into the field in your row of the group list. You keep your
 place in the group and your ride.
 
 When reconnected, you keep your place and prepared activity. Your microphone returns to its
