@@ -175,8 +175,16 @@ to reconnect while the organizer's app stays open; your own ride continues if th
 ### If your connection drops
 
 ORQWA reconnects automatically for up to five minutes. Keep riding; your recording and
-workout continue. **Group Rides** shows the time remaining. Use **Reconnect now** once your
+workout continue. A red card at the top of the ride says your connection was lost, and a
+green one when you are back; friends see the same about you. **Group Rides** shows the time
+remaining. Use **Reconnect now** once your
 Wi-Fi returns to try immediately.
+
+If your network changed, for example to another Wi-Fi, ORQWA says so within a few seconds:
+reconnecting cannot work then. Press **Join again** and send the new reply to the organizer.
+You can also press **Join again** while ORQWA is still reconnecting. The organizer sees how long
+you have been away and pastes your new reply into the field for you below the group list. You keep your
+place in the group and your ride.
 
 When reconnected, you keep your place and prepared activity. Your microphone returns to its
 previous on/off state. **Leave group** stops reconnection. After five minutes, your ride
