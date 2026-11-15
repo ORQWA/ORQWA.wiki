@@ -24,7 +24,9 @@ If ORQWA warns that friends may not reach you, ask another friend to create the 
 
 Your friends see the course and workout previews while you choose. Sharing downloads the
 activity to them automatically. You can change the selection before the countdown; everyone
-then confirms readiness again. The red bin beside a friend removes them.
+then confirms readiness again. **Cancel** beside **Start group ride** withdraws what you
+shared, also while friends are still preparing it; everyone stays in the group. The red bin
+beside a friend removes them.
 
 Choose **Free ride · no workout** for a course without targets, or **No course · workout
 only** for a workout on its own. Video courses are not available in group rides.
@@ -101,8 +103,8 @@ distance ahead or behind. All seven friends and the active climb fit together in
 
 ### End a course and ride again
 
-During the countdown, the organizer can press **Cancel** in the place where **Start group
-ride** was. Everyone returns to the lobby without disconnecting; no empty activity is saved.
+Before the start, the organizer can press **Cancel** beside **Start group ride**; during the
+countdown, Cancel takes Start's place. Everyone returns to the lobby without disconnecting; no empty activity is saved.
 
 During a ride, the organizer can open **Group Rides** and press **End course for everyone**
 under **Ride organizer**. Everyone returns to the **Group Rides** lobby, and each rider's
