@@ -191,6 +191,9 @@ same course or workout, you ride on with them from where you are, with your reco
 group's workout step. If they have moved on to something else, your ride continues alone; end
 it to join their new activity.
 
+If the organizer removed you or ended the group, **Group Rides** says so and offers no **Join
+again**. Your ride continues alone.
+
 ## Voice
 
 Press **Join voice chat**. Each time you join:
@@ -254,7 +257,8 @@ worse. Pair headsets through the desktop; ORQWA's **Devices** tab connects train
 
 If friends cannot connect:
 
-1. Check everyone has the same ORQWA version.
+1. Check everyone has the same ORQWA version. An invitation from another version says
+   whether you or the organizer must update.
 2. Check the organizer chose the right location: **Same home Wi-Fi** only works when everyone
    shares one network. Create a new ride if this choice was wrong.
 3. Allow ORQWA through each computer's firewall, including incoming and outgoing **UDP** traffic.
