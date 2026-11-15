@@ -10,7 +10,8 @@ ORQWA version. After an update, exchange fresh invitation and reply codes.
 2. Under **Invite friends**, press **Copy** and send the invitation privately by chat, email
    or text. One invitation works for everyone. **Show QR code** lets you copy it with a phone.
 3. Each friend sends a reply. Paste it into the empty seat under **Your group** and press
-   **Add**. If the one-minute reply expires, ask for a **New reply**.
+   **Add** within ten minutes; otherwise, ask for a **New reply**. If ORQWA says it couldn't
+   reach a friend's computer, press **How to check**.
 4. Under **What are we riding?**, choose a course, a structured workout, or both. Check the
    previews and press **Share with the group**.
 5. Wait for everyone to prepare the ride, connect a trainer and press **Mark ready**.
@@ -46,7 +47,8 @@ or climb speed records.
 
 1. Under **Group Rides → Join friends**, paste the invitation and press **Join**.
 2. Press **Copy** and send your reply privately to the organizer. Keep the page open while
-   they add it. If the timer expires, press **New reply** and send that instead.
+   they add it; the reply works for ten minutes. If it was not added in time or the connection
+   was blocked, the page says why. Press **New reply** and send that instead.
 3. Wait for the shared course and workout to download and prepare. Progress appears beside
    your name. A course already in your library is reused automatically.
 4. Press **Connect your trainer** if needed, then **Mark ready** beside your name
@@ -249,8 +251,10 @@ If friends cannot connect:
 3. Allow ORQWA through each computer's firewall, including incoming and outgoing **UDP** traffic.
 4. If nobody can join the organizer, ask another friend to create the ride. Try another
    network if necessary; some guest networks, VPNs and mobile connections block group rides.
-5. For an expired reply, use **New reply**. For other admission failures, start a new group
-   and exchange fresh codes.
+5. For an expired reply, use **New reply**. If the organizer sees **Couldn't reach** a
+   friend's computer after adding their reply, a router or firewall blocked the connection:
+   work through the steps above. For other admission failures, start a new group and
+   exchange fresh codes.
 
 ### Who should create the ride
 
