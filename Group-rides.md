@@ -185,7 +185,8 @@ continues alone.
 ### Join again
 
 If the group connection has ended, or connecting failed, press **Join again** in **Group
-Rides**, also during a ride. Send the new reply to the organizer, who adds it as before, and
+Rides**, also during a ride. Send the new reply to the organizer, or to the fallback organizer
+if they took over, who adds it as before, and
 you get your old place in the group back. Keep riding meanwhile. If the group still rides the
 same course or workout, you ride on with them from where you are, with your recording and the
 group's workout step. If they have moved on to something else, your ride continues alone; end
