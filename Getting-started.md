@@ -107,6 +107,14 @@ your ride pauses and stays paused. Use **Finish & save** to keep what you have r
 reopening the course. The error pauses only your ride. If you are the organizer,
 **Finish & save** also ends the shared activity.
 
+Android also checks the available memory before preparing a 3D ride. If there is too little,
+the error shows the estimated need and what is available. Close other apps, reduce
+[View distance](https://github.com/ORQWA/ORQWA/wiki/Settings#graphics-details), or choose a
+smaller course, then return to the gallery and reopen the course. Kept courses still need
+memory to ride. If memory runs short during preparation or riding, your ride pauses and stays
+paused; use **Finish & save** before reopening the course. If the memory check itself fails,
+reopen ORQWA and try again.
+
 The pencil beside the name renames the course or adds a video. The bin deletes it; your
 recorded rides are kept. To start repeat rides faster, enable
 [Keep courses ready to ride](https://github.com/ORQWA/ORQWA/wiki/Settings#courses).
