@@ -36,6 +36,10 @@ Each card shows a map, distance, climbing and estimated riding time. Open it to 
 route and climbs, then choose your camera, difficulty, season, weather and time of day.
 Press **Ride** when the course is ready.
 
+You can visit another tab and return to **Courses** to find the same course and ride options,
+even while it is loading. To choose a different course, press the back arrow beside its name,
+press Escape or Back on the remote, or click **Courses** again while that tab is already open.
+
 Under **Race against**, choose your best ride, a pacer or a recorded activity. See
 [Ghosts and pacers](https://github.com/ORQWA/ORQWA/wiki/Ghosts-and-pacers) for the choices.
 
