@@ -104,7 +104,8 @@ course needs. Free some up, for example under
 If Android reports that it could not store the 3D world, check that storage is available,
 then return to the course gallery and open the course again. If this happens during a ride,
 your ride pauses and stays paused. Use **Finish & save** to keep what you have ridden before
-reopening the course. Friends in a group ride carry on while you do this.
+reopening the course. The error pauses only your ride. If you are the organizer,
+**Finish & save** also ends the shared activity.
 
 The pencil beside the name renames the course or adds a video. The bin deletes it; your
 recorded rides are kept. To start repeat rides faster, enable
