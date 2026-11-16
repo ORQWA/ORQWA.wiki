@@ -10,7 +10,8 @@ ORQWA version. After an update, exchange fresh invitation and reply codes.
 2. Under **Invite friends**, press **Copy** and send the invitation privately by chat, email
    or text. One invitation works for everyone. **Show QR code** lets you copy it with a phone.
 3. Each friend sends a reply. Paste it into the empty seat under **Your group** and press
-   **Add**. If the one-minute reply expires, ask for a **New reply**.
+   **Add** within ten minutes; otherwise, ask for a **New reply**. If ORQWA says it couldn't
+   reach a friend's computer, press **How to check**.
 4. Under **What are we riding?**, choose a course, a structured workout, or both. Check the
    previews and press **Share with the group**.
 5. Wait for everyone to prepare the ride, connect a trainer and press **Mark ready**.
@@ -23,7 +24,9 @@ If ORQWA warns that friends may not reach you, ask another friend to create the 
 
 Your friends see the course and workout previews while you choose. Sharing downloads the
 activity to them automatically. You can change the selection before the countdown; everyone
-then confirms readiness again. The red bin beside a friend removes them.
+then confirms readiness again. **Cancel** beside **Start group ride** withdraws what you
+shared, also while friends are still preparing it; everyone stays in the group. The red bin
+beside a friend removes them.
 
 Choose **Free ride · no workout** for a course without targets, or **No course · workout
 only** for a workout on its own. Video courses are not available in group rides.
@@ -46,7 +49,8 @@ or climb speed records.
 
 1. Under **Group Rides → Join friends**, paste the invitation and press **Join**.
 2. Press **Copy** and send your reply privately to the organizer. Keep the page open while
-   they add it. If the timer expires, press **New reply** and send that instead.
+   they add it; the reply works for ten minutes. If it was not added in time or the connection
+   was blocked, the page says why. Press **New reply** and send that instead.
 3. Wait for the shared course and workout to download and prepare. Progress appears beside
    your name. A course already in your library is reused automatically.
 4. Press **Connect your trainer** if needed, then **Mark ready** beside your name
@@ -101,8 +105,8 @@ distance ahead or behind. All seven friends and the active climb fit together in
 
 ### End a course and ride again
 
-During the countdown, the organizer can press **Cancel** in the place where **Start group
-ride** was. Everyone returns to the lobby without disconnecting; no empty activity is saved.
+Before the start, the organizer can press **Cancel** beside **Start group ride**; during the
+countdown, Cancel takes Start's place. Everyone returns to the lobby without disconnecting; no empty activity is saved.
 
 During a ride, the organizer can open **Group Rides** and press **End course for everyone**
 under **Ride organizer**. Everyone returns to the **Group Rides** lobby, and each rider's
@@ -175,12 +179,33 @@ to reconnect while the organizer's app stays open; your own ride continues if th
 ### If your connection drops
 
 ORQWA reconnects automatically for up to five minutes. Keep riding; your recording and
-workout continue. **Group Rides** shows the time remaining. Use **Reconnect now** once your
+workout continue. A red card at the top of the ride says your connection was lost, and a
+green one when you are back; friends see the same about you. **Group Rides** shows the time
+remaining. Use **Reconnect now** once your
 Wi-Fi returns to try immediately.
+
+If your network changed, for example to another Wi-Fi, ORQWA says so within a few seconds:
+reconnecting cannot work then. Press **Join again** and send the new reply to the organizer.
+You can also press **Join again** while ORQWA is still reconnecting. The organizer sees how long
+you have been away and pastes your new reply into the field in your row of the group list. You keep your
+place in the group and your ride.
 
 When reconnected, you keep your place and prepared activity. Your microphone returns to its
 previous on/off state. **Leave group** stops reconnection. After five minutes, your ride
 continues alone.
+
+### Join again
+
+If the group connection has ended, or connecting failed, press **Join again** in **Group
+Rides**, also during a ride. Send the new reply to the organizer, or to the fallback organizer
+if they took over, who adds it as before, and
+you get your old place in the group back. Keep riding meanwhile. If the group still rides the
+same course or workout, you ride on with them from where you are, with your recording and the
+group's workout step. If they have moved on to something else, your ride continues alone; end
+it to join their new activity.
+
+If the organizer removed you or ended the group, **Group Rides** says so and offers no **Join
+again**. Your ride continues alone.
 
 ## Voice
 
@@ -245,14 +270,18 @@ worse. Pair headsets through the desktop; ORQWA's **Devices** tab connects train
 
 If friends cannot connect:
 
-1. Check everyone has the same ORQWA version.
+1. Check everyone has the same ORQWA version. An invitation from another version says
+   whether you or the organizer must update.
 2. Check the organizer chose the right location: **Same home Wi-Fi** only works when everyone
    shares one network. Create a new ride if this choice was wrong.
 3. Allow ORQWA through each computer's firewall, including incoming and outgoing **UDP** traffic.
 4. If nobody can join the organizer, ask another friend to create the ride. Try another
    network if necessary; some guest networks, VPNs and mobile connections block group rides.
-5. For an expired reply, use **New reply**. For other admission failures, start a new group
-   and exchange fresh codes.
+5. For an expired reply, use **New reply**. If the organizer sees **Couldn't reach** a
+   friend's computer after adding their reply, a router or firewall blocked the connection:
+   work through the steps above, then have the friend press **New reply**. If a friend's
+   connection ended or failed, they can press **Join again**. For other admission failures,
+   start a new group and exchange fresh codes.
 
 ### Who should create the ride
 
@@ -271,6 +300,28 @@ Open your router's status page and compare its **internet (WAN) IPv4 address** w
 shown by [test-ipv6.com](https://test-ipv6.com/). Addresses from `100.64.0.0` to `100.127.255.255`,
 or different addresses without a second router of your own, indicate CGNAT. Ask your provider
 for a public IPv4 address, or let another friend host.
+
+</details>
+
+<details>
+<summary>Why friends send a reply back</summary>
+
+Home routers and firewalls let traffic in only from addresses the computer behind them has
+already contacted. A friend's first message to the organizer would otherwise be dropped,
+and the organizer would never learn where it came from.
+
+1. The invitation tells friends the organizer's internet address, which a lookup (STUN)
+   server reported.
+2. The reply tells the organizer each friend's address.
+3. Once the organizer adds a reply, their computer starts sending to that friend. This
+   opens their router for the friend's connection, while the friend's computer opens their
+   own router the same way.
+4. If a friend's connection drops, the organizer keeps that path open for a while so they
+   can reconnect without new codes.
+
+This is why the organizer must add replies while friends keep the joining page open. Same home
+Wi-Fi works the same way, without a lookup. It is also why connections fail when a provider's
+shared address (CGNAT) or a strict firewall changes or blocks those paths.
 
 </details>
 
