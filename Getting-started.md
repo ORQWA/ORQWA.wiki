@@ -108,7 +108,8 @@ reopening the course. The error pauses only your ride. If you are the organizer,
 **Finish & save** also ends the shared activity.
 
 Android also checks the available memory before preparing a 3D ride. If there is too little,
-the error shows the estimated need and what is available. Close other apps, reduce
+the error shows the estimated additional need, what is available after a reserve for Android,
+and that reserve, all in **GB**. Close other apps, reduce
 [View distance](https://github.com/ORQWA/ORQWA/wiki/Settings#graphics-details), or choose a
 smaller course, then return to the gallery and reopen the course. Kept courses still need
 memory to ride. If memory runs short during preparation or riding, your ride pauses and stays
