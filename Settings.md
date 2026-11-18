@@ -66,7 +66,8 @@ open carries on from where it stopped.
 ### Map detail
 
 Map detail adds what map tiles leave out: cobbled and unpaved roads, which way traffic goes
-round roundabouts, and what buildings are, such as garages, barns, carports and churches.
+round roundabouts, what buildings are, such as garages, barns, carports and churches, and
+the shapes and colours of their roofs and walls where the map has them.
 
 To download extra detail for the places you ride:
 
