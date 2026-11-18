@@ -65,6 +65,9 @@ open carries on from where it stopped.
 
 ### Map detail
 
+Map detail adds what map tiles leave out: cobbled and unpaved roads, which way traffic goes
+round roundabouts, and what buildings are, such as garages, barns, carports and churches.
+
 To download extra detail for the places you ride:
 
 1. Enable **Download map detail**.
@@ -79,6 +82,11 @@ deletes it. Turning **Download map detail** off deletes all downloaded regions a
 
 Before sharing or syncing a course, open it once to include the downloaded detail in its
 `.oqc` file. The other device can then ride it offline.
+
+When an ORQWA update adds to map detail, ORQWA prepares your downloaded regions again in the
+background after starting. A region's detail is used again once it shows a date. Courses
+you prepared earlier get the added detail once their region has an update: press its
+download button to check for one.
 
 ![Course settings](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/settings-courses.png)
 
