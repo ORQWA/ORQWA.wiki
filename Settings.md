@@ -86,8 +86,7 @@ Before sharing or syncing a course, open it once to include the downloaded detai
 
 When an ORQWA update adds to map detail, ORQWA prepares your downloaded regions again in the
 background after starting. A region's detail is used again once it shows a date. Courses
-you prepared earlier get the added detail once their region has an update: press its
-download button to check for one.
+you prepared earlier get the added detail the next time you open them.
 
 ![Course settings](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/settings-courses.png)
 
