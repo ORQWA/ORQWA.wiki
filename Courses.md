@@ -17,6 +17,20 @@ Open its card and press **Ride** to try it without importing anything.
 A long course can take several minutes. **Cancel** stops preparation; importing the same
 course again resumes it. A `.oqc` already contains the data needed to ride offline.
 
+## World files
+
+A world file (`.oqx`) is a complete 3D world someone built outside ORQWA, with one or more
+routes through it. It looks exactly as its author made it and needs no internet.
+
+1. Press **Import** on **Courses** and choose the `.oqx` file.
+2. Each of its routes appears as its own course. Open one and press **Ride**.
+
+A world brings its own light, so **Time of day**, **Weather** and **Season** are not offered on
+its routes. The course page shows the world's licence. Its routes keep the names their author
+gave them and cannot be chosen for group rides. Importing a newer version of the same world
+replaces the older one; your activities on its routes are kept. Deleting one of its courses
+deletes the whole world with all its routes.
+
 ## Find a course
 
 Use the controls beside **Your courses**:
