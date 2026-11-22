@@ -37,7 +37,8 @@ Use the controls beside **Your courses**:
 
 - **Search** by name or country.
 - **Filters** narrows the list by progress, type, terrain, length or country. Choose
-  **Progress → In progress** to show only courses with a saved position for your rider.
+  **Type → World** to show routes from world files, or **3D** or **Video** for those courses.
+  Choose **Progress → In progress** to show only courses with a saved position for your rider.
   Select a filter to turn it on or off. Its chip below the toolbar removes it too;
   **Clear filters** shows all courses again without deleting your saved positions.
 - **Sort** orders courses by name, length, climbing, estimated time, date added or last
