@@ -26,7 +26,7 @@ macOS and Windows may block the download when you open it, including after an up
 - **macOS:** close the warning with **Done**. Open **System Settings → Privacy & Security**,
   find the message about ORQWA under **Security**, and choose **Open Anyway**. Confirm with
   your password or Touch ID, then choose **Open Anyway** again.
-- **Windows:** on “Windows protected your PC”, choose **More info → Run anyway**.
+- **Windows:** on "Windows protected your PC", choose **More info → Run anyway**.
   If Smart App Control blocks it without that option, ORQWA can only run with Smart App
   Control turned off under **Windows Security → App & browser control**.
 

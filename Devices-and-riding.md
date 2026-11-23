@@ -72,13 +72,13 @@ shifts down. Close Zwift and Zwift Companion before connecting it to ORQWA.
 For **Click v2**, wake both pods, then select **Zwift Click v2**. **+** and **−** shift by
 default; all ten buttons can be assigned a press and hold action.
 
-The v2 **left pod** needs unlocking through Zwift about every **24 hours** to work reliably.
+The v2 **left pod** needs unlocking through Zwift about every 24 hours to work reliably.
 If **−** and the arrows stop working while the device still says **Connected**:
 
 1. Close ORQWA and any command-line trainer test.
-2. Open **Zwift itself** and log in. A free account is sufficient.
+2. Open the Zwift app and log in. A free account is enough.
 3. Connect your trainer and Click v2 on Zwift's connection screen. Leave them connected for
-   **10–30 seconds** and try a button.
+   10–30 seconds and try a button.
 4. Quit Zwift, reopen ORQWA and reconnect the Click v2.
 
 To use virtual shifting without Zwift, keep **+ → Shift up** and assign the right pod's
@@ -205,7 +205,8 @@ devices apart cannot reach the computer. If ORQWA reports that its port is in us
 ## Linux Bluetooth
 
 If **Search** reports **no Bluetooth adapter found**, check that Bluetooth is enabled in
-your desktop settings and airplane mode is off. Check any adapter is plugged in.
+your desktop settings and airplane mode is off. If you use a USB adapter, check that it is
+plugged in.
 
 If Bluetooth works in the desktop but not in ORQWA, include your distribution, ORQWA version
 and [Technical details](https://github.com/ORQWA/ORQWA/wiki/Riders#language-and-error-details)
