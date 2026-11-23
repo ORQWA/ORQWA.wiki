@@ -12,8 +12,9 @@ No GitHub account is needed. Choose the file for your device; `<version>` is the
 | Linux (x86_64 or arm64) | `ORQWA-<version>-linux-<arch>.tar.gz`; extract it and open `ORQWA.<arch>` |
 | Android tablet | `ORQWA-<version>-android-arm64.apk`; open it on the tablet |
 
-On Linux, keep `ORQWA.<arch>` and `liborqwa_gd.so` together. Linux requires glibc 2.35 or newer,
-such as Ubuntu 22.04+ or Debian 12+. Android requires a 64-bit tablet with Android 10 or newer.
+On Linux, keep `ORQWA.<arch>` and `liborqwa_gd.so` together, in a folder you can write to so
+ORQWA can [update itself](https://github.com/ORQWA/ORQWA/wiki/Settings#updates).
+Linux requires glibc 2.35 or newer, such as Ubuntu 22.04+ or Debian 12+. Android requires a 64-bit tablet with Android 10 or newer.
 
 The Windows portable `.zip` also works: extract it and keep `ORQWA.exe` and `orqwa_gd.dll`
 together. Installing, updating or uninstalling the Windows app keeps your rider data.
@@ -134,7 +135,7 @@ An internet connection is used for:
 - Preparing a video course for its first ride in 3D. The video itself can be ridden offline.
 - Downloading regions when you enable **Download map detail**.
 - Connecting accounts, uploading rides and fetching today's intervals.icu workouts.
-- Checking for updates and downloading installers.
+- Checking for updates and downloading them.
 - Group rides between homes, including voice chat. For one local network, choose **Same
   home Wi-Fi** when creating the group.
 
