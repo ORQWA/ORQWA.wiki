@@ -4,7 +4,7 @@ Ride along a real video that plays at your speed: slow down on a climb and the v
 with you.
 
 ![Riding a video course](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/readme/video-course.jpg)
-<sub>“Le petit Menglonnais” by Fred Van Gestel, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
+<sub>"Le petit Menglonnais" by Fred Van Gestel, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
 
 ## What you can import
 

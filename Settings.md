@@ -113,10 +113,17 @@ ORQWA checks for updates when it starts and tells you outside a ride.
 |---|---|
 | Windows | Choose **Update now** and allow the installer to make changes. ORQWA restarts afterwards |
 | Android | Choose **Update now**, allow installation if asked, then open ORQWA again |
-| macOS or Linux | Choose **Open the release page**, download the new version and replace your copy |
+| Linux | Choose **Update now**. ORQWA replaces its folder with the new version and restarts |
+| macOS | Choose **Open the release page**, download the new version and replace your copy |
 
 Updates keep your rides and settings. If Android blocks installation, see
 [Android setup](https://github.com/ORQWA/ORQWA/wiki/Getting-started#on-an-android-tablet).
+
+On Linux, the update replaces the whole folder you extracted ORQWA into. Don't keep files of
+your own in that folder: they are removed with the old version. If ORQWA only offers the
+release page, its folder cannot be changed: move the folder somewhere you can write to, such
+as your home folder, or download the new version from the release page. Versions released
+before Linux updates existed open the release page: download the next version once by hand.
 
 **What's new** opens release notes. **Later** postpones the reminder until the next start.
 Turn off **Look for updates when ORQWA starts** to disable automatic checks on this computer,
