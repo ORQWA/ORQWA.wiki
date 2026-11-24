@@ -1,6 +1,6 @@
 # Group rides
 
-Ride a 3D course or structured workout with up to **eight people**. Everyone needs the same
+Ride a 3D course or structured workout with up to eight people. Everyone needs the same
 ORQWA version. After an update, exchange fresh invitation and reply codes.
 
 ## Start a ride and invite friends
@@ -25,7 +25,7 @@ If ORQWA warns that friends may not reach you, ask another friend to create the 
 Your friends see the course and workout previews while you choose. Sharing downloads the
 activity to them automatically. You can change the selection before the countdown; everyone
 then confirms readiness again. **Cancel** beside **Start group ride** withdraws what you
-shared, also while friends are still preparing it; everyone stays in the group. The red bin
+shared, even while friends are still preparing it; everyone stays in the group. The red bin
 beside a friend removes them.
 
 Choose **Free ride · no workout** for a course without targets, or **No course · workout
@@ -106,7 +106,8 @@ distance ahead or behind. All seven friends and the active climb fit together in
 ### End a course and ride again
 
 Before the start, the organizer can press **Cancel** beside **Start group ride**; during the
-countdown, Cancel takes Start's place. Everyone returns to the lobby without disconnecting; no empty activity is saved.
+countdown, Cancel takes Start's place. Everyone returns to the lobby without disconnecting,
+and no empty activity is saved.
 
 During a ride, the organizer can open **Group Rides** and press **End course for everyone**
 under **Ride organizer**. Everyone returns to the **Group Rides** lobby, and each rider's
@@ -118,8 +119,8 @@ Finishing your own ride as a participant does not end your friends' rides.
 
 Everyone stays connected, including voice chat with each microphone as it was. The organizer
 chooses and shares another course, workout or both. Everyone presses **Mark ready** again,
-then the organizer starts a fresh countdown. You can ride the same activity again too;
-new invitations, replies and a new lobby are unnecessary.
+then the organizer starts a fresh countdown. You can also ride the same activity again,
+without new invitations or replies.
 
 ![End the course from the in-ride Group Rides window](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/organizer-window-en.png)
 
@@ -134,7 +135,7 @@ when you want to finish.
 To check a friend's connection, look for **Ping** beside their name in the group roster.
 It refreshes automatically in milliseconds; lower means less delay. Each friend's ping is
 their round trip to the organizer. On the organizer's row, it is your round trip to them.
-It measures delay, rather than download speed. **Ping —** means a reading is not available,
+**Ping —** means a reading is not available,
 including while reconnecting. During a ride, ping appears only in this **Group Rides** window.
 
 ![The group's window during a ride](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/window.jpg)
@@ -181,14 +182,13 @@ to reconnect while the organizer's app stays open; your own ride continues if th
 ORQWA reconnects automatically for up to five minutes. Keep riding; your recording and
 workout continue. A red card at the top of the ride says your connection was lost, and a
 green one when you are back; friends see the same about you. **Group Rides** shows the time
-remaining. Use **Reconnect now** once your
-Wi-Fi returns to try immediately.
+remaining. Use **Reconnect now** once your Wi-Fi returns to try immediately.
 
 If your network changed, for example to another Wi-Fi, ORQWA says so within a few seconds:
 reconnecting cannot work then. Press **Join again** and send the new reply to the organizer.
-You can also press **Join again** while ORQWA is still reconnecting. The organizer sees how long
-you have been away and pastes your new reply into the field in your row of the group list. You keep your
-place in the group and your ride.
+You can also press **Join again** while ORQWA is still reconnecting. The organizer sees how
+long you have been away and pastes your new reply into the field in your row of the group
+list. You keep your place in the group and your ride.
 
 When reconnected, you keep your place and prepared activity. Your microphone returns to its
 previous on/off state. **Leave group** stops reconnection. After five minutes, your ride
@@ -197,12 +197,11 @@ continues alone.
 ### Join again
 
 If the group connection has ended, or connecting failed, press **Join again** in **Group
-Rides**, also during a ride. Send the new reply to the organizer, or to the fallback organizer
-if they took over, who adds it as before, and
-you get your old place in the group back. Keep riding meanwhile. If the group still rides the
-same course or workout, you ride on with them from where you are, with your recording and the
-group's workout step. If they have moved on to something else, your ride continues alone; end
-it to join their new activity.
+Rides**, even during a ride. Send the new reply to the organizer, or to the fallback
+organizer if they took over. Once they add it, you get your old place in the group back.
+Keep riding meanwhile. If the group still rides the same course or workout, you ride on with
+them from where you are, with your recording and the group's workout step. If they have
+moved on to something else, your ride continues alone; end it to join their new activity.
 
 If the organizer removed you or ended the group, **Group Rides** says so and offers no **Join
 again**. Your ride continues alone.

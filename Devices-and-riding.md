@@ -72,13 +72,13 @@ shifts down. Close Zwift and Zwift Companion before connecting it to ORQWA.
 For **Click v2**, wake both pods, then select **Zwift Click v2**. **+** and **−** shift by
 default; all ten buttons can be assigned a press and hold action.
 
-The v2 **left pod** needs unlocking through Zwift about every **24 hours** to work reliably.
+The v2 **left pod** needs unlocking through Zwift about every 24 hours to work reliably.
 If **−** and the arrows stop working while the device still says **Connected**:
 
 1. Close ORQWA and any command-line trainer test.
-2. Open **Zwift itself** and log in. A free account is sufficient.
+2. Open the Zwift app and log in. A free account is enough.
 3. Connect your trainer and Click v2 on Zwift's connection screen. Leave them connected for
-   **10–30 seconds** and try a button.
+   10–30 seconds and try a button.
 4. Quit Zwift, reopen ORQWA and reconnect the Click v2.
 
 To use virtual shifting without Zwift, keep **+ → Shift up** and assign the right pod's
@@ -90,7 +90,9 @@ Zwift Play and Zwift Ride are not supported.
 
 Your ride figures and workout targets are on the left. The map, elevation, active climb and
 **Riders** are on the right, fitting without scrolling at 1280 × 720. The controls are at
-the bottom left. The chevron hides or shows them.
+the bottom left. The chevron hides or shows them. The small buttons just above them switch the
+camera, move it round you to the left or right, and bring it nearer or take it further away.
+In first person they turn your head instead.
 
 ![The riding screen](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride.jpg)
 
@@ -98,6 +100,8 @@ the bottom left. The chevron hides or shows them.
 |---|---|
 | **P** or space | Pause or resume |
 | **C** | Change camera: chase, first person, drone |
+| **Shift + ←** / **Shift + →** | Move the camera round you to the left / right, in eight steps; in first person, look left / right |
+| **Shift + ↑** / **Shift + ↓** | Camera nearer / further away; in first person, look up / down |
 | **S** | Ride settings |
 | **O** | [Overlay](https://github.com/ORQWA/ORQWA/wiki/Overlay) |
 | **↑** / **↓** | Shift virtual gears |
@@ -109,7 +113,7 @@ the bottom left. The chevron hides or shows them.
 | **Esc** | Leave full screen |
 
 Pausing releases trainer resistance, stops recording time and opens ride settings. Resume to
-continue. In **Settings**, you can also change the camera, difficulty, weather, season,
+continue. In **Settings**, you can also change the camera and its angle, difficulty, weather, season,
 workout or [HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD).
 
 Use **Profile** to change rider settings during a ride. Use **Devices → Reconnect devices**
@@ -205,7 +209,8 @@ devices apart cannot reach the computer. If ORQWA reports that its port is in us
 ## Linux Bluetooth
 
 If **Search** reports **no Bluetooth adapter found**, check that Bluetooth is enabled in
-your desktop settings and airplane mode is off. Check any adapter is plugged in.
+your desktop settings and airplane mode is off. If you use a USB adapter, check that it is
+plugged in.
 
 If Bluetooth works in the desktop but not in ORQWA, include your distribution, ORQWA version
 and [Technical details](https://github.com/ORQWA/ORQWA/wiki/Riders#language-and-error-details)
