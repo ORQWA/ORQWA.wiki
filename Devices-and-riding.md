@@ -92,6 +92,7 @@ Your ride figures and workout targets are on the left. The map, elevation, activ
 **Riders** are on the right, fitting without scrolling at 1280 × 720. The controls are at
 the bottom left. The chevron hides or shows them. The small buttons just above them switch the
 camera, move it round you to the left or right, and bring it nearer or take it further away.
+In first person they turn your head instead.
 
 ![The riding screen](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride.jpg)
 
@@ -99,8 +100,8 @@ camera, move it round you to the left or right, and bring it nearer or take it f
 |---|---|
 | **P** or space | Pause or resume |
 | **C** | Change camera: chase, first person, drone |
-| **Shift + ←** / **Shift + →** | Move the camera round you to the left / right, in eight steps |
-| **Shift + ↑** / **Shift + ↓** | Camera nearer / further away |
+| **Shift + ←** / **Shift + →** | Move the camera round you to the left / right, in eight steps; in first person, look left / right |
+| **Shift + ↑** / **Shift + ↓** | Camera nearer / further away; in first person, look up / down |
 | **S** | Ride settings |
 | **O** | [Overlay](https://github.com/ORQWA/ORQWA/wiki/Overlay) |
 | **↑** / **↓** | Shift virtual gears |
