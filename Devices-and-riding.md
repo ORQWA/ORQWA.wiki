@@ -90,7 +90,8 @@ Zwift Play and Zwift Ride are not supported.
 
 Your ride figures and workout targets are on the left. The map, elevation, active climb and
 **Riders** are on the right, fitting without scrolling at 1280 × 720. The controls are at
-the bottom left. The chevron hides or shows them.
+the bottom left. The chevron hides or shows them. The small buttons just above them switch the
+camera, move it round you to the left or right, and bring it nearer or take it further away.
 
 ![The riding screen](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride.jpg)
 
@@ -98,6 +99,8 @@ the bottom left. The chevron hides or shows them.
 |---|---|
 | **P** or space | Pause or resume |
 | **C** | Change camera: chase, first person, drone |
+| **Shift + ←** / **Shift + →** | Move the camera round you to the left / right, in eight steps |
+| **Shift + ↑** / **Shift + ↓** | Camera nearer / further away |
 | **S** | Ride settings |
 | **O** | [Overlay](https://github.com/ORQWA/ORQWA/wiki/Overlay) |
 | **↑** / **↓** | Shift virtual gears |
@@ -109,7 +112,7 @@ the bottom left. The chevron hides or shows them.
 | **Esc** | Leave full screen |
 
 Pausing releases trainer resistance, stops recording time and opens ride settings. Resume to
-continue. In **Settings**, you can also change the camera, difficulty, weather, season,
+continue. In **Settings**, you can also change the camera and its angle, difficulty, weather, season,
 workout or [HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD).
 
 Use **Profile** to change rider settings during a ride. Use **Devices → Reconnect devices**
