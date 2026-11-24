@@ -19,8 +19,9 @@ course again resumes it. A `.oqc` already contains the data needed to ride offli
 
 ## World files
 
-A world file (`.oqx`) is a complete 3D world someone built outside ORQWA, with one or more
-routes through it. It looks exactly as its author made it and needs no internet.
+A world file (`.oqx`) is a complete 3D world built for ORQWA, with one or more routes through
+it. It looks exactly as it was made and needs no internet once it is ready to ride. ORQWA opens
+only world files from ORQWA's makers; it refuses any other or changed file.
 
 1. Press **Import** on **Courses** and choose the `.oqx` file.
 2. Each of its routes appears as its own course. Open one and press **Ride**.
@@ -30,6 +31,38 @@ its routes. The course page shows the world's licence. Its routes keep the names
 gave them and cannot be chosen for group rides. Importing a newer version of the same world
 replaces the older one; your activities on its routes are kept. Deleting one of its courses
 deletes the whole world with all its routes.
+
+### Paid worlds
+
+A paid world is locked until you activate it with the licence key from your purchase. Until
+then it shows in **Courses** with its picture, length and climbing, and its page asks for the
+key.
+
+1. Open one of its courses.
+2. Enter the licence key and press **Activate**. This needs the internet once.
+3. Ride. On this device, the world now opens offline for good, including newer versions of it.
+
+One licence works on up to **5 devices**. Each computer, tablet or phone you activate on counts
+as one; activating the same device again, such as after reinstalling ORQWA, does not count
+again. The course page shows who the world is licensed to.
+
+To use the licence on another device when all 5 are in use, open the world's page on a device
+you no longer need and press **Release this device**. The world locks there, and one device is
+free again. Releasing needs the internet. For a device you lost or wiped, release it from your
+account on the shop where you bought the world.
+
+You can sync world files with your other devices like any course. An activation stays on the
+device it was made on: it is never synced, and it does not work when copied to another device.
+Activate each device separately.
+
+If activating fails:
+
+- **This licence key does not unlock this world**: check the key, and that it is for this
+  world.
+- **This licence is active on 5 devices already**: release a device you no longer use, then
+  activate again.
+- **Another computer uses this device's activation**: ORQWA's device data was copied from
+  another computer. Release that device there, or from your shop account.
 
 ## Find a course
 
