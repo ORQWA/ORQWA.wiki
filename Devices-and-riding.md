@@ -100,7 +100,7 @@ In first person they turn your head instead.
 |---|---|
 | **P** or space | Pause or resume |
 | **C** | Change camera: chase, first person, drone |
-| **Shift + ←** / **Shift + →** | Move the camera round you to the left / right, in eight steps; in first person, look right / left |
+| **Shift + ←** / **Shift + →** | Move the camera round you to the left / right, in eight steps; in first person, look left / right |
 | **Shift + ↑** / **Shift + ↓** | Camera nearer / further away; in first person, look up / down |
 | **S** | Ride settings |
 | **O** | [Overlay](https://github.com/ORQWA/ORQWA/wiki/Overlay) |
