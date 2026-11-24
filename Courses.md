@@ -53,16 +53,20 @@ account on the shop where you bought the world.
 
 You can sync world files with your other devices like any course. An activation stays on the
 device it was made on: it is never synced, and it does not work when copied to another device.
-Activate each device separately.
+Activate each device separately. A new computer set up from a backup of the old one counts as a
+new device: activate the world there, and release the old computer if you no longer use it.
 
 If activating fails:
 
 - **This licence key does not unlock this world**: check the key, and that it is for this
   world.
-- **This licence is active on 5 devices already**: release a device you no longer use, then
-  activate again.
-- **Another computer uses this device's activation**: ORQWA's device data was copied from
-  another computer. Release that device there, or from your shop account.
+- **This licence is active on all the devices it allows**: release a device you no longer use,
+  then activate again.
+- **Another computer uses this device's activation**: two computers share one device identity,
+  which happens with cloned computers. Release the other one there, or from your shop account.
+- **This device's id could not be read**: ORQWA could not read the identifier your operating
+  system gives this computer, which activations are tied to. On Linux, check that
+  `/etc/machine-id` exists. On Android, restart ORQWA.
 
 ## Find a course
 
