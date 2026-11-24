@@ -46,11 +46,13 @@ One licence works on up to **5 devices**. Each computer, tablet or phone you act
 as one; activating the same device again, such as after reinstalling ORQWA, does not count
 again. The course page shows who the world is licensed to.
 
-To use the licence on another device when all 5 are in use, open the world's page on a device
-you no longer need and press **Release this device**. The world locks there, and one device is
-free again. Releasing needs the internet, and a licence can release only a few devices a
-year, to move to a new device rather than to share it. For a device you lost or wiped, release
-it from your account on the shop where you bought the world.
+To use a licence on another device when all 5 are in use, open a paid world's page on a device
+you no longer need and press **Release this device**. This releases the device from **all**
+paid worlds on it: they lock there, and each of their licences has one device free again.
+Releasing needs the internet, and a licence can release only a few devices a year, to move to
+a new device rather than to share it; if one has reached that limit, ORQWA says so and the
+device stays as it was. For a device you lost or wiped, release it from your account on the
+shop where you bought the world.
 
 You can sync world files with your other devices like any course. An activation stays on the
 device it was made on: it is never synced, and it does not work when copied to another device.
