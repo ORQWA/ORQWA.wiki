@@ -34,42 +34,10 @@ deletes the whole world with all its routes.
 
 ### Paid worlds
 
-A paid world is locked until you activate it with the licence key from your purchase. Until
-then it shows in **Courses** with its picture, length and climbing, and its page asks for the
-key.
-
-1. Open one of its courses.
-2. Enter the licence key and press **Activate**. This needs the internet once.
-3. Ride. On this device, the world now opens offline for good, including newer versions of it.
-
-One licence works on up to **5 devices**. Each computer, tablet or phone you activate on counts
-as one; activating the same device again, such as after reinstalling ORQWA, does not count
-again. The course page shows who the world is licensed to.
-
-To use a licence on another device when all 5 are in use, open a paid world's page on a device
-you no longer need and press **Release this device**. This releases the device from **all**
-paid worlds on it: they lock there, and each of their licences has one device free again.
-Releasing needs the internet, and a licence can release only a few devices a year, to move to
-a new device rather than to share it; if one has reached that limit, ORQWA says so and the
-device stays as it was. For a device you lost or wiped, release it from your account on the
-shop where you bought the world.
-
-You can sync world files with your other devices like any course. An activation stays on the
-device it was made on: it is never synced, and it does not work when copied to another device.
-Activate each device separately. A new computer set up from a backup of the old one counts as a
-new device: activate the world there, and release the old computer if you no longer use it.
-
-If activating fails:
-
-- **This licence key does not unlock this world**: check the key, and that it is for this
-  world.
-- **This licence is active on all the devices it allows**: release a device you no longer use,
-  then activate again.
-- **Another computer uses this device's activation**: two computers share one device identity,
-  which happens with cloned computers. Release the other one there, or from your shop account.
-- **This device's id could not be read**: ORQWA could not read the identifier your operating
-  system gives this computer, which activations are tied to. On Linux, check that
-  `/etc/machine-id` exists. On Android, restart ORQWA.
+Some worlds are sold on ORQWA's shop. You buy one, download its `.oqx` file and import it like
+any other world file. It is yours to ride on all your own devices: import the same file on each,
+or sync it with your other devices like any course. It needs no activation and no internet. Its
+licence, shown on its course page, is for your own use; please don't share the file.
 
 ## Find a course
 

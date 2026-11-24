@@ -136,14 +136,12 @@ An internet connection is used for:
 - Downloading regions when you enable **Download map detail**.
 - Connecting accounts, uploading rides and fetching today's intervals.icu workouts.
 - Checking for updates and downloading them.
-- Activating a paid world on a device, or releasing it, once each time.
 - Group rides between homes, including voice chat. For one local network, choose **Same
   home Wi-Fi** when creating the group.
 
 An offline GPX import can lack map detail. For the best result, import it online.
 Map and terrain requests reveal the route's area. ORQWA has no account or tracking service
-of its own. Activating a paid world sends its licence key and a random device number to
-ORQWA's activation server, nothing that identifies your computer.
+of its own.
 
 <details>
 <summary>Servers and firewall settings</summary>
@@ -158,7 +156,6 @@ These are the servers ORQWA contacts:
 | `intervals.icu` | Uploads and today's planned workouts, once connected |
 | `www.strava.com` | Account login and uploads, once connected |
 | `download.geofabrik.de` | Regions you add under **Settings → Courses** |
-| `activate.orqwa.invalid` | Activating paid worlds and releasing devices (HTTPS) |
 | `api.github.com` | Checking for a newer ORQWA version |
 | `github.com`, `release-assets.githubusercontent.com` | Downloading updates; opening guides and release pages in your browser |
 | `stun.l.google.com:19302`, `stun.cloudflare.com:3478` (UDP) | Finding your internet address for group rides and command-line network checks |
