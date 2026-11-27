@@ -6,8 +6,10 @@ For trends across several rides, see [Analysis](https://github.com/ORQWA/ORQWA/w
 ## Quick summary
 
 The summary opens at the finish, or when you choose **Finish & save**. It shows your time,
-distance, climbing and available power, heart-rate and cadence readings. A **★** marks a
-new power record.
+distance, climbing and available power, heart-rate and cadence readings. It also shows your
+times on completed [segments](https://github.com/ORQWA/ORQWA/wiki/Courses#segments). A **★**
+marks a power record or a best segment time. A **Simulated ride** label means its segment
+times appear in the summary and are excluded from records.
 
 ![The finish summary](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/summary-quick.png)
 
@@ -27,6 +29,7 @@ Open a ride from **History**, or choose **View details** on its finish summary. 
 - A chart of power, heart rate and cadence along the route. Click a label in the legend to
   hide or show that line.
 - Time in your power and heart-rate zones.
+- Your completed segments and climbs under **Times**.
 - Your best power over different durations, compared with your all-time best.
 
 ![A ride's details](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/summary.png)
@@ -45,9 +48,9 @@ distance to the summit and average gradient in one line. A **★** at the summit
 personal record. Records belong to the selected rider and course.
 
 A ride with **Drafting** or **Keep together** enabled is marked **Assisted group ride**.
-It counts for training and power records, but not course or climb speed records.
-This also applies if you leave the group during the ride.
-Sped-up or jumped rides with the fake trainer do not count towards records.
+It counts for training and power records. Its course, climb and segment times are excluded
+from speed records, even if you leave the group during the ride.
+Sped-up or jumped rides with the fake trainer are excluded from records.
 
 ## Where the rides live
 

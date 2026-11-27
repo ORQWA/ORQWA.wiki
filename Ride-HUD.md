@@ -14,12 +14,26 @@ the [overlay](https://github.com/ORQWA/ORQWA/wiki/Overlay).
 
 During a ride, **Settings → HUD** edits the layout currently in use and saves changes immediately.
 
-The right-hand panels show the map, full-course elevation, active climb and **Riders**,
-in that order. The map and profile adjust to the window so the climb and all seven friends
-fit without scrolling at 1280 × 720. Workout targets sit below your figures on the left.
+The right-hand panels show the map, full-course elevation, active climb, active or upcoming
+segment and **Riders**, in that order. The map and profile adjust to the window so the climb
+and all seven friends fit without scrolling at 1280 × 720. Workout targets sit below your
+figures on the left.
 A large set of HUD figures uses extra columns when needed to fit above the controls.
 
 ![Arranging workout figures](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/hud-layouts/workout-en.png)
+
+## Segments
+
+Your [segments](https://github.com/ORQWA/ORQWA/wiki/Courses#segments) appear in light blue on
+the map and elevation profile. The segment panel appears within 500 m of the start. A card
+chimes and shows the distance to the start about 15 seconds before you reach it at your
+current speed.
+
+During the segment, the panel shows your elapsed time and distance left. If you have a best
+time, the panel compares your progress with an even pace for that time. Green means you are
+ahead and red means you are behind.
+
+![Riding a segment two seconds ahead of the best time](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride-segment.png)
 
 ## Figures
 

@@ -69,6 +69,26 @@ Under **Race against**, choose your best ride, a pacer or a recorded activity. S
 The pencil beside the course name renames it or adds a video. The bin deletes the course;
 your recorded rides are kept.
 
+## Segments
+
+Mark a sprint, climb or any stretch you want to time. Segments belong to the selected rider
+and course. You can create and ride them offline.
+
+1. Open the course and wait for the route to load.
+2. Under **Segments**, press **Add segment** and enter a name.
+3. Set **From** and **To**, or drag across the elevation profile. You can also click the start
+   and end in order. Drag either end to adjust it, or drag the middle to move the whole stretch.
+4. Press **Save**. The segment appears in light blue on the elevation profile and map.
+
+![Two segments on a course](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/course-segments.png)
+
+To use a GPX track, press **From GPX…** and choose the file. The track must follow the course
+in the riding direction. Check the name and endpoints ORQWA fills in, then press **Save**.
+
+Each segment shows its length, where it starts and your best time. Use the pencil to rename
+it or change its endpoints. Use the bin to remove it. Times from earlier rides stay in
+[Ride history](https://github.com/ORQWA/ORQWA/wiki/Ride-history) after you move or remove a segment.
+
 ## Continue another day
 
 Save your place in a solo 3D or video course and ride the rest another day:
