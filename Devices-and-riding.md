@@ -188,8 +188,12 @@ Use a phone or tablet as a remote, with nothing to install:
 ![Connecting a phone remote](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/devices-remote.png)
 
 During a ride, use the remote's buttons to shift and control the ride. Press the pencil beside
-**Remote** to assign or hide buttons for your rider. Between rides, use the arrows, **OK** and
-**Back** to choose and start a course or workout.
+**Remote** to assign or hide buttons for your rider. On a 3D ride, assign **Camera round to
+the left**, **Camera round to the right**, **Camera nearer** or **Camera further away** to
+move the camera from your phone. In first person, the round buttons turn your view in the
+opposite direction. **Camera nearer** looks up and **Camera further away** looks down.
+
+Between rides, use the arrows, **OK** and **Back** to choose and start a course or workout.
 
 To end the ride, hold **Finish & save** for one second, until the red bar fills.
 
