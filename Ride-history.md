@@ -7,9 +7,10 @@ For trends across several rides, see [Analysis](https://github.com/ORQWA/ORQWA/w
 
 The summary opens at the finish, or when you choose **Finish & save**. It shows your time,
 distance, climbing and available power, heart-rate and cadence readings. It also shows your
-times on completed [segments](https://github.com/ORQWA/ORQWA/wiki/Courses#segments). A **★**
-marks a power record or a best segment time. A **Simulated ride** label means its segment
-times appear in the summary and are excluded from records.
+times and average power on completed
+[segments](https://github.com/ORQWA/ORQWA/wiki/Courses#segments). A **★** marks a power record
+or a best segment time. A **Simulated ride** label means its segment times appear in the
+summary and are excluded from records.
 
 ![The finish summary](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/summary-quick.png)
 

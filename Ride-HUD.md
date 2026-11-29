@@ -29,9 +29,10 @@ the map and elevation profile. The segment panel appears within 500 m of the sta
 chimes and shows the distance to the start about 15 seconds before you reach it at your
 current speed.
 
-During the segment, the panel shows your elapsed time and distance left. If you have a best
-time, the panel compares your progress with an even pace for that time. Green means you are
-ahead and red means you are behind.
+During the segment, the panel shows your elapsed time, average power so far and distance left.
+If you have a best time, the panel compares your progress with an even pace for that time.
+Green means you are ahead and red means you are behind. It also shows your average power from
+the last time you rode the segment.
 
 ![Riding a segment two seconds ahead of the best time](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride-segment.png)
 
