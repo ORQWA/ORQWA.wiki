@@ -30,9 +30,8 @@ chimes and shows the distance to the start about 15 seconds before you reach it 
 current speed.
 
 During the segment, the panel shows your elapsed time, average power so far and distance left.
-If you have a best time, the panel compares your progress with an even pace for that time.
-Green means you are ahead and red means you are behind. It also shows your average power from
-the last time you rode the segment.
+If you have a best time, the panel shows it with its average power and compares your progress
+with an even pace for that time. Green means you are ahead and red means you are behind.
 
 ![Riding a segment two seconds ahead of the best time](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride-segment.png)
 
