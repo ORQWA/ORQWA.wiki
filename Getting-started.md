@@ -16,8 +16,8 @@ On Linux, keep `ORQWA.<arch>` and `liborqwa_gd.so` together, in a folder you can
 ORQWA can [update itself](https://github.com/ORQWA/ORQWA/wiki/Settings#updates).
 Linux requires glibc 2.35 or newer, such as Ubuntu 22.04+ or Debian 12+. Android requires a 64-bit tablet with Android 10 or newer.
 
-On Windows, click **Finish** with **Launch ORQWA** checked to open the app. If you clear
-the box, you can open ORQWA later from the Start menu.
+On Windows, **Launch ORQWA** is checked when setup finishes. Click **Finish** to open the app.
+Clear the box to keep ORQWA closed and open it later from the Start menu.
 
 The Windows portable `.zip` also works: extract it and keep `ORQWA.exe` and `orqwa_gd.dll`
 together. Installing, updating or uninstalling the Windows app keeps your rider data.
