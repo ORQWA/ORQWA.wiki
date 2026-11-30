@@ -8,13 +8,16 @@ No GitHub account is needed. Choose the file for your device; `<version>` is the
 | Device | Download and open |
 |---|---|
 | macOS with Apple silicon | `ORQWA-<version>-macos-arm64.zip`; unzip it and open ORQWA |
-| Windows | `ORQWA-<version>-windows-x86_64.msi`; install it, then open ORQWA from the Start menu |
+| Windows | `ORQWA-<version>-windows-x86_64.msi`; open it to install ORQWA |
 | Linux (x86_64 or arm64) | `ORQWA-<version>-linux-<arch>.tar.gz`; extract it and open `ORQWA.<arch>` |
 | Android tablet | `ORQWA-<version>-android-arm64.apk`; open it on the tablet |
 
 On Linux, keep `ORQWA.<arch>` and `liborqwa_gd.so` together, in a folder you can write to so
 ORQWA can [update itself](https://github.com/ORQWA/ORQWA/wiki/Settings#updates).
 Linux requires glibc 2.35 or newer, such as Ubuntu 22.04+ or Debian 12+. Android requires a 64-bit tablet with Android 10 or newer.
+
+On Windows, click **Finish** with **Launch ORQWA** checked to open the app. If you clear
+the box, you can open ORQWA later from the Start menu.
 
 The Windows portable `.zip` also works: extract it and keep `ORQWA.exe` and `orqwa_gd.dll`
 together. Installing, updating or uninstalling the Windows app keeps your rider data.
