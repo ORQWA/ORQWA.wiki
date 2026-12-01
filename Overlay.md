@@ -16,9 +16,8 @@ or use another app. Your ride and recording continue.
 The overlay uses your [ride or workout HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD)
 and remembers its size and position for each rider.
 
-To finish the ride from the app, press **Full view**. This opens the pause menu if your ride
-is paused. If the ride is running, press **Pause** to open the menu.
-Then choose **Finish & save**.
+To finish the ride from the app, press **Full view**. Open **Ride settings** with the gear
+button in the control bar and choose **Finish & save**.
 
 ![The overlay](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/overlay/overlay.png)
 

@@ -112,28 +112,24 @@ In first person they turn your head instead.
 | **F11** or **Alt + Enter** | Full screen |
 | **Esc** | Close a dialog or leave full screen |
 
-Pausing releases trainer resistance, stops recording time and opens **Ride paused** right away.
-Choose **Resume ride** to carry on or **Finish & save** to open the summary. Pressing **Esc**
-closes the menu and keeps the ride paused. The **Paused** banner stays at the top. Use the
-play button or **P** to resume, or open **Ride settings** to end the ride.
+Pausing releases trainer resistance and stops the ride clock. The yellow **Paused** banner
+stays at the top until you resume. Use the play button, **P** or space to resume.
 
-![Pause menu during a workout](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride-paused.png)
+![Paused workout](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride-paused-banner.png)
 
-Open **Settings** from the pause menu, or use the gear button or **S** while riding.
-Change the camera, difficulty, weather, season, workout or
+Use the gear button in the control bar or press **S** to open **Ride settings** while riding
+or paused. Change the camera, difficulty, weather, season, workout or
 [HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD). Changes apply as you make them.
-Use the actions on the right to go back, save or abort. Choose **Back to ride** while riding
-or **Back to pause menu** when paused.
+Choose **Back to ride** to close settings. A paused ride stays paused until you resume.
 
 Use **Profile** to change rider settings during a ride. Use **Devices → Reconnect devices**
-to look for a missing trainer or sensor. **Finish & save** is available in the pause menu
-and in Ride settings. If you stop a solo course early, ORQWA first asks whether you'd like to
-[continue another day](https://github.com/ORQWA/ORQWA/wiki/Courses#continue-another-day).
-To end without saving, choose **Discard ride…** from the pause menu or **Abort without saving**
-in Ride settings, then confirm.
+to look for a missing trainer or sensor. Choose **Finish & save** in Ride settings to end
+the ride and open the summary. If you stop a solo course early, ORQWA first asks whether
+you'd like to [continue another day](https://github.com/ORQWA/ORQWA/wiki/Courses#continue-another-day).
+To end without saving, choose **Abort without saving** in Ride settings, then confirm.
 
 If you close ORQWA on a computer during a recording, it asks before quitting. Choose
-**Cancel** to return to the ride, then use **Finish & save** from the pause menu to keep it.
+**Cancel** to return to the ride, then use **Finish & save** in Ride settings to keep it.
 
 **Trainer difficulty** controls how much of a climb you feel through the trainer. It starts
 at 50 %. Your speed still follows the full gradient.
