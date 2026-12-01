@@ -24,13 +24,17 @@ it. It looks exactly as it was made and needs no internet once it is ready to ri
 only world files from ORQWA's makers; it refuses any other or changed file.
 
 1. Press **Import** on **Courses** and choose the `.oqx` file.
-2. Each of its routes appears as its own course. Open one and press **Ride**.
+2. Open the card marked **World** and select a route. The card shows the combined figures
+   for all routes. The route list shows the distance, ascent and estimated time of each ride.
+3. Press **Ride** on the route page. Use its back arrow to choose a different route in the world.
+
+![Choose a route from a world](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/worlds/route-list-en.png)
 
 A world brings its own light, so **Time of day**, **Weather** and **Season** are not offered on
 its routes. The course page shows the world's licence. Its routes keep the names their author
 gave them and cannot be chosen for group rides. Importing a newer version of the same world
-replaces the older one; your activities on its routes are kept. Deleting one of its courses
-deletes the whole world with all its routes.
+replaces the older one and keeps your recorded rides. To remove the world and all its routes,
+press the bin beside the world's name on its route list and confirm.
 
 ### Paid worlds
 
@@ -45,7 +49,7 @@ Use the controls beside **Your courses**:
 
 - **Search** by name or country.
 - **Filters** narrows the list by progress, type, terrain, length or country. Choose
-  **Type → World** to show routes from world files, or **3D** or **Video** for those courses.
+  **Type → World** to show world cards, or **3D** or **Video** for those courses.
   Choose **Progress → In progress** to show only courses with a saved position for your rider.
   Select a filter to turn it on or off. Its chip below the toolbar removes it too;
   **Clear filters** shows all courses again without deleting your saved positions.
@@ -55,7 +59,7 @@ Use the controls beside **Your courses**:
 
 ![Filtering the course library](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/courses-filters.png)
 
-Each card shows a map, distance, climbing and estimated riding time. Open it to see the
+Each 3D or video course card shows a map, distance, climbing and estimated riding time. Open it to see the
 route and climbs, then choose your camera, difficulty, season, weather and time of day.
 Press **Ride** when the course is ready.
 
@@ -66,8 +70,8 @@ press Escape or Back on the remote, or click **Courses** again while that tab is
 Under **Race against**, choose your best ride, a pacer or a recorded activity. See
 [Ghosts and pacers](https://github.com/ORQWA/ORQWA/wiki/Ghosts-and-pacers) for the choices.
 
-The pencil beside the course name renames it or adds a video. The bin deletes the course;
-your recorded rides are kept.
+The pencil beside a 3D or video course name renames it or adds a video. The bin deletes the
+course and keeps your recorded rides.
 
 ## Segments
 
