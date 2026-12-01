@@ -122,13 +122,14 @@ at the top of the screen to bring the menu back.
 Open **Settings** from the pause menu, or use the gear button or **S** while riding.
 Change the camera, difficulty, weather, season, workout or
 [HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD). Changes apply as you make them.
-**Back to pause menu** returns to your paused ride.
+Choose **Back to ride** while riding or **Back to pause menu** when paused.
 
 Use **Profile** to change rider settings during a ride. Use **Devices → Reconnect devices**
-to look for a missing trainer or sensor. If you stop a solo course early, **Finish & save**
-first asks whether you'd like to
+to look for a missing trainer or sensor. **Finish & save** is available in the pause menu
+and in Ride settings. If you stop a solo course early, ORQWA first asks whether you'd like to
 [continue another day](https://github.com/ORQWA/ORQWA/wiki/Courses#continue-another-day).
-Choose **Discard ride…** in the pause menu if you want to end the ride without saving it.
+To end without saving, choose **Discard ride…** from the pause menu or **Abort without saving**
+in Ride settings, then confirm.
 
 If you close ORQWA on a computer during a recording, it asks before quitting. Choose
 **Cancel** to return to the ride, then use **Finish & save** from the pause menu to keep it.
