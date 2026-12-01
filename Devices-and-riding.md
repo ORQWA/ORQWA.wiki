@@ -114,7 +114,8 @@ In first person they turn your head instead.
 
 Pausing releases trainer resistance, stops recording time and opens **Ride paused**.
 Choose **Resume ride** to carry on or **Finish & save** to open the summary. Pressing **Esc**
-closes the menu and leaves **Paused**, **Resume ride** and **Finish & save** on the ride screen.
+closes the menu and keeps the ride paused. Use **Pause menu** in the **Paused** banner
+at the top of the screen to bring the menu back.
 
 ![Pause menu during a workout](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride-paused.png)
 
