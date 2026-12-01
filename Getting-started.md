@@ -63,8 +63,8 @@ uninstalling deletes ORQWA's data on the tablet.
    Under **Drivetrain**, choose **Cassette: shift on the bike** or **Single cog: virtual gears**
    to match your setup.
 4. Open **Courses → Twann – Chasseral**. Wait until it is ready, then press **Ride**.
-5. Pedal to ride. Press **P** or space to pause; **S** opens ride settings.
-6. Choose **Finish & save**, then **Done** on the summary. Find the saved ride on **History**.
+5. Pedal to ride. Press **P** or space to open the pause menu. Press **S** while riding to change settings.
+6. In the pause menu, choose **Finish & save**, then **Done** on the summary. Find the saved ride on **History**.
 
 To try ORQWA without hardware, enable **Fake trainer** under **Devices**.
 See [Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding) for controls

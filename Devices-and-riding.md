@@ -110,17 +110,27 @@ In first person they turn your head instead.
 | **N** | Next workout step |
 | **M** / **.** / **,** | Music play/pause, next, previous |
 | **F11** or **Alt + Enter** | Full screen |
-| **Esc** | Leave full screen |
+| **Esc** | Close a dialog or leave full screen |
 
-Pausing releases trainer resistance, stops recording time and opens ride settings. Resume to
-continue. In **Settings**, you can also change the camera and its angle, difficulty, weather, season,
-workout or [HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD).
+Pausing releases trainer resistance, stops recording time and opens **Ride paused**.
+Choose **Resume ride** to carry on or **Finish & save** to open the summary. Pressing **Esc**
+closes the menu and leaves **Paused**, **Resume ride** and **Finish & save** on the ride screen.
+
+![Pause menu during a workout](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride-paused.png)
+
+Open **Settings** from the pause menu, or use the gear button or **S** while riding.
+Change the camera, difficulty, weather, season, workout or
+[HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD). Changes apply as you make them.
+**Back to pause menu** returns to your paused ride.
 
 Use **Profile** to change rider settings during a ride. Use **Devices → Reconnect devices**
-to look for a missing trainer or sensor. **Finish & save** opens your summary. If you stop a
-solo course early, it first asks whether you'd like to
+to look for a missing trainer or sensor. If you stop a solo course early, **Finish & save**
+first asks whether you'd like to
 [continue another day](https://github.com/ORQWA/ORQWA/wiki/Courses#continue-another-day).
-**Abort without saving** discards the ride.
+Choose **Discard ride…** in the pause menu if you want to end the ride without saving it.
+
+If you close ORQWA on a computer during a recording, it asks before quitting. Choose
+**Cancel** to return to the ride, then use **Finish & save** from the pause menu to keep it.
 
 **Trainer difficulty** controls how much of a climb you feel through the trainer. It starts
 at 50 %. Your speed still follows the full gradient.
