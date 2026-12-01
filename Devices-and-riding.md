@@ -112,17 +112,18 @@ In first person they turn your head instead.
 | **F11** or **Alt + Enter** | Full screen |
 | **Esc** | Close a dialog or leave full screen |
 
-Pausing releases trainer resistance, stops recording time and opens **Ride paused**.
+Pausing releases trainer resistance, stops recording time and opens **Ride paused** right away.
 Choose **Resume ride** to carry on or **Finish & save** to open the summary. Pressing **Esc**
-closes the menu and keeps the ride paused. Use **Pause menu** in the **Paused** banner
-at the top of the screen to bring the menu back.
+closes the menu and keeps the ride paused. The **Paused** banner stays at the top. Use the
+play button or **P** to resume, or open **Ride settings** to end the ride.
 
 ![Pause menu during a workout](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride-paused.png)
 
 Open **Settings** from the pause menu, or use the gear button or **S** while riding.
 Change the camera, difficulty, weather, season, workout or
 [HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD). Changes apply as you make them.
-Choose **Back to ride** while riding or **Back to pause menu** when paused.
+Use the actions on the right to go back, save or abort. Choose **Back to ride** while riding
+or **Back to pause menu** when paused.
 
 Use **Profile** to change rider settings during a ride. Use **Devices → Reconnect devices**
 to look for a missing trainer or sensor. **Finish & save** is available in the pause menu
