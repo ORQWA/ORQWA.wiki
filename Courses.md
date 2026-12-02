@@ -89,6 +89,16 @@ Each segment shows its length, where it starts and your best time. Use the penci
 it or change its endpoints. Use the bin to remove it. Times from earlier rides stay in
 [Ride history](https://github.com/ORQWA/ORQWA/wiki/Ride-history) after you move or remove a segment.
 
+## Ride a course the other way
+
+On a course's page, turn on **Reverse** to ride it from its finish to its start. This works for
+imported courses and world routes; video courses always ride along their video. The map and
+elevation profile turn round with it, and the course keeps its name.
+
+Each direction has its own best times and its own saved place. The course file doesn't change,
+and its page always opens with the course the way it was made. A course ridden the other way
+gets its 3D world built for each ride, even if you keep worlds.
+
 ## Continue another day
 
 Save your place in a solo 3D or video course and ride the rest another day:
