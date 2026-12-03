@@ -63,8 +63,8 @@ uninstalling deletes ORQWA's data on the tablet.
    Under **Drivetrain**, choose **Cassette: shift on the bike** or **Single cog: virtual gears**
    to match your setup.
 4. Open **Courses → Twann – Chasseral**. Wait until it is ready, then press **Ride**.
-5. Pedal to ride. Press **P** or space to pause; **S** opens ride settings.
-6. Choose **Finish & save**, then **Done** on the summary. Find the saved ride on **History**.
+5. Pedal to ride. Press **P** or space to pause or resume. Use the gear button or **S** to open **Ride settings**.
+6. In **Ride settings**, choose **Finish & save**, then **Done** on the summary. Find the saved ride on **History**.
 
 To try ORQWA without hardware, enable **Fake trainer** under **Devices**.
 See [Devices and riding](https://github.com/ORQWA/ORQWA/wiki/Devices-and-riding) for controls
@@ -107,8 +107,8 @@ course needs. Free some up, for example under
 
 If Android reports that it could not store the 3D world, check that storage is available,
 then return to the course gallery and open the course again. If this happens during a ride,
-your ride pauses and stays paused. Use **Finish & save** to keep what you have ridden before
-reopening the course. The error pauses only your ride. If you are the organizer,
+your ride pauses and stays paused. Use **Finish & save** in Ride settings to keep what you
+have ridden before reopening the course. The error pauses only your ride. If you are the organizer,
 **Finish & save** also ends the shared activity.
 
 Android also checks the available memory before preparing a 3D ride. If there is too little,
@@ -117,8 +117,8 @@ and that reserve, all in **GB**. Close other apps, reduce
 [View distance](https://github.com/ORQWA/ORQWA/wiki/Settings#graphics-details), or choose a
 smaller course, then return to the gallery and reopen the course. Kept courses still need
 memory to ride. If memory runs short during preparation or riding, your ride pauses and stays
-paused; use **Finish & save** before reopening the course. If the memory check itself fails,
-reopen ORQWA and try again.
+paused. Use **Finish & save** in Ride settings before reopening the course. If the memory
+check itself fails, reopen ORQWA and try again.
 
 The pencil beside the name renames the course or adds a video. The bin deletes it; your
 recorded rides are kept. To start repeat rides faster, enable

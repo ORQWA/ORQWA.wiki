@@ -110,17 +110,26 @@ In first person they turn your head instead.
 | **N** | Next workout step |
 | **M** / **.** / **,** | Music play/pause, next, previous |
 | **F11** or **Alt + Enter** | Full screen |
-| **Esc** | Leave full screen |
+| **Esc** | Close a dialog or leave full screen |
 
-Pausing releases trainer resistance, stops recording time and opens ride settings. Resume to
-continue. In **Settings**, you can also change the camera and its angle, difficulty, weather, season,
-workout or [HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD).
+Pausing releases trainer resistance and stops the ride clock. The yellow **Paused** banner
+stays at the top until you resume. Use the play button, **P** or space to resume.
+
+![Paused workout](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/ride-paused-banner.png)
+
+Use the gear button in the control bar or press **S** to open **Ride settings** while riding
+or paused. Change the camera, difficulty, weather, season, workout or
+[HUD](https://github.com/ORQWA/ORQWA/wiki/Ride-HUD). Changes apply as you make them.
+Choose **Back to ride** to close settings. A paused ride stays paused until you resume.
 
 Use **Profile** to change rider settings during a ride. Use **Devices → Reconnect devices**
-to look for a missing trainer or sensor. **Finish & save** opens your summary. If you stop a
-solo course early, it first asks whether you'd like to
-[continue another day](https://github.com/ORQWA/ORQWA/wiki/Courses#continue-another-day).
-**Abort without saving** discards the ride.
+to look for a missing trainer or sensor. Choose **Finish & save** in Ride settings to end
+the ride and open the summary. If you stop a solo course early, ORQWA first asks whether
+you'd like to [continue another day](https://github.com/ORQWA/ORQWA/wiki/Courses#continue-another-day).
+To end without saving, choose **Abort without saving** in Ride settings, then confirm.
+
+If you close ORQWA on a computer during a recording, it asks before quitting. Choose
+**Cancel** to return to the ride, then use **Finish & save** in Ride settings to keep it.
 
 **Trainer difficulty** controls how much of a climb you feel through the trainer. It starts
 at 50 %. Your speed still follows the full gradient.
