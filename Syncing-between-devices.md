@@ -48,6 +48,8 @@ Sync the whole data folder, or choose these parts:
 |---|---|
 | `profiles/` | Riders, settings, devices, ride history, course continuation points and connected accounts |
 | `courses/` | Courses and their videos |
+| `worlds/` | Imported world files |
+| `licence-keys.json` | Licence keys you entered for paid worlds |
 | `workouts/` | Imported workouts |
 | `settings.toml` | Shared preferences |
 
