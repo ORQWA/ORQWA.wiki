@@ -95,10 +95,10 @@ it or change its endpoints. Use the bin to remove it. Times from earlier rides s
 
 ## Ride a course the other way
 
-On a course's page, choose **Reverse** above the map to ride it from its finish to its start,
-or **Forward** to ride it the way it was made. This works for imported courses and world
-routes; video courses always ride along their video. The map and elevation profile turn round
-with it, and the course keeps its name.
+On a course's page, set **Direction** in the ride options to **Reverse** to ride it from its
+finish to its start, or to **Forward** to ride it the way it was made. This works for imported
+courses and world routes; video courses always ride along their video. The map, elevation
+profile and climbing figures turn round with it, and the course keeps its name.
 
 Each direction has its own climbing figures, best times, segments and saved place. The course
 file doesn't change. When you open the course again later, its page shows it forward, unless it
