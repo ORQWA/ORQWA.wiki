@@ -42,19 +42,22 @@ press the bin beside the world's name on its route list and confirm.
 Some worlds are sold on ORQWA's shop. With the world you receive a licence key: 25 letters and
 digits in groups of five. Free worlds open without one.
 
-1. Import the world's `.oqx` file like any other world file.
-2. Open one of its routes. Beside **Ride**, paste or type your licence key and press **Unlock**.
-3. Press **Ride**.
+1. Import the world's `.oqx` file like any other world file. ORQWA asks for its licence key.
+2. Paste or type the key and press **Unlock**. The key opens all the world's routes.
+3. Choose a route and press **Ride**.
+
+If you pressed **Later**, the world's card says **World locked**. Open it and enter the key on
+the world's page.
 
 ORQWA checks the key without the internet and remembers it on this computer, also for newer
-versions of the world. The world's line on the route page then ends with the key's last five
-characters. There is no activation and no limit on your own devices: import the file and enter
-the key on each, or sync the world and the key with your other devices
+versions of the world. The world's page then shows the key's last five characters. There is no
+activation and no limit on your own devices: import the file and enter the key on each, or sync
+the world and the key with your other devices
 ([what to sync](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices#what-to-sync)).
 
-To use another key, press **Change key** on one of the world's routes, enter it and press
-**Unlock**; your current key stays until the new one opens the world. **Remove key** makes this
-computer forget the key. If a key was withdrawn, the world asks for a key again.
+To use another key, press **Change key** on the world's page, enter it and press **Unlock**; your
+current key stays until the new one opens the world. **Remove key** makes this computer forget
+the key. If a key was withdrawn, the world is locked again and asks for another key.
 
 If ORQWA says the key is not one of this world's, check that you imported the world you bought
 and copy the key again from your purchase. The world's licence, shown on its course page, is for

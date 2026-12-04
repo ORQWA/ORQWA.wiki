@@ -35,14 +35,13 @@ only** for a workout on its own. Video courses are not available in group rides.
 
 A route of a [world file](https://github.com/ORQWA/ORQWA/wiki/Courses#world-files) can be
 chosen like a course. Worlds are never sent to friends: everyone needs the route in their own
-library and, for a paid world, their own licence key entered on its route page. A route bought on
+library and, for a paid world, their own licence key entered on the world's page. A route bought on
 its own rides with friends who have the whole world it is part of, and the other way round.
 
 - A friend without the world is told which one to import. After importing it, they press
   **Retry download**.
 - If two riders use the same licence key, the second one is told so and cannot be ready. They
-  press **Change key** on the world's route page, enter their own key, then press **Mark ready**
-  again.
+  press **Change key** on the world's page, enter their own key, then press **Mark ready** again.
 - A paid world you have no key for is not offered when you choose what to ride.
 
 ![Choosing a course and workout](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/lobby-en.png)
