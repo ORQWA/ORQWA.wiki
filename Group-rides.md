@@ -39,7 +39,7 @@ library and, for a paid world, their own licence key entered on the world's page
 its own rides with friends who have the whole world it is part of, and the other way round.
 
 - A friend without the world is told which one to import. After importing it, they press
-  **Retry download**.
+  **Try again**.
 - If two riders use the same licence key, the second one is told so and cannot be ready. They
   click **Licensed** on the world's page, enter their own key, then press **Mark ready** again.
 - A paid world you have no key for is not offered when you choose what to ride.
@@ -76,7 +76,7 @@ or climb speed records.
 ![Mark yourself ready beside your name](https://raw.githubusercontent.com/ORQWA/ORQWA/9cece1e41c7ad3224745cf5c961c21062b1c66d5/docs/images/groups/readiness-en.png)
 
 Received courses and workouts stay in your library for later. If a download fails, choose
-**Retry download**. If the organizer's own selection fails, they select it again.
+**Try again**. If the organizer's own selection fails, they select it again.
 
 ### Join friends who are already riding
 
