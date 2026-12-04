@@ -52,6 +52,10 @@ characters. There is no activation and no limit on your own devices: import the 
 the key on each, or sync the world and the key with your other devices
 ([what to sync](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices#what-to-sync)).
 
+To use another key, press **Change key** on one of the world's routes, enter it and press
+**Unlock**; your current key stays until the new one opens the world. **Remove key** makes this
+computer forget the key. If a key was withdrawn, the world asks for a key again.
+
 If ORQWA says the key is not one of this world's, check that you imported the world you bought
 and copy the key again from your purchase. The world's licence, shown on its course page, is for
 your own use: please don't share the file or the key. In a group ride, every rider needs a key

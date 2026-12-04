@@ -41,7 +41,8 @@ its own rides with friends who have the whole world it is part of, and the other
 - A friend without the world is told which one to import. After importing it, they press
   **Retry download**.
 - If two riders use the same licence key, the second one is told so and cannot be ready. They
-  enter their own key on the world's route page, then press **Mark ready** again.
+  press **Change key** on the world's route page, enter their own key, then press **Mark ready**
+  again.
 - A paid world you have no key for is not offered when you choose what to ride.
 
 ![Choosing a course and workout](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/groups/lobby-en.png)
