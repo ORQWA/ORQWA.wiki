@@ -46,8 +46,7 @@ digits in groups of five. Free worlds open without one.
 2. Paste or type the key and press **Unlock**. The key opens all the world's routes.
 3. Choose a route and press **Ride**.
 
-If you pressed **Later**, the world's card says **World locked**. Open it and enter the key on
-the world's page.
+If you pressed **Later**, open the world: its page says **World locked** and asks for the key.
 
 ORQWA checks the key without the internet and remembers it on this computer, also for newer
 versions of the world. The world's page then shows the key's last five characters. There is no
