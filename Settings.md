@@ -29,7 +29,7 @@ reset any adjustments. Changes apply from the next ride.
 
 | Setting | What it changes |
 |---|---|
-| Shadows | Their sharpness and distance |
+| Shadows | Their sharpness and distance, or **Off** for the smoothest ride on tablets and laptops |
 | Ambient occlusion | Soft shading in corners |
 | Reflections on water | Reflections of the surrounding land |
 | Bloom | Glow around bright light |
@@ -37,7 +37,7 @@ reset any adjustments. Changes apply from the next ride.
 | Tree density | How many trees are shown |
 | Grass | How far grass is shown |
 | Anti-aliasing | Smoothness of edges |
-| Render scale | Lower it for better performance at a softer picture |
+| Render scale | Lower it for better performance at a softer picture; 33 % and 40 % help most on 4K displays |
 | Frame rate limit | Maximum frames per second; Auto is 60 |
 | V-Sync | Prevents visible splits in the picture as it moves |
 
