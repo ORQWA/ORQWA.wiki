@@ -45,6 +45,11 @@ Use **Full screen**, **F11** / **Alt + Enter**, or the full-screen icon in the r
 to fill the display. **Esc** returns to a window. Graphics and full-screen choices stay with
 this computer. To make text and buttons larger, change your system's display scaling.
 
+Turn on **Show frame rate and memory in rides** to see how smoothly riding runs. During a ride,
+a small box in the bottom-right corner shows the frames per second, a graph of recent frames,
+and how much memory ORQWA and the graphics card use. Yellow and red bars are frames that took
+too long. If you see many of them, choose a lower **Quality**.
+
 ![Graphics settings](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/settings-graphics.png)
 
 ## Courses
