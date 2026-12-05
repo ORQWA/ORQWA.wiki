@@ -32,16 +32,37 @@ only world files from ORQWA's makers; it refuses any other or changed file.
 
 A world brings its own light, so **Time of day**, **Weather** and **Season** are not offered on
 its routes. The course page shows the world's licence. Its routes keep the names their author
-gave them and cannot be chosen for group rides. Importing a newer version of the same world
-replaces the older one and keeps your recorded rides. To remove the world and all its routes,
+gave them. To ride one with friends, see [Group rides](https://github.com/ORQWA/ORQWA/wiki/Group-rides#ride-a-world-together).
+Importing a newer version of the same world replaces the older one and keeps your recorded
+rides. To remove the world and all its routes,
 press the bin beside the world's name on its route list and confirm.
 
 ### Paid worlds
 
-Some worlds are sold on ORQWA's shop. You buy one, download its `.oqx` file and import it like
-any other world file. It is yours to ride on all your own devices: import the same file on each,
-or sync it with your other devices like any course. It needs no activation and no internet. Its
-licence, shown on its course page, is for your own use; please don't share the file.
+Some worlds are sold on ORQWA's shop. With the world you receive a licence key: 25 letters and
+digits in groups of five. Free worlds open without one.
+
+1. Import the world's `.oqx` file like any other world file. ORQWA asks for its licence key.
+2. Paste or type the key and press **Unlock**. The key opens all the world's routes.
+3. Choose a route and press **Ride**.
+
+If you pressed **Later**, open the world: its page says **World locked** and asks for the key.
+
+ORQWA checks the key without the internet and remembers it on this computer, also for newer
+versions of the world. The world's page then shows a green **Licensed** pill beside **World**.
+There is no activation and no limit on your own devices: import the file and
+enter the key on each, or sync the world and the key with your other devices
+([what to sync](https://github.com/ORQWA/ORQWA/wiki/Syncing-between-devices#what-to-sync)).
+
+To use another key, click **Licensed** on the world's page: it shows the end of your current key.
+Enter the new key and press **Unlock**; your current key stays until the new one opens the
+world. If a key was withdrawn,
+the world is locked again and asks for another key.
+
+If ORQWA says the key is not one of this world's, check that you imported the world you bought
+and copy the key again from your purchase. The world's licence, shown on its course page, is for
+your own use: please don't share the file or the key. In a group ride, every rider needs a key
+of their own.
 
 ## Find a course
 
