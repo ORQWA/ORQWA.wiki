@@ -18,9 +18,20 @@ apps or resizing the window cancels the test and keeps your previous settings.
 
 ![Testing graphics performance](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/graphics-benchmark/preview.jpg)
 
-You can also choose **Quality** yourself: **Low**, **Medium**, **High** or **Ultra**. If riding
-is slow or jerky, choose a lower level and leave the details on **Auto**. If Low is still
-slow, try a smaller window.
+You can also choose **Quality** yourself. Every level draws the 3D world at fewer pixels than
+your window and sharpens it up, as games do, so a large or high-resolution window costs less
+than it used to:
+
+| Quality | Made for | What it draws |
+|---|---|---|
+| **Low** | Tablets and laptops with integrated graphics | Half the window's pixels, short shadows, trees to 500 m, no grass |
+| **Medium** | Everyday laptops | Three quarters of the pixels, shadows to 180 m, trees to 900 m, some grass |
+| **High** | Computers with a graphics card | Three quarters of the pixels, sharpened over time, shadows to 300 m, reflections on water, trees to 1.6 km |
+| **Ultra** | Powerful graphics cards | Two thirds of the pixels, sharpened over time, soft shadows to 600 m, every tree to 2.5 km, close building detail |
+
+Far trees are drawn as flat cards and the farthest forests as a canopy on the ground; you see
+the switch only if you look for it. If riding is slow or jerky, choose a lower level and leave
+the details on **Auto**. If Low is still slow, lower **Render scale** or try a smaller window.
 
 ### Graphics details
 
@@ -29,16 +40,16 @@ reset any adjustments. Changes apply from the next ride.
 
 | Setting | What it changes |
 |---|---|
-| Shadows | Their sharpness and distance |
+| Shadows | Their sharpness and distance, or **Off** for the smoothest ride on tablets and laptops |
 | Ambient occlusion | Soft shading in corners |
 | Reflections on water | Reflections of the surrounding land |
 | Bloom | Glow around bright light |
 | View distance | How far you can see scenery |
 | Tree density | How many trees are shown |
 | Grass | How far grass is shown |
-| Anti-aliasing | Smoothness of edges |
-| Render scale | Lower it for better performance at a softer picture |
-| Frame rate limit | Maximum frames per second; Auto follows your display |
+| Anti-aliasing | Smoothness of edges; High and Ultra smooth them over time already |
+| Render scale | How many of the window's pixels the 3D is drawn at; lower it for better performance at a softer picture, 33 % and 40 % help most on 4K displays |
+| Frame rate limit | Maximum frames per second; Auto is your display's refresh rate |
 | V-Sync | Prevents visible splits in the picture as it moves |
 
 Use **Full screen**, **F11** / **Alt + Enter**, or the full-screen icon in the ride controls
@@ -48,7 +59,8 @@ this computer. To make text and buttons larger, change your system's display sca
 Turn on **Show frame rate and memory in rides** to see how smoothly riding runs. During a ride,
 a small box in the bottom-right corner shows the frames per second, a graph of recent frames,
 and how much memory ORQWA and the graphics card use. Yellow and red bars are frames that took
-too long. If you see many of them, choose a lower **Quality**.
+too long. If you see many of them, choose a lower **Quality**. The limit is your display's
+refresh rate (or the limit you set), so a faster level shows as a higher frame rate.
 
 ![Graphics settings](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/app/settings-graphics.png)
 
