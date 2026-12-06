@@ -37,6 +37,21 @@ Importing a newer version of the same world replaces the older one and keeps you
 rides. To remove the world and all its routes,
 press the bin beside the world's name on its route list and confirm.
 
+### A world in several pieces
+
+A large world may come as several files ending in `.oqxpart`, for example
+`five-passes.1of3.oqxpart`, `five-passes.2of3.oqxpart` and `five-passes.3of3.oqxpart`. Download
+all of them.
+
+1. Press **Import** on **Courses**.
+2. Select all the pieces at once: hold **Ctrl** (**⌘** on a Mac) and click each one, or on
+   Android press and hold the first, then tap the others.
+3. ORQWA joins them into the world and checks it, then opens it as above.
+
+If ORQWA says pieces are missing, import again and select all of them. If it says a piece does
+not fit the others, download that piece again. You can delete the pieces once the world is
+imported.
+
 ### Paid worlds
 
 Some worlds are sold on ORQWA's shop. With the world you receive a licence key: 25 letters and
