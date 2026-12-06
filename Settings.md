@@ -40,6 +40,7 @@ reset any adjustments. Changes apply from the next ride.
 | Render scale | Lower it for better performance at a softer picture |
 | Frame rate limit | Maximum frames per second; Auto is 60 |
 | V-Sync | Prevents visible splits in the picture as it moves |
+| Renderer | How ORQWA draws: **Auto** picks the method for your graphics chip, **Mobile** on a laptop or tablet with integrated graphics, **Standard** on a graphics card; a change applies when you next start ORQWA |
 
 Use **Full screen**, **F11** / **Alt + Enter**, or the full-screen icon in the ride controls
 to fill the display. **Esc** returns to a window. Graphics and full-screen choices stay with
