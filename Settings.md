@@ -38,7 +38,7 @@ reset any adjustments. Changes apply from the next ride.
 | Grass | How far grass is shown |
 | Anti-aliasing | Smoothness of edges |
 | Render scale | Lower it for better performance at a softer picture |
-| Frame rate limit | Maximum frames per second; Auto is 60 |
+| Frame rate limit | Maximum frames per second; Auto follows your display |
 | V-Sync | Prevents visible splits in the picture as it moves |
 
 Use **Full screen**, **F11** / **Alt + Enter**, or the full-screen icon in the ride controls
