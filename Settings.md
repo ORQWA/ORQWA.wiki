@@ -16,6 +16,12 @@ The result applies from your next ride.
 Run the test at the window size and power mode you normally use. **Cancel**, **Esc**, switching
 apps or resizing the window cancels the test and keeps your previous settings.
 
+If even **Low** cannot reach 60 fps, the test goes on with Low at a lower **Render scale** and
+then without shadows, and applies the sharpest of those that keeps rides above 30 fps, paced
+at a steady 30 (**Frame rate limit**). ORQWA aims for 60 fps, but on a tablet or a laptop with
+integrated graphics 30 fps is steady enough to ride. The result says what it set; those details
+stay set until you change them or run the test again.
+
 ![Testing graphics performance](https://raw.githubusercontent.com/ORQWA/ORQWA/main/docs/images/graphics-benchmark/preview.jpg)
 
 You can also choose **Quality** yourself: **Low**, **Medium**, **High** or **Ultra**. If riding
