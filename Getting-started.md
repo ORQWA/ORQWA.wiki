@@ -14,7 +14,7 @@ No GitHub account is needed. Choose the file for your device; `<version>` is the
 
 On Linux, keep `ORQWA.<arch>` and `liborqwa_gd.so` together, in a folder you can write to so
 ORQWA can [update itself](https://github.com/ORQWA/ORQWA/wiki/Settings#updates).
-Linux requires glibc 2.35 or newer, such as Ubuntu 22.04+ or Debian 12+. Android requires a 64-bit tablet with Android 10 or newer.
+Linux requires glibc 2.35 or newer, such as Ubuntu 22.04+ or Debian 12+. Android requires a tablet running 64-bit Android 10 or newer.
 
 On Windows, **Launch ORQWA** is checked when setup finishes. Click **Finish** to open the app.
 Clear the box to keep ORQWA closed and open it later from the Start menu.
@@ -38,6 +38,10 @@ macOS and Windows may block the download when you open it, including after an up
 When opening the download, allow your browser or file manager to **install unknown apps**,
 then return and choose **Install**. If Play Protect warns, choose **More details → Install
 anyway**. On a managed tablet, ask the administrator if installation is blocked.
+
+If Android only says **App not installed**, the tablet may run 32-bit Android, which ORQWA
+doesn't support. Some tablets with a 64-bit processor run it, such as the Galaxy Tab A 10.1
+(2019, SM-T510).
 
 If **Advanced Protection** blocks installation, turn it off under Android's **Security &
 privacy** settings, install ORQWA, then turn it back on.
